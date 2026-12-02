@@ -1,9 +1,9 @@
 # Sitemap: simba.mygamesonline.org
 
-- **Crawl date:** 2026-11-30
-- **Pages found:** 2671
-- **Broken/errored links:** 32
-- **URLs fetched:** 2703
+- **Crawl date:** 2026-12-02
+- **Pages found:** 2661
+- **Broken/errored links:** 31
+- **URLs fetched:** 2692
 
 ## Crawl notes
 
@@ -11,10 +11,10 @@
 - No `/robots.txt` (404) and no `/sitemap.xml` (404).
 - Home is a frameset (`index2.htm` menu + `index1.htm`); JS `<select>` menu option values extracted as links.
 - Full crawl: every discovered same-host page was fetched.
-- Crawl took 2702.2 s, 2703 HTTP requests.
+- Crawl took 2691.4 s, 2692 HTTP requests.
 - Player pages embed a stats iframe (`playerNstats.htm`), crawled as separate pages.
 
-## Pages (2671)
+## Pages (2661)
 
 - [Main Index](https://simba.mygamesonline.org/) `/`
 - [All-Star Weekend Winners](https://simba.mygamesonline.org/allstarweekend.htm) `/allstarweekend.htm`
@@ -39,7 +39,7 @@
 - [Regular Season Awards](https://simba.mygamesonline.org/season-awards.htm) `/season-awards.htm`
 - [Team Season Records](https://simba.mygamesonline.org/teamssnrecords.htm) `/teamssnrecords.htm`
 - [Transactions](https://simba.mygamesonline.org/transactions.htm) `/transactions.htm`
-- **boxes/** (1406)
+- **boxes/** (1313)
   - [Day 1: Spurs vs. Celtics](https://simba.mygamesonline.org/boxes/1-1.html) `/boxes/1-1.html`
   - [Day 1: Jazz vs. Suns](https://simba.mygamesonline.org/boxes/1-10.html) `/boxes/1-10.html`
   - [Day 1: Pacers vs. Pistons](https://simba.mygamesonline.org/boxes/1-11.html) `/boxes/1-11.html`
@@ -304,45 +304,6 @@
   - [Day 120: Mavericks vs. Trail Blazers](https://simba.mygamesonline.org/boxes/120-7.html) `/boxes/120-7.html`
   - [Day 120: Clippers vs. SuperSonics](https://simba.mygamesonline.org/boxes/120-8.html) `/boxes/120-8.html`
   - [Day 120: Grizzlies vs. Jazz](https://simba.mygamesonline.org/boxes/120-9.html) `/boxes/120-9.html`
-  - [Day 122: Jazz vs. Lakers](https://simba.mygamesonline.org/boxes/122-1.html) `/boxes/122-1.html`
-  - [Day 122: Nuggets vs. Kings](https://simba.mygamesonline.org/boxes/122-2.html) `/boxes/122-2.html`
-  - [Day 122: Clippers vs. Mavericks](https://simba.mygamesonline.org/boxes/122-3.html) `/boxes/122-3.html`
-  - [Day 122: Suns vs. Rockets](https://simba.mygamesonline.org/boxes/122-4.html) `/boxes/122-4.html`
-  - [Day 122: Heat vs. Pacers](https://simba.mygamesonline.org/boxes/122-5.html) `/boxes/122-5.html`
-  - [Day 122: Nets vs. 76ers](https://simba.mygamesonline.org/boxes/122-6.html) `/boxes/122-6.html`
-  - [Day 122: Bucks vs. Magic](https://simba.mygamesonline.org/boxes/122-7.html) `/boxes/122-7.html`
-  - [Day 122: Wizards vs. Pistons](https://simba.mygamesonline.org/boxes/122-8.html) `/boxes/122-8.html`
-  - [Day 123: Jazz vs. Lakers](https://simba.mygamesonline.org/boxes/123-1.html) `/boxes/123-1.html`
-  - [Day 123: Nuggets vs. Kings](https://simba.mygamesonline.org/boxes/123-2.html) `/boxes/123-2.html`
-  - [Day 123: Clippers vs. Mavericks](https://simba.mygamesonline.org/boxes/123-3.html) `/boxes/123-3.html`
-  - [Day 123: Suns vs. Rockets](https://simba.mygamesonline.org/boxes/123-4.html) `/boxes/123-4.html`
-  - [Day 123: Heat vs. Pacers](https://simba.mygamesonline.org/boxes/123-5.html) `/boxes/123-5.html`
-  - [Day 123: Nets vs. 76ers](https://simba.mygamesonline.org/boxes/123-6.html) `/boxes/123-6.html`
-  - [Day 123: Bucks vs. Magic](https://simba.mygamesonline.org/boxes/123-7.html) `/boxes/123-7.html`
-  - [Day 123: Wizards vs. Pistons](https://simba.mygamesonline.org/boxes/123-8.html) `/boxes/123-8.html`
-  - [Day 125: Lakers vs. Jazz](https://simba.mygamesonline.org/boxes/125-1.html) `/boxes/125-1.html`
-  - [Day 125: Kings vs. Nuggets](https://simba.mygamesonline.org/boxes/125-2.html) `/boxes/125-2.html`
-  - [Day 125: Mavericks vs. Clippers](https://simba.mygamesonline.org/boxes/125-3.html) `/boxes/125-3.html`
-  - [Day 125: Rockets vs. Suns](https://simba.mygamesonline.org/boxes/125-4.html) `/boxes/125-4.html`
-  - [Day 125: Pacers vs. Heat](https://simba.mygamesonline.org/boxes/125-5.html) `/boxes/125-5.html`
-  - [Day 125: 76ers vs. Nets](https://simba.mygamesonline.org/boxes/125-6.html) `/boxes/125-6.html`
-  - [Day 125: Magic vs. Bucks](https://simba.mygamesonline.org/boxes/125-7.html) `/boxes/125-7.html`
-  - [Day 125: Pistons vs. Wizards](https://simba.mygamesonline.org/boxes/125-8.html) `/boxes/125-8.html`
-  - [Day 126: Lakers vs. Jazz](https://simba.mygamesonline.org/boxes/126-1.html) `/boxes/126-1.html`
-  - [Day 126: Kings vs. Nuggets](https://simba.mygamesonline.org/boxes/126-2.html) `/boxes/126-2.html`
-  - [Day 126: Mavericks vs. Clippers](https://simba.mygamesonline.org/boxes/126-3.html) `/boxes/126-3.html`
-  - [Day 126: Rockets vs. Suns](https://simba.mygamesonline.org/boxes/126-4.html) `/boxes/126-4.html`
-  - [Day 126: Pacers vs. Heat](https://simba.mygamesonline.org/boxes/126-5.html) `/boxes/126-5.html`
-  - [Day 126: 76ers vs. Nets](https://simba.mygamesonline.org/boxes/126-6.html) `/boxes/126-6.html`
-  - [Day 126: Magic vs. Bucks](https://simba.mygamesonline.org/boxes/126-7.html) `/boxes/126-7.html`
-  - [Day 126: Pistons vs. Wizards](https://simba.mygamesonline.org/boxes/126-8.html) `/boxes/126-8.html`
-  - [Day 128: Jazz vs. Lakers](https://simba.mygamesonline.org/boxes/128-1.html) `/boxes/128-1.html`
-  - [Day 128: Nuggets vs. Kings](https://simba.mygamesonline.org/boxes/128-2.html) `/boxes/128-2.html`
-  - [Day 128: Clippers vs. Mavericks](https://simba.mygamesonline.org/boxes/128-3.html) `/boxes/128-3.html`
-  - [Day 128: Suns vs. Rockets](https://simba.mygamesonline.org/boxes/128-4.html) `/boxes/128-4.html`
-  - [Day 128: Heat vs. Pacers](https://simba.mygamesonline.org/boxes/128-5.html) `/boxes/128-5.html`
-  - [Day 128: Nets vs. 76ers](https://simba.mygamesonline.org/boxes/128-6.html) `/boxes/128-6.html`
-  - [Day 128: Wizards vs. Pistons](https://simba.mygamesonline.org/boxes/128-7.html) `/boxes/128-7.html`
   - [Day 13: Bulls vs. Timberwolves](https://simba.mygamesonline.org/boxes/13-1.html) `/boxes/13-1.html`
   - [Day 13: SuperSonics vs. Warriors](https://simba.mygamesonline.org/boxes/13-10.html) `/boxes/13-10.html`
   - [Day 13: Hawks vs. Bucks](https://simba.mygamesonline.org/boxes/13-2.html) `/boxes/13-2.html`
@@ -353,37 +314,6 @@
   - [Day 13: Trail Blazers vs. Cavaliers](https://simba.mygamesonline.org/boxes/13-7.html) `/boxes/13-7.html`
   - [Day 13: Nuggets vs. Jazz](https://simba.mygamesonline.org/boxes/13-8.html) `/boxes/13-8.html`
   - [Day 13: Raptors vs. Celtics](https://simba.mygamesonline.org/boxes/13-9.html) `/boxes/13-9.html`
-  - [Day 130: Lakers vs. Jazz](https://simba.mygamesonline.org/boxes/130-1.html) `/boxes/130-1.html`
-  - [Day 130: Kings vs. Nuggets](https://simba.mygamesonline.org/boxes/130-2.html) `/boxes/130-2.html`
-  - [Day 130: Mavericks vs. Clippers](https://simba.mygamesonline.org/boxes/130-3.html) `/boxes/130-3.html`
-  - [Day 130: Rockets vs. Suns](https://simba.mygamesonline.org/boxes/130-4.html) `/boxes/130-4.html`
-  - [Day 130: Pacers vs. Heat](https://simba.mygamesonline.org/boxes/130-5.html) `/boxes/130-5.html`
-  - [Day 130: 76ers vs. Nets](https://simba.mygamesonline.org/boxes/130-6.html) `/boxes/130-6.html`
-  - [Day 130: Pistons vs. Wizards](https://simba.mygamesonline.org/boxes/130-7.html) `/boxes/130-7.html`
-  - [Day 131: Nuggets vs. Kings](https://simba.mygamesonline.org/boxes/131-1.html) `/boxes/131-1.html`
-  - [Day 131: Clippers vs. Mavericks](https://simba.mygamesonline.org/boxes/131-2.html) `/boxes/131-2.html`
-  - [Day 131: Suns vs. Rockets](https://simba.mygamesonline.org/boxes/131-3.html) `/boxes/131-3.html`
-  - [Day 131: Heat vs. Pacers](https://simba.mygamesonline.org/boxes/131-4.html) `/boxes/131-4.html`
-  - [Day 131: Nets vs. 76ers](https://simba.mygamesonline.org/boxes/131-5.html) `/boxes/131-5.html`
-  - [Day 133: Jazz vs. Nuggets](https://simba.mygamesonline.org/boxes/133-1.html) `/boxes/133-1.html`
-  - [Day 133: Rockets vs. Mavericks](https://simba.mygamesonline.org/boxes/133-2.html) `/boxes/133-2.html`
-  - [Day 133: Nets vs. Pacers](https://simba.mygamesonline.org/boxes/133-3.html) `/boxes/133-3.html`
-  - [Day 133: Wizards vs. Magic](https://simba.mygamesonline.org/boxes/133-4.html) `/boxes/133-4.html`
-  - [Day 134: Jazz vs. Nuggets](https://simba.mygamesonline.org/boxes/134-1.html) `/boxes/134-1.html`
-  - [Day 134: Rockets vs. Mavericks](https://simba.mygamesonline.org/boxes/134-2.html) `/boxes/134-2.html`
-  - [Day 134: Nets vs. Pacers](https://simba.mygamesonline.org/boxes/134-3.html) `/boxes/134-3.html`
-  - [Day 134: Wizards vs. Magic](https://simba.mygamesonline.org/boxes/134-4.html) `/boxes/134-4.html`
-  - [Day 136: Nuggets vs. Jazz](https://simba.mygamesonline.org/boxes/136-1.html) `/boxes/136-1.html`
-  - [Day 136: Mavericks vs. Rockets](https://simba.mygamesonline.org/boxes/136-2.html) `/boxes/136-2.html`
-  - [Day 136: Pacers vs. Nets](https://simba.mygamesonline.org/boxes/136-3.html) `/boxes/136-3.html`
-  - [Day 136: Magic vs. Wizards](https://simba.mygamesonline.org/boxes/136-4.html) `/boxes/136-4.html`
-  - [Day 137: Nuggets vs. Jazz](https://simba.mygamesonline.org/boxes/137-1.html) `/boxes/137-1.html`
-  - [Day 137: Mavericks vs. Rockets](https://simba.mygamesonline.org/boxes/137-2.html) `/boxes/137-2.html`
-  - [Day 137: Pacers vs. Nets](https://simba.mygamesonline.org/boxes/137-3.html) `/boxes/137-3.html`
-  - [Day 137: Magic vs. Wizards](https://simba.mygamesonline.org/boxes/137-4.html) `/boxes/137-4.html`
-  - [Day 139: Jazz vs. Nuggets](https://simba.mygamesonline.org/boxes/139-1.html) `/boxes/139-1.html`
-  - [Day 139: Rockets vs. Mavericks](https://simba.mygamesonline.org/boxes/139-2.html) `/boxes/139-2.html`
-  - [Day 139: Wizards vs. Magic](https://simba.mygamesonline.org/boxes/139-3.html) `/boxes/139-3.html`
   - [Day 14: Celtics vs. Magic](https://simba.mygamesonline.org/boxes/14-1.html) `/boxes/14-1.html`
   - [Day 14: Mavericks vs. Timberwolves](https://simba.mygamesonline.org/boxes/14-2.html) `/boxes/14-2.html`
   - [Day 14: Jazz vs. SuperSonics](https://simba.mygamesonline.org/boxes/14-3.html) `/boxes/14-3.html`
@@ -392,18 +322,6 @@
   - [Day 14: Hornets vs. Pistons](https://simba.mygamesonline.org/boxes/14-6.html) `/boxes/14-6.html`
   - [Day 14: 76ers vs. Hawks](https://simba.mygamesonline.org/boxes/14-7.html) `/boxes/14-7.html`
   - [Day 14: Knicks vs. Bucks](https://simba.mygamesonline.org/boxes/14-8.html) `/boxes/14-8.html`
-  - [Day 141: Nuggets vs. Jazz](https://simba.mygamesonline.org/boxes/141-1.html) `/boxes/141-1.html`
-  - [Day 141: Mavericks vs. Rockets](https://simba.mygamesonline.org/boxes/141-2.html) `/boxes/141-2.html`
-  - [Day 143: Jazz vs. Nuggets](https://simba.mygamesonline.org/boxes/143-1.html) `/boxes/143-1.html`
-  - [Day 143: Rockets vs. Mavericks](https://simba.mygamesonline.org/boxes/143-2.html) `/boxes/143-2.html`
-  - [Day 145: Jazz vs. Mavericks](https://simba.mygamesonline.org/boxes/145-1.html) `/boxes/145-1.html`
-  - [Day 145: Magic vs. Pacers](https://simba.mygamesonline.org/boxes/145-2.html) `/boxes/145-2.html`
-  - [Day 146: Jazz vs. Mavericks](https://simba.mygamesonline.org/boxes/146-1.html) `/boxes/146-1.html`
-  - [Day 146: Magic vs. Pacers](https://simba.mygamesonline.org/boxes/146-2.html) `/boxes/146-2.html`
-  - [Day 148: Mavericks vs. Jazz](https://simba.mygamesonline.org/boxes/148-1.html) `/boxes/148-1.html`
-  - [Day 148: Pacers vs. Magic](https://simba.mygamesonline.org/boxes/148-2.html) `/boxes/148-2.html`
-  - [Day 149: Mavericks vs. Jazz](https://simba.mygamesonline.org/boxes/149-1.html) `/boxes/149-1.html`
-  - [Day 149: Pacers vs. Magic](https://simba.mygamesonline.org/boxes/149-2.html) `/boxes/149-2.html`
   - [Day 15: Spurs vs. Nuggets](https://simba.mygamesonline.org/boxes/15-1.html) `/boxes/15-1.html`
   - [Day 15: Timberwolves vs. Trail Blazers](https://simba.mygamesonline.org/boxes/15-2.html) `/boxes/15-2.html`
   - [Day 15: Bucks vs. Pacers](https://simba.mygamesonline.org/boxes/15-3.html) `/boxes/15-3.html`
@@ -413,13 +331,6 @@
   - [Day 15: Grizzlies vs. 76ers](https://simba.mygamesonline.org/boxes/15-7.html) `/boxes/15-7.html`
   - [Day 15: Bulls vs. Knicks](https://simba.mygamesonline.org/boxes/15-8.html) `/boxes/15-8.html`
   - [Day 15: Celtics vs. Pistons](https://simba.mygamesonline.org/boxes/15-9.html) `/boxes/15-9.html`
-  - [Day 151: Jazz vs. Mavericks](https://simba.mygamesonline.org/boxes/151-1.html) `/boxes/151-1.html`
-  - [Day 151: Magic vs. Pacers](https://simba.mygamesonline.org/boxes/151-2.html) `/boxes/151-2.html`
-  - [Day 153: Mavericks vs. Jazz](https://simba.mygamesonline.org/boxes/153-1.html) `/boxes/153-1.html`
-  - [Day 153: Pacers vs. Magic](https://simba.mygamesonline.org/boxes/153-2.html) `/boxes/153-2.html`
-  - [Day 155: Magic vs. Pacers](https://simba.mygamesonline.org/boxes/155-1.html) `/boxes/155-1.html`
-  - [Day 157: Jazz vs. Pacers](https://simba.mygamesonline.org/boxes/157-1.html) `/boxes/157-1.html`
-  - [Day 158: Jazz vs. Pacers](https://simba.mygamesonline.org/boxes/158-1.html) `/boxes/158-1.html`
   - [Day 16: Wizards vs. Magic](https://simba.mygamesonline.org/boxes/16-1.html) `/boxes/16-1.html`
   - [Day 16: 76ers vs. Cavaliers](https://simba.mygamesonline.org/boxes/16-2.html) `/boxes/16-2.html`
   - [Day 16: Trail Blazers vs. Hawks](https://simba.mygamesonline.org/boxes/16-3.html) `/boxes/16-3.html`
@@ -429,10 +340,6 @@
   - [Day 16: Grizzlies vs. Lakers](https://simba.mygamesonline.org/boxes/16-7.html) `/boxes/16-7.html`
   - [Day 16: Raptors vs. Pacers](https://simba.mygamesonline.org/boxes/16-8.html) `/boxes/16-8.html`
   - [Day 16: Mavericks vs. Clippers](https://simba.mygamesonline.org/boxes/16-9.html) `/boxes/16-9.html`
-  - [Day 160: Pacers vs. Jazz](https://simba.mygamesonline.org/boxes/160-1.html) `/boxes/160-1.html`
-  - [Day 161: Pacers vs. Jazz](https://simba.mygamesonline.org/boxes/161-1.html) `/boxes/161-1.html`
-  - [Day 162: Pacers vs. Jazz](https://simba.mygamesonline.org/boxes/162-1.html) `/boxes/162-1.html`
-  - [Day 164: Jazz vs. Pacers](https://simba.mygamesonline.org/boxes/164-1.html) `/boxes/164-1.html`
   - [Day 17: Magic vs. Celtics](https://simba.mygamesonline.org/boxes/17-1.html) `/boxes/17-1.html`
   - [Day 17: 76ers vs. Nuggets](https://simba.mygamesonline.org/boxes/17-10.html) `/boxes/17-10.html`
   - [Day 17: Heat vs. Bucks](https://simba.mygamesonline.org/boxes/17-2.html) `/boxes/17-2.html`
@@ -1446,6 +1353,18 @@
   - [Daily Schedule](https://simba.mygamesonline.org/boxes/day99.htm) `/boxes/day99.htm`
   - [Dunk Contest Results](https://simba.mygamesonline.org/boxes/dunkresults.htm) `/boxes/dunkresults.htm`
   - [rookiegame.html](https://simba.mygamesonline.org/boxes/rookiegame.html) `/boxes/rookiegame.html`
+- **draft/** (11)
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-age.htm) `/draft/draftplayers-age.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-df.htm) `/draft/draftplayers-df.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-hn.htm) `/draft/draftplayers-hn.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-ht.htm) `/draft/draftplayers-ht.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-in.htm) `/draft/draftplayers-in.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-name.htm) `/draft/draftplayers-name.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-out.htm) `/draft/draftplayers-out.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-pos.htm) `/draft/draftplayers-pos.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-pot.htm) `/draft/draftplayers-pot.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-reb.htm) `/draft/draftplayers-reb.htm`
+  - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-wt.htm) `/draft/draftplayers-wt.htm`
 - **fa/** (12)
   - [Free Agents](https://simba.mygamesonline.org/fa/fa-age.htm) `/fa/fa-age.htm`
   - [Free Agents](https://simba.mygamesonline.org/fa/fa-df.htm) `/fa/fa-df.htm`
@@ -1461,7 +1380,7 @@
   - [Free Agents](https://simba.mygamesonline.org/fa/fa-wt.htm) `/fa/fa-wt.htm`
 - **hof/** (1)
   - [Hall Of Fame](https://simba.mygamesonline.org/hof/all.htm) `/hof/all.htm`
-- **players/** (1123)
+- **players/** (1195)
   - [SF Shandon Anderson - Wizards](https://simba.mygamesonline.org/players/player100.htm) `/players/player100.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player100stats.htm) `/players/player100stats.htm`
   - [C Martynas Andriuskevicius - Spurs](https://simba.mygamesonline.org/players/player101.htm) `/players/player101.htm`
@@ -2321,6 +2240,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player528stats.htm) `/players/player528stats.htm`
   - [SG Kareem Rush - Bucks](https://simba.mygamesonline.org/players/player529.htm) `/players/player529.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player529stats.htm) `/players/player529stats.htm`
+  - [SG Dylan Van Horn - Draft](https://simba.mygamesonline.org/players/player53.htm) `/players/player53.htm`
   - [SF Bryon Russell - Heat](https://simba.mygamesonline.org/players/player530.htm) `/players/player530.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player530stats.htm) `/players/player530stats.htm`
   - [SG John Salmons - Rockets](https://simba.mygamesonline.org/players/player531.htm) `/players/player531.htm`
@@ -2341,6 +2261,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player538stats.htm) `/players/player538stats.htm`
   - [SF Ansu Sesay - FA](https://simba.mygamesonline.org/players/player539.htm) `/players/player539.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player539stats.htm) `/players/player539stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player53stats.htm) `/players/player53stats.htm`
+  - [SF Wyatt Hill - Draft](https://simba.mygamesonline.org/players/player54.htm) `/players/player54.htm`
   - [C Ha Seung-Jin - FA](https://simba.mygamesonline.org/players/player540.htm) `/players/player540.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player540stats.htm) `/players/player540stats.htm`
   - [PF Paul Shirley - FA](https://simba.mygamesonline.org/players/player541.htm) `/players/player541.htm`
@@ -2361,6 +2283,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player548stats.htm) `/players/player548stats.htm`
   - [SG Donta Smith - FA](https://simba.mygamesonline.org/players/player549.htm) `/players/player549.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player549stats.htm) `/players/player549stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player54stats.htm) `/players/player54stats.htm`
+  - [SF Trevor West - Draft](https://simba.mygamesonline.org/players/player55.htm) `/players/player55.htm`
   - [SG J.R. Smith - Knicks](https://simba.mygamesonline.org/players/player550.htm) `/players/player550.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player550stats.htm) `/players/player550stats.htm`
   - [C Jabari Smith - Bucks](https://simba.mygamesonline.org/players/player551.htm) `/players/player551.htm`
@@ -2381,6 +2305,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player558stats.htm) `/players/player558stats.htm`
   - [PF Pape Sow - Trail Blazers](https://simba.mygamesonline.org/players/player559.htm) `/players/player559.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player559stats.htm) `/players/player559stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player55stats.htm) `/players/player55stats.htm`
+  - [SF Craig Fox - Draft](https://simba.mygamesonline.org/players/player56.htm) `/players/player56.htm`
   - [PG Vassilis Spanoulis - Wizards](https://simba.mygamesonline.org/players/player560.htm) `/players/player560.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player560stats.htm) `/players/player560stats.htm`
   - [SG Jerry Stackhouse - Clippers](https://simba.mygamesonline.org/players/player561.htm) `/players/player561.htm`
@@ -2401,6 +2327,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player568stats.htm) `/players/player568stats.htm`
   - [C Bruno Sundov - FA](https://simba.mygamesonline.org/players/player569.htm) `/players/player569.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player569stats.htm) `/players/player569stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player56stats.htm) `/players/player56stats.htm`
+  - [SF Kris Nailon - Draft](https://simba.mygamesonline.org/players/player57.htm) `/players/player57.htm`
   - [SG Bob Sura - Hawks](https://simba.mygamesonline.org/players/player570.htm) `/players/player570.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player570stats.htm) `/players/player570stats.htm`
   - [PF Michael Sweetney - Kings](https://simba.mygamesonline.org/players/player571.htm) `/players/player571.htm`
@@ -2421,6 +2349,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player578stats.htm) `/players/player578stats.htm`
   - [PG Sebastian Telfair - Bucks](https://simba.mygamesonline.org/players/player579.htm) `/players/player579.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player579stats.htm) `/players/player579stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player57stats.htm) `/players/player57stats.htm`
+  - [SF Cameron Grant - Draft](https://simba.mygamesonline.org/players/player58.htm) `/players/player58.htm`
   - [SG Jason Terry - Mavericks](https://simba.mygamesonline.org/players/player580.htm) `/players/player580.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player580stats.htm) `/players/player580stats.htm`
   - [SG Billy Thomas - FA](https://simba.mygamesonline.org/players/player581.htm) `/players/player581.htm`
@@ -2441,6 +2371,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player588stats.htm) `/players/player588stats.htm`
   - [PG Jamaal Tinsley - Pistons](https://simba.mygamesonline.org/players/player589.htm) `/players/player589.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player589stats.htm) `/players/player589stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player58stats.htm) `/players/player58stats.htm`
+  - [SF John Sapp - Draft](https://simba.mygamesonline.org/players/player59.htm) `/players/player59.htm`
   - [PF Robert Traylor - 76ers](https://simba.mygamesonline.org/players/player590.htm) `/players/player590.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player590stats.htm) `/players/player590stats.htm`
   - [C Jake Tsakalidis - Hawks](https://simba.mygamesonline.org/players/player591.htm) `/players/player591.htm`
@@ -2461,6 +2393,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player598stats.htm) `/players/player598stats.htm`
   - [PF Keith Van Horn - 76ers](https://simba.mygamesonline.org/players/player599.htm) `/players/player599.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player599stats.htm) `/players/player599stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player59stats.htm) `/players/player59stats.htm`
+  - [SF Gabriel Achterberg - Draft](https://simba.mygamesonline.org/players/player60.htm) `/players/player60.htm`
   - [C Anderson Varejao - Bucks](https://simba.mygamesonline.org/players/player600.htm) `/players/player600.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player600stats.htm) `/players/player600stats.htm`
   - [PG Jacque Vaughn - Pacers](https://simba.mygamesonline.org/players/player601.htm) `/players/player601.htm`
@@ -2481,6 +2415,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player608stats.htm) `/players/player608stats.htm`
   - [PF Antoine Walker - Bulls](https://simba.mygamesonline.org/players/player609.htm) `/players/player609.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player609stats.htm) `/players/player609stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player60stats.htm) `/players/player60stats.htm`
+  - [SF Max Ahye - Draft](https://simba.mygamesonline.org/players/player61.htm) `/players/player61.htm`
   - [PF Samaki Walker - Hornets](https://simba.mygamesonline.org/players/player610.htm) `/players/player610.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player610stats.htm) `/players/player610stats.htm`
   - [C Ben Wallace - Magic](https://simba.mygamesonline.org/players/player611.htm) `/players/player611.htm`
@@ -2501,6 +2437,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player618stats.htm) `/players/player618stats.htm`
   - [SF Martell Webster - SuperSonics](https://simba.mygamesonline.org/players/player619.htm) `/players/player619.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player619stats.htm) `/players/player619stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player61stats.htm) `/players/player61stats.htm`
+  - [SF Braden Schack - Draft](https://simba.mygamesonline.org/players/player62.htm) `/players/player62.htm`
   - [SG Bonzi Wells - Trail Blazers](https://simba.mygamesonline.org/players/player620.htm) `/players/player620.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player620stats.htm) `/players/player620stats.htm`
   - [SF Jiri Welsch - Cavaliers](https://simba.mygamesonline.org/players/player621.htm) `/players/player621.htm`
@@ -2521,6 +2459,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player628stats.htm) `/players/player628stats.htm`
   - [SF Damien Wilkins - Lakers](https://simba.mygamesonline.org/players/player629.htm) `/players/player629.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player629stats.htm) `/players/player629stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player62stats.htm) `/players/player62stats.htm`
+  - [SF Xavier Tower - Draft](https://simba.mygamesonline.org/players/player63.htm) `/players/player63.htm`
   - [PG Mike Wilks - FA](https://simba.mygamesonline.org/players/player630.htm) `/players/player630.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player630stats.htm) `/players/player630stats.htm`
   - [PF Aaron Williams - Pistons](https://simba.mygamesonline.org/players/player631.htm) `/players/player631.htm`
@@ -2541,6 +2481,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player638stats.htm) `/players/player638stats.htm`
   - [SF Marvin Williams - Knicks](https://simba.mygamesonline.org/players/player639.htm) `/players/player639.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player639stats.htm) `/players/player639stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player63stats.htm) `/players/player63stats.htm`
+  - [SF Ronald Hinkle - Draft](https://simba.mygamesonline.org/players/player64.htm) `/players/player64.htm`
   - [PG Mo Williams - Timberwolves](https://simba.mygamesonline.org/players/player640.htm) `/players/player640.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player640stats.htm) `/players/player640stats.htm`
   - [PG Shammond Williams - Timberwolves](https://simba.mygamesonline.org/players/player641.htm) `/players/player641.htm`
@@ -2561,8 +2503,57 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player648stats.htm) `/players/player648stats.htm`
   - [C Wang Zhizhi - Hornets](https://simba.mygamesonline.org/players/player649.htm) `/players/player649.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player649stats.htm) `/players/player649stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player64stats.htm) `/players/player64stats.htm`
+  - [SF Lucas Stankovic - Draft](https://simba.mygamesonline.org/players/player65.htm) `/players/player65.htm`
   - [PG Derrick Zimmerman - FA](https://simba.mygamesonline.org/players/player650.htm) `/players/player650.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player650stats.htm) `/players/player650stats.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player65stats.htm) `/players/player65stats.htm`
+  - [SF Carl Mottola - Draft](https://simba.mygamesonline.org/players/player66.htm) `/players/player66.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player66stats.htm) `/players/player66stats.htm`
+  - [PF Russell Lyles - Draft](https://simba.mygamesonline.org/players/player67.htm) `/players/player67.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player67stats.htm) `/players/player67stats.htm`
+  - [PF Kody Wingate - Draft](https://simba.mygamesonline.org/players/player68.htm) `/players/player68.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player68stats.htm) `/players/player68stats.htm`
+  - [PF Micah Harris - Draft](https://simba.mygamesonline.org/players/player69.htm) `/players/player69.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player69stats.htm) `/players/player69stats.htm`
+  - [PF Brett Schabinger - Draft](https://simba.mygamesonline.org/players/player70.htm) `/players/player70.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player70stats.htm) `/players/player70stats.htm`
+  - [PF Elijah Newble - Draft](https://simba.mygamesonline.org/players/player71.htm) `/players/player71.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player71stats.htm) `/players/player71stats.htm`
+  - [PF Adrian Duncan - Draft](https://simba.mygamesonline.org/players/player72.htm) `/players/player72.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player72stats.htm) `/players/player72stats.htm`
+  - [PF Brian Goodrich - Draft](https://simba.mygamesonline.org/players/player73.htm) `/players/player73.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player73stats.htm) `/players/player73stats.htm`
+  - [PF Braden Redd - Draft](https://simba.mygamesonline.org/players/player74.htm) `/players/player74.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player74stats.htm) `/players/player74stats.htm`
+  - [PF Luis Wu - Draft](https://simba.mygamesonline.org/players/player75.htm) `/players/player75.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player75stats.htm) `/players/player75stats.htm`
+  - [PF Albie Dial - Draft](https://simba.mygamesonline.org/players/player76.htm) `/players/player76.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player76stats.htm) `/players/player76stats.htm`
+  - [PF Ivan Miller - Draft](https://simba.mygamesonline.org/players/player77.htm) `/players/player77.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player77stats.htm) `/players/player77stats.htm`
+  - [C Terrell Horry - Draft](https://simba.mygamesonline.org/players/player78.htm) `/players/player78.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player78stats.htm) `/players/player78stats.htm`
+  - [C Ernest Nichols - Draft](https://simba.mygamesonline.org/players/player79.htm) `/players/player79.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player79stats.htm) `/players/player79stats.htm`
+  - [C Cameron Lenard - Draft](https://simba.mygamesonline.org/players/player80.htm) `/players/player80.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player80stats.htm) `/players/player80stats.htm`
+  - [C Jason Magliore - Draft](https://simba.mygamesonline.org/players/player81.htm) `/players/player81.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player81stats.htm) `/players/player81stats.htm`
+  - [C Alejandro Gates - Draft](https://simba.mygamesonline.org/players/player82.htm) `/players/player82.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player82stats.htm) `/players/player82stats.htm`
+  - [C Ryan Doleac - Draft](https://simba.mygamesonline.org/players/player83.htm) `/players/player83.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player83stats.htm) `/players/player83stats.htm`
+  - [C Jonathon Prewitt - Draft](https://simba.mygamesonline.org/players/player84.htm) `/players/player84.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player84stats.htm) `/players/player84stats.htm`
+  - [C Broderick McInnis - Draft](https://simba.mygamesonline.org/players/player85.htm) `/players/player85.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player85stats.htm) `/players/player85stats.htm`
+  - [C Alex Moss - Draft](https://simba.mygamesonline.org/players/player86.htm) `/players/player86.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player86stats.htm) `/players/player86stats.htm`
+  - [C Bob Rooks - Draft](https://simba.mygamesonline.org/players/player87.htm) `/players/player87.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player87stats.htm) `/players/player87stats.htm`
+  - [C Tom McLellan - Draft](https://simba.mygamesonline.org/players/player88.htm) `/players/player88.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player88stats.htm) `/players/player88stats.htm`
   - [PF Shareef Abdur-Rahim - Bucks](https://simba.mygamesonline.org/players/player89.htm) `/players/player89.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player89stats.htm) `/players/player89stats.htm`
   - [SG Alex Acker - FA](https://simba.mygamesonline.org/players/player90.htm) `/players/player90.htm`
@@ -2696,7 +2687,7 @@
     - [Team Statistics](https://simba.mygamesonline.org/tmstats/offense/team.htm) `/tmstats/offense/team.htm`
     - [Team Statistics](https://simba.mygamesonline.org/tmstats/offense/topg.htm) `/tmstats/offense/topg.htm`
 
-## Broken links (32)
+## Broken links (31)
 
 | Status | URL | Linked from |
 |---|---|---|
@@ -2728,7 +2719,6 @@
 | 404 | https://simba.mygamesonline.org/.\boxes\day162.htm | /playoffs.htm |
 | 404 | https://simba.mygamesonline.org/.\boxes\day164.htm | /playoffs.htm |
 | 404 | https://simba.mygamesonline.org/.\boxes\day165.htm | /playoffs.htm |
-| 404 | https://simba.mygamesonline.org/draft/draftplayers-pos.htm | /index2.htm |
 | 404 | https://simba.mygamesonline.org/hof/All.htm | /hof/all.htm |
 | 404 | https://simba.mygamesonline.org/players/player477stats.htm | /players/player477.htm |
 | 404 | https://simba.mygamesonline.org/salaryneeds-new.htm | /index2.htm |
