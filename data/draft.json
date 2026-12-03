@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-02T08:07:32Z",
-  "parsed_at": "2026-12-02T08:08:40Z"
+  "crawled_at": "2026-12-03T12:53:24Z",
+  "parsed_at": "2026-12-03T12:55:06Z"
  },
  "eligible_players": [
   {
@@ -32,7 +32,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C-",
-   "pot": "C",
+   "pot": "B",
    "height_in": 84
   },
   {
@@ -137,7 +137,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "A",
+   "pot": "C",
    "height_in": 83
   },
   {
@@ -167,7 +167,7 @@
    "hn": "F+",
    "df": "C",
    "reb": "C+",
-   "pot": "B",
+   "pot": "C",
    "height_in": 86
   },
   {
@@ -182,7 +182,7 @@
    "hn": "D-",
    "df": "C+",
    "reb": "C+",
-   "pot": "C",
+   "pot": "B",
    "height_in": 85
   },
   {
@@ -227,7 +227,7 @@
    "hn": "D-",
    "df": "B-",
    "reb": "B-",
-   "pot": "A",
+   "pot": "C",
    "height_in": 81
   },
   {
@@ -467,7 +467,7 @@
    "hn": "D+",
    "df": "D",
    "reb": "D+",
-   "pot": "B",
+   "pot": "F",
    "height_in": 72
   },
   {
@@ -482,7 +482,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "C",
-   "pot": "C",
+   "pot": "B",
    "height_in": 80
   },
   {
@@ -497,7 +497,7 @@
    "hn": "D",
    "df": "C+",
    "reb": "C-",
-   "pot": "F",
+   "pot": "C",
    "height_in": 78
   },
   {
@@ -542,7 +542,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C-",
-   "pot": "B",
+   "pot": "C",
    "height_in": 79
   },
   {
@@ -782,7 +782,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "F",
+   "pot": "B",
    "height_in": 76
   },
   {
@@ -872,7 +872,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "D+",
-   "pot": "F",
+   "pot": "D",
    "height_in": 77
   },
   {
@@ -917,7 +917,7 @@
    "hn": "C",
    "df": "C",
    "reb": "C-",
-   "pot": "B",
+   "pot": "A",
    "height_in": 78
   },
   {
@@ -1007,7 +1007,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "D",
-   "pot": "D",
+   "pot": "C",
    "height_in": 75
   },
   {
@@ -1037,7 +1037,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "D+",
-   "pot": "C",
+   "pot": "B",
    "height_in": 74
   },
   {
@@ -1067,7 +1067,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "A",
+   "pot": "C",
    "height_in": 71
   },
   {
@@ -1082,7 +1082,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "A",
+   "pot": "D",
    "height_in": 70
   },
   {
@@ -1112,7 +1112,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "B",
+   "pot": "C",
    "height_in": 74
   },
   {
@@ -1127,7 +1127,7 @@
    "hn": "B",
    "df": "C",
    "reb": "D+",
-   "pot": "B",
+   "pot": "C",
    "height_in": 75
   },
   {
@@ -1142,7 +1142,7 @@
    "hn": "A-",
    "df": "B-",
    "reb": "C-",
-   "pot": "B",
+   "pot": "A",
    "height_in": 73
   },
   {

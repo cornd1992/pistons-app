@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-02T08:07:32Z",
-  "parsed_at": "2026-12-02T08:08:40Z"
+  "crawled_at": "2026-12-03T12:53:24Z",
+  "parsed_at": "2026-12-03T12:55:06Z"
  },
  "teams": [
   {
@@ -41,20 +41,20 @@
       "hn": "D-",
       "df": "C+",
       "reb": "B-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 77,
+      "mpg": 26.1,
+      "ppg": 7.8,
+      "rpg": 7.5,
+      "apg": 1.0,
+      "spg": 0.7,
+      "bpg": 1.1,
+      "fg_pct": 0.457,
+      "ft_pct": 0.671,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.8
      },
      "salary": {
       "year_1": 2030280,
@@ -82,20 +82,20 @@
       "hn": "C",
       "df": "B-",
       "reb": "C+",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 33.3,
+      "ppg": 12.6,
+      "rpg": 9.1,
+      "apg": 3.0,
+      "spg": 1.1,
+      "bpg": 1.6,
+      "fg_pct": 0.451,
+      "ft_pct": 0.643,
+      "three_p_pct": 0.375,
+      "topg": 2.1
      },
      "salary": {
       "year_1": 1460640,
@@ -126,17 +126,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 51,
+      "mpg": 20.6,
+      "ppg": 4.8,
+      "rpg": 4.8,
+      "apg": 1.0,
+      "spg": 0.6,
+      "bpg": 0.1,
+      "fg_pct": 0.426,
+      "ft_pct": 0.66,
+      "three_p_pct": 0.4,
+      "topg": 0.9
      },
      "salary": {
       "year_1": 9560000,
@@ -167,8 +167,8 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
+      "games": 1,
+      "mpg": 1.0,
       "ppg": 0.0,
       "rpg": 0.0,
       "apg": 0.0,
@@ -208,17 +208,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 79,
+      "mpg": 27.3,
+      "ppg": 13.5,
+      "rpg": 3.9,
+      "apg": 1.8,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.45,
+      "ft_pct": 0.801,
+      "three_p_pct": 0.395,
+      "topg": 1.3
      },
      "salary": {
       "year_1": 11000000,
@@ -246,20 +246,20 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 19.7,
+      "ppg": 7.1,
+      "rpg": 4.3,
+      "apg": 1.4,
+      "spg": 0.5,
+      "bpg": 0.8,
+      "fg_pct": 0.436,
+      "ft_pct": 0.688,
+      "three_p_pct": 1.0,
+      "topg": 0.9
      },
      "salary": {
       "year_1": 7750000,
@@ -290,17 +290,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 32.4,
+      "ppg": 18.6,
+      "rpg": 5.2,
+      "apg": 2.9,
+      "spg": 1.5,
+      "bpg": 0.2,
+      "fg_pct": 0.483,
+      "ft_pct": 0.692,
+      "three_p_pct": 0.386,
+      "topg": 2.4
      },
      "salary": {
       "year_1": 9999999,
@@ -328,20 +328,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 13,
+      "mpg": 5.2,
+      "ppg": 0.9,
+      "rpg": 0.6,
+      "apg": 0.3,
+      "spg": 0.3,
       "bpg": 0.0,
-      "fg_pct": 0.0,
+      "fg_pct": 0.462,
       "ft_pct": 0.0,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.4
      },
      "salary": {
       "year_1": 1537440,
@@ -527,20 +527,20 @@
       "hn": "D-",
       "df": "B",
       "reb": "B",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 29.3,
+      "ppg": 10.7,
+      "rpg": 8.5,
+      "apg": 1.9,
+      "spg": 0.7,
+      "bpg": 1.3,
+      "fg_pct": 0.438,
+      "ft_pct": 0.668,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.3
      },
      "salary": {
       "year_1": 4300560,
@@ -571,17 +571,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 80,
+      "mpg": 33.4,
+      "ppg": 27.7,
+      "rpg": 9.2,
+      "apg": 2.8,
+      "spg": 1.0,
+      "bpg": 1.1,
+      "fg_pct": 0.439,
+      "ft_pct": 0.859,
+      "three_p_pct": 0.434,
+      "topg": 1.8
      },
      "salary": {
       "year_1": 15101625,
@@ -612,17 +612,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 25.6,
+      "ppg": 11.0,
+      "rpg": 7.5,
+      "apg": 1.8,
+      "spg": 0.7,
+      "bpg": 1.1,
+      "fg_pct": 0.417,
+      "ft_pct": 0.617,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.2
      },
      "salary": {
       "year_1": 973440,
@@ -650,20 +650,20 @@
       "hn": "D+",
       "df": "B-",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 31.0,
+      "ppg": 4.6,
+      "rpg": 5.5,
+      "apg": 0.9,
+      "spg": 1.2,
+      "bpg": 0.9,
+      "fg_pct": 0.437,
+      "ft_pct": 0.682,
+      "three_p_pct": 0.319,
+      "topg": 1.1
      },
      "salary": {
       "year_1": 688474,
@@ -732,20 +732,20 @@
       "hn": "C",
       "df": "B",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 24.3,
+      "ppg": 5.0,
+      "rpg": 3.0,
+      "apg": 1.9,
+      "spg": 1.3,
+      "bpg": 0.1,
+      "fg_pct": 0.455,
+      "ft_pct": 0.7,
+      "three_p_pct": 0.308,
+      "topg": 1.2
      },
      "salary": {
       "year_1": 688474,
@@ -934,17 +934,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 18.2,
+      "ppg": 5.3,
+      "rpg": 5.9,
+      "apg": 1.4,
+      "spg": 0.6,
+      "bpg": 0.1,
+      "fg_pct": 0.397,
+      "ft_pct": 0.734,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.2
      },
      "salary": {
       "year_1": 4000000,
@@ -975,17 +975,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 76,
+      "mpg": 32.9,
+      "ppg": 17.9,
+      "rpg": 11.0,
+      "apg": 2.3,
+      "spg": 0.8,
+      "bpg": 0.3,
+      "fg_pct": 0.443,
+      "ft_pct": 0.635,
+      "three_p_pct": 0.385,
+      "topg": 1.9
      },
      "salary": {
       "year_1": 12000000,
@@ -1016,17 +1016,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 32,
+      "mpg": 17.8,
+      "ppg": 2.4,
+      "rpg": 1.9,
+      "apg": 0.5,
+      "spg": 0.5,
+      "bpg": 0.2,
+      "fg_pct": 0.42,
+      "ft_pct": 0.714,
+      "three_p_pct": 0.5,
+      "topg": 0.5
      },
      "salary": {
       "year_1": 3750000,
@@ -1054,20 +1054,20 @@
       "hn": "C",
       "df": "C",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 79,
+      "mpg": 28.5,
+      "ppg": 16.6,
+      "rpg": 3.7,
+      "apg": 2.5,
+      "spg": 0.8,
+      "bpg": 0.2,
+      "fg_pct": 0.475,
+      "ft_pct": 0.739,
+      "three_p_pct": 0.44,
+      "topg": 1.5
      },
      "salary": {
       "year_1": 3862080,
@@ -1098,17 +1098,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 78,
+      "mpg": 31.7,
+      "ppg": 7.6,
+      "rpg": 4.1,
+      "apg": 1.6,
+      "spg": 0.9,
+      "bpg": 0.1,
+      "fg_pct": 0.467,
+      "ft_pct": 0.726,
+      "three_p_pct": 0.371,
+      "topg": 1.3
      },
      "salary": {
       "year_1": 4350000,
@@ -1139,17 +1139,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 34.7,
+      "ppg": 21.9,
+      "rpg": 4.7,
+      "apg": 7.6,
+      "spg": 1.5,
+      "bpg": 0.1,
+      "fg_pct": 0.466,
+      "ft_pct": 0.698,
+      "three_p_pct": 0.409,
+      "topg": 3.0
      },
      "salary": {
       "year_1": 11096800,
@@ -1335,20 +1335,20 @@
       "hn": "D-",
       "df": "B-",
       "reb": "C+",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 25.5,
+      "ppg": 7.3,
+      "rpg": 7.4,
+      "apg": 1.1,
+      "spg": 0.8,
+      "bpg": 0.8,
+      "fg_pct": 0.415,
+      "ft_pct": 0.603,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.6
      },
      "salary": {
       "year_1": 939600,
@@ -1376,20 +1376,20 @@
       "hn": "D",
       "df": "C+",
       "reb": "C",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 9.9,
+      "ppg": 2.5,
+      "rpg": 2.5,
+      "apg": 0.5,
+      "spg": 0.3,
+      "bpg": 0.3,
+      "fg_pct": 0.373,
+      "ft_pct": 0.738,
+      "three_p_pct": 0.292,
+      "topg": 0.4
      },
      "salary": {
       "year_1": 2325000,
@@ -1420,17 +1420,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 79,
+      "mpg": 27.2,
+      "ppg": 8.0,
+      "rpg": 7.8,
+      "apg": 1.7,
+      "spg": 0.8,
+      "bpg": 0.2,
+      "fg_pct": 0.442,
+      "ft_pct": 0.685,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.5
      },
      "salary": {
       "year_1": 926040,
@@ -1499,7 +1499,7 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C",
-      "pot": "F"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -1540,20 +1540,20 @@
       "hn": "C",
       "df": "C+",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 28.2,
+      "ppg": 7.9,
+      "rpg": 3.6,
+      "apg": 1.9,
+      "spg": 0.9,
+      "bpg": 0.2,
+      "fg_pct": 0.443,
+      "ft_pct": 0.709,
+      "three_p_pct": 0.361,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 7800000,
@@ -1584,17 +1584,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 79,
+      "mpg": 27.4,
+      "ppg": 12.2,
+      "rpg": 3.9,
+      "apg": 1.9,
+      "spg": 0.8,
+      "bpg": 0.2,
+      "fg_pct": 0.463,
+      "ft_pct": 0.679,
+      "three_p_pct": 0.361,
+      "topg": 1.7
      },
      "salary": {
       "year_1": 1387560,
@@ -1625,17 +1625,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 65,
+      "mpg": 21.0,
+      "ppg": 6.2,
+      "rpg": 2.5,
+      "apg": 1.1,
+      "spg": 0.6,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.455,
+      "ft_pct": 0.74,
+      "three_p_pct": 0.439,
+      "topg": 1.0
      },
      "salary": {
       "year_1": 1347000,
@@ -1666,17 +1666,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 25.4,
+      "ppg": 6.4,
+      "rpg": 3.5,
+      "apg": 2.0,
+      "spg": 1.0,
+      "bpg": 0.2,
+      "fg_pct": 0.439,
+      "ft_pct": 0.797,
+      "three_p_pct": 0.391,
+      "topg": 1.4
      },
      "salary": {
       "year_1": 1080480,
@@ -1707,17 +1707,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 69,
+      "mpg": 20.8,
+      "ppg": 6.7,
+      "rpg": 2.6,
+      "apg": 3.0,
+      "spg": 0.7,
+      "bpg": 0.1,
+      "fg_pct": 0.457,
+      "ft_pct": 0.616,
+      "three_p_pct": 0.36,
+      "topg": 1.4
      },
      "salary": {
       "year_1": 2640000,
@@ -1906,17 +1906,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 70,
+      "mpg": 34.3,
+      "ppg": 26.7,
+      "rpg": 11.4,
+      "apg": 4.6,
+      "spg": 1.4,
+      "bpg": 1.3,
+      "fg_pct": 0.464,
+      "ft_pct": 0.825,
+      "three_p_pct": 0.194,
+      "topg": 2.4
      },
      "salary": {
       "year_1": 21000000,
@@ -1944,20 +1944,20 @@
       "hn": "F+",
       "df": "C-",
       "reb": "B",
-      "pot": "F"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 18,
+      "mpg": 8.6,
+      "ppg": 4.2,
+      "rpg": 2.9,
+      "apg": 0.7,
+      "spg": 0.2,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "fg_pct": 0.5,
+      "ft_pct": 0.704,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.7
      },
      "salary": {
       "year_1": 6596990,
@@ -1985,20 +1985,20 @@
       "hn": "C",
       "df": "B-",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 75,
+      "mpg": 28.9,
+      "ppg": 13.1,
+      "rpg": 4.4,
+      "apg": 2.7,
+      "spg": 1.3,
+      "bpg": 0.1,
+      "fg_pct": 0.472,
+      "ft_pct": 0.733,
+      "three_p_pct": 0.316,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 11172492,
@@ -2029,17 +2029,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 22.5,
+      "ppg": 8.6,
+      "rpg": 2.8,
+      "apg": 1.7,
+      "spg": 0.8,
+      "bpg": 0.1,
+      "fg_pct": 0.475,
+      "ft_pct": 0.718,
+      "three_p_pct": 0.493,
+      "topg": 1.4
      },
      "salary": {
       "year_1": 1679733,
@@ -2067,20 +2067,20 @@
       "hn": "B+",
       "df": "C+",
       "reb": "D+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 73,
+      "mpg": 33.9,
+      "ppg": 12.8,
+      "rpg": 3.9,
+      "apg": 6.3,
+      "spg": 1.8,
+      "bpg": 0.1,
+      "fg_pct": 0.44,
+      "ft_pct": 0.682,
+      "three_p_pct": 0.276,
+      "topg": 3.0
      },
      "salary": {
       "year_1": 2929467,
@@ -2111,17 +2111,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 18.3,
+      "ppg": 6.9,
+      "rpg": 2.0,
+      "apg": 3.1,
+      "spg": 0.9,
+      "bpg": 0.1,
+      "fg_pct": 0.44,
+      "ft_pct": 0.671,
+      "three_p_pct": 0.351,
+      "topg": 1.2
      },
      "salary": {
       "year_1": 4050000,
@@ -2152,17 +2152,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 25,
+      "mpg": 6.6,
+      "ppg": 2.6,
+      "rpg": 1.0,
+      "apg": 1.3,
+      "spg": 0.4,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "fg_pct": 0.429,
+      "ft_pct": 0.667,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.7
      },
      "salary": {
       "year_1": 5400000,
@@ -2351,17 +2351,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 22.0,
+      "ppg": 4.3,
+      "rpg": 6.8,
+      "apg": 0.7,
+      "spg": 0.7,
+      "bpg": 1.2,
+      "fg_pct": 0.414,
+      "ft_pct": 0.688,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.3
      },
      "salary": {
       "year_1": 8125000,
@@ -2389,20 +2389,20 @@
       "hn": "C-",
       "df": "B",
       "reb": "C+",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 37,
+      "mpg": 29.6,
+      "ppg": 12.6,
+      "rpg": 9.0,
+      "apg": 1.4,
+      "spg": 1.1,
+      "bpg": 1.0,
+      "fg_pct": 0.463,
+      "ft_pct": 0.786,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.1
      },
      "salary": {
       "year_1": 2051938,
@@ -2430,20 +2430,20 @@
       "hn": "B",
       "df": "B+",
       "reb": "C",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.4,
+      "ppg": 25.8,
+      "rpg": 7.2,
+      "apg": 4.8,
+      "spg": 1.4,
+      "bpg": 1.0,
+      "fg_pct": 0.473,
+      "ft_pct": 0.668,
+      "three_p_pct": 0.306,
+      "topg": 2.4
      },
      "salary": {
       "year_1": 5828090,
@@ -2474,17 +2474,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 72,
+      "mpg": 26.3,
+      "ppg": 11.4,
+      "rpg": 4.8,
+      "apg": 2.1,
+      "spg": 0.9,
+      "bpg": 0.1,
+      "fg_pct": 0.444,
+      "ft_pct": 0.783,
+      "three_p_pct": 0.439,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 7500000,
@@ -2515,17 +2515,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 17,
+      "mpg": 18.4,
+      "ppg": 2.3,
+      "rpg": 2.5,
+      "apg": 0.5,
+      "spg": 0.8,
+      "bpg": 0.1,
+      "fg_pct": 0.366,
+      "ft_pct": 0.778,
+      "three_p_pct": 0.2,
+      "topg": 0.3
      },
      "salary": {
       "year_1": 1570920,
@@ -2556,17 +2556,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.6,
+      "ppg": 13.2,
+      "rpg": 4.2,
+      "apg": 7.0,
+      "spg": 1.6,
+      "bpg": 0.2,
+      "fg_pct": 0.48,
+      "ft_pct": 0.735,
+      "three_p_pct": 0.377,
+      "topg": 3.1
      },
      "salary": {
       "year_1": 3192628,
@@ -2597,17 +2597,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 82,
+      "mpg": 6.1,
+      "ppg": 2.6,
+      "rpg": 0.6,
+      "apg": 1.0,
+      "spg": 0.2,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.492,
+      "ft_pct": 0.875,
+      "three_p_pct": 0.476,
+      "topg": 0.7
      },
      "salary": {
       "year_1": 5603000,
@@ -2796,17 +2796,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 80,
+      "mpg": 31.7,
+      "ppg": 14.6,
+      "rpg": 8.4,
+      "apg": 1.6,
+      "spg": 1.1,
+      "bpg": 1.3,
+      "fg_pct": 0.438,
+      "ft_pct": 0.753,
+      "three_p_pct": 0.327,
+      "topg": 1.7
      },
      "salary": {
       "year_1": 11650000,
@@ -2837,17 +2837,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 17.0,
+      "ppg": 5.9,
+      "rpg": 4.5,
+      "apg": 1.0,
+      "spg": 0.6,
+      "bpg": 0.4,
+      "fg_pct": 0.433,
+      "ft_pct": 0.677,
+      "three_p_pct": 0.182,
+      "topg": 0.9
      },
      "salary": {
       "year_1": 688474,
@@ -2875,20 +2875,20 @@
       "hn": "D",
       "df": "B-",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 16,
+      "mpg": 10.5,
+      "ppg": 3.8,
+      "rpg": 2.8,
+      "apg": 0.9,
+      "spg": 0.4,
+      "bpg": 0.2,
+      "fg_pct": 0.453,
+      "ft_pct": 0.632,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.8
      },
      "salary": {
       "year_1": 1803600,
@@ -2919,17 +2919,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 74,
+      "mpg": 34.5,
+      "ppg": 24.3,
+      "rpg": 5.4,
+      "apg": 3.0,
+      "spg": 1.6,
+      "bpg": 0.2,
+      "fg_pct": 0.47,
+      "ft_pct": 0.694,
+      "three_p_pct": 0.383,
+      "topg": 2.6
      },
      "salary": {
       "year_1": 8254375,
@@ -2960,17 +2960,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 66,
+      "mpg": 9.3,
+      "ppg": 1.5,
+      "rpg": 1.5,
+      "apg": 0.3,
+      "spg": 0.4,
+      "bpg": 0.1,
+      "fg_pct": 0.422,
+      "ft_pct": 0.636,
+      "three_p_pct": 0.438,
+      "topg": 0.5
      },
      "salary": {
       "year_1": 1803600,
@@ -3001,17 +3001,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.9,
+      "ppg": 17.8,
+      "rpg": 4.7,
+      "apg": 8.2,
+      "spg": 1.6,
+      "bpg": 0.2,
+      "fg_pct": 0.465,
+      "ft_pct": 0.707,
+      "three_p_pct": 0.333,
+      "topg": 2.9
      },
      "salary": {
       "year_1": 15070000,
@@ -3200,17 +3200,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 33.5,
+      "ppg": 18.7,
+      "rpg": 10.1,
+      "apg": 3.3,
+      "spg": 1.0,
+      "bpg": 1.5,
+      "fg_pct": 0.428,
+      "ft_pct": 0.699,
+      "three_p_pct": 0.355,
+      "topg": 2.4
      },
      "salary": {
       "year_1": 12364000,
@@ -3241,17 +3241,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 83,
+      "mpg": 20.3,
+      "ppg": 7.7,
+      "rpg": 6.0,
+      "apg": 1.1,
+      "spg": 0.6,
+      "bpg": 0.8,
+      "fg_pct": 0.439,
+      "ft_pct": 0.66,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.8
      },
      "salary": {
       "year_1": 2900000,
@@ -3279,20 +3279,20 @@
       "hn": "C-",
       "df": "B+",
       "reb": "B-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 85,
+      "mpg": 34.3,
+      "ppg": 20.8,
+      "rpg": 10.1,
+      "apg": 2.3,
+      "spg": 1.2,
+      "bpg": 1.5,
+      "fg_pct": 0.444,
+      "ft_pct": 0.706,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.5
      },
      "salary": {
       "year_1": 18084000,
@@ -3320,20 +3320,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "B-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 18.0,
+      "ppg": 7.8,
+      "rpg": 5.1,
+      "apg": 1.3,
+      "spg": 0.4,
+      "bpg": 0.2,
+      "fg_pct": 0.439,
+      "ft_pct": 0.786,
+      "three_p_pct": 0.4,
+      "topg": 1.1
      },
      "salary": {
       "year_1": 3100667,
@@ -3361,20 +3361,20 @@
       "hn": "D+",
       "df": "C",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 61,
+      "mpg": 14.2,
+      "ppg": 3.1,
+      "rpg": 3.0,
+      "apg": 0.5,
+      "spg": 0.3,
+      "bpg": 0.1,
+      "fg_pct": 0.439,
+      "ft_pct": 0.789,
+      "three_p_pct": 0.656,
+      "topg": 0.7
      },
      "salary": {
       "year_1": 2000000,
@@ -3405,17 +3405,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
+      "games": 1,
+      "mpg": 17.0,
+      "ppg": 2.0,
+      "rpg": 7.0,
+      "apg": 2.0,
       "spg": 0.0,
       "bpg": 0.0,
-      "fg_pct": 0.0,
+      "fg_pct": 0.2,
       "ft_pct": 0.0,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.0
      },
      "salary": {
       "year_1": 2500000,
@@ -3446,17 +3446,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 31.0,
+      "ppg": 8.2,
+      "rpg": 3.9,
+      "apg": 1.6,
+      "spg": 1.0,
+      "bpg": 0.1,
+      "fg_pct": 0.461,
+      "ft_pct": 0.771,
+      "three_p_pct": 0.416,
+      "topg": 1.5
      },
      "salary": {
       "year_1": 4000000,
@@ -3484,20 +3484,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 54,
+      "mpg": 15.5,
+      "ppg": 2.6,
+      "rpg": 1.8,
+      "apg": 0.6,
+      "spg": 0.9,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.452,
+      "ft_pct": 0.7,
+      "three_p_pct": 0.464,
+      "topg": 0.5
      },
      "salary": {
       "year_1": 973920,
@@ -3528,17 +3528,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 27.5,
+      "ppg": 9.4,
+      "rpg": 3.3,
+      "apg": 5.5,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.483,
+      "ft_pct": 0.676,
+      "three_p_pct": 0.376,
+      "topg": 2.2
      },
      "salary": {
       "year_1": 2333334,
@@ -3727,17 +3727,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 75,
+      "mpg": 29.1,
+      "ppg": 12.3,
+      "rpg": 7.7,
+      "apg": 2.1,
+      "spg": 0.7,
+      "bpg": 0.6,
+      "fg_pct": 0.471,
+      "ft_pct": 0.799,
+      "three_p_pct": 0.521,
+      "topg": 1.3
      },
      "salary": {
       "year_1": 8250000,
@@ -3768,17 +3768,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 29.6,
+      "ppg": 7.9,
+      "rpg": 9.6,
+      "apg": 1.4,
+      "spg": 0.8,
+      "bpg": 1.5,
+      "fg_pct": 0.462,
+      "ft_pct": 0.692,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.9
      },
      "salary": {
       "year_1": 9625000,
@@ -3809,17 +3809,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 18.2,
+      "ppg": 3.2,
+      "rpg": 4.8,
+      "apg": 0.6,
+      "spg": 0.6,
+      "bpg": 0.5,
+      "fg_pct": 0.479,
+      "ft_pct": 0.517,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.8
      },
      "salary": {
       "year_1": 1803600,
@@ -3850,17 +3850,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 80,
+      "mpg": 35.1,
+      "ppg": 28.4,
+      "rpg": 6.4,
+      "apg": 2.2,
+      "spg": 1.0,
+      "bpg": 0.1,
+      "fg_pct": 0.46,
+      "ft_pct": 0.762,
+      "three_p_pct": 0.314,
+      "topg": 1.8
      },
      "salary": {
       "year_1": 4694041,
@@ -3891,17 +3891,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 24.7,
+      "ppg": 4.7,
+      "rpg": 4.5,
+      "apg": 1.0,
+      "spg": 0.6,
+      "bpg": 1.0,
+      "fg_pct": 0.42,
+      "ft_pct": 0.694,
+      "three_p_pct": 0.295,
+      "topg": 1.2
      },
      "salary": {
       "year_1": 1836426,
@@ -3932,17 +3932,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 76,
+      "mpg": 31.8,
+      "ppg": 15.0,
+      "rpg": 5.2,
+      "apg": 3.7,
+      "spg": 0.9,
+      "bpg": 0.1,
+      "fg_pct": 0.454,
+      "ft_pct": 0.74,
+      "three_p_pct": 0.335,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 12744189,
@@ -3973,17 +3973,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 35.3,
+      "ppg": 13.8,
+      "rpg": 4.2,
+      "apg": 8.0,
+      "spg": 1.5,
+      "bpg": 0.1,
+      "fg_pct": 0.45,
+      "ft_pct": 0.69,
+      "three_p_pct": 0.407,
+      "topg": 2.9
      },
      "salary": {
       "year_1": 12500000,
@@ -4014,17 +4014,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 22.3,
+      "ppg": 5.5,
+      "rpg": 2.9,
+      "apg": 2.3,
+      "spg": 0.9,
+      "bpg": 0.1,
+      "fg_pct": 0.414,
+      "ft_pct": 0.634,
+      "three_p_pct": 0.355,
+      "topg": 1.3
      },
      "salary": {
       "year_1": 3024000,
@@ -4213,17 +4213,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 25.5,
+      "ppg": 10.8,
+      "rpg": 8.2,
+      "apg": 1.1,
+      "spg": 1.0,
+      "bpg": 1.3,
+      "fg_pct": 0.444,
+      "ft_pct": 0.771,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.6
      },
      "salary": {
       "year_1": 3491768,
@@ -4254,17 +4254,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 74,
+      "mpg": 22.2,
+      "ppg": 7.7,
+      "rpg": 6.0,
+      "apg": 1.1,
+      "spg": 0.8,
+      "bpg": 0.8,
+      "fg_pct": 0.399,
+      "ft_pct": 0.618,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.6
      },
      "salary": {
       "year_1": 960840,
@@ -4295,17 +4295,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 80,
+      "mpg": 30.3,
+      "ppg": 15.3,
+      "rpg": 8.2,
+      "apg": 1.9,
+      "spg": 0.8,
+      "bpg": 0.5,
+      "fg_pct": 0.458,
+      "ft_pct": 0.681,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.4
      },
      "salary": {
       "year_1": 20718750,
@@ -4336,17 +4336,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 74,
+      "mpg": 18.2,
+      "ppg": 6.1,
+      "rpg": 5.2,
+      "apg": 0.8,
+      "spg": 0.5,
+      "bpg": 0.4,
+      "fg_pct": 0.437,
+      "ft_pct": 0.694,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.1
      },
      "salary": {
       "year_1": 2501070,
@@ -4377,10 +4377,10 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
+      "games": 2,
+      "mpg": 3.0,
       "ppg": 0.0,
-      "rpg": 0.0,
+      "rpg": 0.5,
       "apg": 0.0,
       "spg": 0.0,
       "bpg": 0.0,
@@ -4415,7 +4415,7 @@
       "hn": "D",
       "df": "C-",
       "reb": "C",
-      "pot": "B"
+      "pot": "F"
      },
      "season_stats": {
       "games": 0,
@@ -4456,20 +4456,20 @@
       "hn": "A-",
       "df": "B-",
       "reb": "C-",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 35.3,
+      "ppg": 14.8,
+      "rpg": 5.0,
+      "apg": 7.4,
+      "spg": 2.1,
+      "bpg": 0.1,
+      "fg_pct": 0.467,
+      "ft_pct": 0.742,
+      "three_p_pct": 0.333,
+      "topg": 3.7
      },
      "salary": {
       "year_1": 3380160,
@@ -4500,17 +4500,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 23.2,
+      "ppg": 7.6,
+      "rpg": 2.3,
+      "apg": 2.4,
+      "spg": 1.0,
+      "bpg": 0.1,
+      "fg_pct": 0.451,
+      "ft_pct": 0.772,
+      "three_p_pct": 0.316,
+      "topg": 1.4
      },
      "salary": {
       "year_1": 2950000,
@@ -4541,17 +4541,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 30.9,
+      "ppg": 10.5,
+      "rpg": 4.4,
+      "apg": 2.6,
+      "spg": 1.0,
+      "bpg": 0.2,
+      "fg_pct": 0.443,
+      "ft_pct": 0.637,
+      "three_p_pct": 0.353,
+      "topg": 1.8
      },
      "salary": {
       "year_1": 3153120,
@@ -4737,20 +4737,20 @@
       "hn": "D-",
       "df": "C+",
       "reb": "B-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 26.5,
+      "ppg": 9.4,
+      "rpg": 7.9,
+      "apg": 1.3,
+      "spg": 0.9,
+      "bpg": 1.2,
+      "fg_pct": 0.402,
+      "ft_pct": 0.657,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.8
      },
      "salary": {
       "year_1": 4214241,
@@ -4778,20 +4778,20 @@
       "hn": "C",
       "df": "B-",
       "reb": "B-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.2,
+      "ppg": 17.5,
+      "rpg": 9.6,
+      "apg": 3.6,
+      "spg": 1.0,
+      "bpg": 0.7,
+      "fg_pct": 0.468,
+      "ft_pct": 0.689,
+      "three_p_pct": 0.333,
+      "topg": 2.4
      },
      "salary": {
       "year_1": 12348596,
@@ -4819,20 +4819,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 67,
+      "mpg": 24.9,
+      "ppg": 13.6,
+      "rpg": 3.9,
+      "apg": 1.3,
+      "spg": 0.8,
+      "bpg": 0.1,
+      "fg_pct": 0.437,
+      "ft_pct": 0.743,
+      "three_p_pct": 0.335,
+      "topg": 1.3
      },
      "salary": {
       "year_1": 8125000,
@@ -4863,17 +4863,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 22,
+      "mpg": 34.3,
+      "ppg": 22.4,
+      "rpg": 5.5,
+      "apg": 3.5,
+      "spg": 0.8,
+      "bpg": 0.2,
+      "fg_pct": 0.469,
+      "ft_pct": 0.778,
+      "three_p_pct": 0.43,
+      "topg": 2.9
      },
      "salary": {
       "year_1": 16901500,
@@ -4904,17 +4904,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.2,
+      "ppg": 11.2,
+      "rpg": 4.2,
+      "apg": 6.2,
+      "spg": 1.7,
+      "bpg": 0.2,
+      "fg_pct": 0.436,
+      "ft_pct": 0.769,
+      "three_p_pct": 0.373,
+      "topg": 3.2
      },
      "salary": {
       "year_1": 5400000,
@@ -4942,20 +4942,20 @@
       "hn": "C",
       "df": "C+",
       "reb": "D",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 68,
+      "mpg": 26.5,
+      "ppg": 7.1,
+      "rpg": 3.4,
+      "apg": 1.6,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.419,
+      "ft_pct": 0.783,
+      "three_p_pct": 0.364,
+      "topg": 1.4
      },
      "salary": {
       "year_1": 3348000,
@@ -5144,17 +5144,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 29.0,
+      "ppg": 6.0,
+      "rpg": 9.1,
+      "apg": 1.4,
+      "spg": 1.0,
+      "bpg": 0.3,
+      "fg_pct": 0.433,
+      "ft_pct": 0.633,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.5
      },
      "salary": {
       "year_1": 5500000,
@@ -5182,20 +5182,20 @@
       "hn": "D-",
       "df": "B-",
       "reb": "B-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 77,
+      "mpg": 27.6,
+      "ppg": 8.4,
+      "rpg": 8.2,
+      "apg": 1.3,
+      "spg": 0.9,
+      "bpg": 1.1,
+      "fg_pct": 0.399,
+      "ft_pct": 0.608,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.6
      },
      "salary": {
       "year_1": 5252065,
@@ -5226,17 +5226,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 26.4,
+      "ppg": 8.1,
+      "rpg": 7.7,
+      "apg": 1.4,
+      "spg": 0.8,
+      "bpg": 0.1,
+      "fg_pct": 0.437,
+      "ft_pct": 0.732,
+      "three_p_pct": 0.509,
+      "topg": 1.4
      },
      "salary": {
       "year_1": 8285714,
@@ -5267,17 +5267,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 22.0,
+      "ppg": 6.2,
+      "rpg": 6.3,
+      "apg": 1.0,
+      "spg": 0.7,
+      "bpg": 0.6,
+      "fg_pct": 0.39,
+      "ft_pct": 0.783,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.1
      },
      "salary": {
       "year_1": 7821482,
@@ -5305,20 +5305,20 @@
       "hn": "C",
       "df": "B-",
       "reb": "C-",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 26.5,
+      "ppg": 11.8,
+      "rpg": 3.7,
+      "apg": 2.1,
+      "spg": 1.1,
+      "bpg": 0.2,
+      "fg_pct": 0.449,
+      "ft_pct": 0.632,
+      "three_p_pct": 0.414,
+      "topg": 1.4
      },
      "salary": {
       "year_1": 6120000,
@@ -5346,20 +5346,20 @@
       "hn": "C+",
       "df": "B",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.9,
+      "ppg": 28.5,
+      "rpg": 5.5,
+      "apg": 4.7,
+      "spg": 1.6,
+      "bpg": 0.1,
+      "fg_pct": 0.484,
+      "ft_pct": 0.774,
+      "three_p_pct": 0.366,
+      "topg": 2.1
      },
      "salary": {
       "year_1": 17718750,
@@ -5387,20 +5387,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 45,
+      "mpg": 13.6,
+      "ppg": 4.0,
+      "rpg": 2.0,
+      "apg": 0.8,
+      "spg": 0.4,
+      "bpg": 0.1,
+      "fg_pct": 0.476,
+      "ft_pct": 0.828,
+      "three_p_pct": 0.436,
+      "topg": 0.7
      },
      "salary": {
       "year_1": 4018182,
@@ -5428,20 +5428,20 @@
       "hn": "A-",
       "df": "B+",
       "reb": "C-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 34.3,
+      "ppg": 11.9,
+      "rpg": 3.9,
+      "apg": 7.6,
+      "spg": 1.7,
+      "bpg": 0.2,
+      "fg_pct": 0.419,
+      "ft_pct": 0.691,
+      "three_p_pct": 0.275,
+      "topg": 2.7
      },
      "salary": {
       "year_1": 5850000,
@@ -5472,17 +5472,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 9.7,
+      "ppg": 2.5,
+      "rpg": 1.0,
+      "apg": 0.5,
+      "spg": 0.4,
+      "bpg": 0.1,
+      "fg_pct": 0.415,
+      "ft_pct": 0.735,
+      "three_p_pct": 0.242,
+      "topg": 0.5
      },
      "salary": {
       "year_1": 799509,
@@ -5668,20 +5668,20 @@
       "hn": "D",
       "df": "B-",
       "reb": "B",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 27.7,
+      "ppg": 5.1,
+      "rpg": 9.0,
+      "apg": 1.4,
+      "spg": 0.9,
+      "bpg": 0.9,
+      "fg_pct": 0.4,
+      "ft_pct": 0.617,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.6
      },
      "salary": {
       "year_1": 1986960,
@@ -5709,20 +5709,20 @@
       "hn": "F+",
       "df": "B",
       "reb": "A-",
-      "pot": "D"
+      "pot": "F"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 76,
+      "mpg": 26.0,
+      "ppg": 5.1,
+      "rpg": 8.4,
+      "apg": 1.0,
+      "spg": 0.7,
+      "bpg": 1.3,
+      "fg_pct": 0.441,
+      "ft_pct": 0.667,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.3
      },
      "salary": {
       "year_1": 2210000,
@@ -5753,17 +5753,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 50,
+      "mpg": 30.0,
+      "ppg": 10.0,
+      "rpg": 9.2,
+      "apg": 2.1,
+      "spg": 0.9,
+      "bpg": 0.9,
+      "fg_pct": 0.442,
+      "ft_pct": 0.741,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.9
      },
      "salary": {
       "year_1": 5883600,
@@ -5794,17 +5794,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 39.7,
+      "ppg": 26.3,
+      "rpg": 5.9,
+      "apg": 5.6,
+      "spg": 1.9,
+      "bpg": 0.9,
+      "fg_pct": 0.488,
+      "ft_pct": 0.686,
+      "three_p_pct": 0.34,
+      "topg": 2.7
      },
      "salary": {
       "year_1": 3841443,
@@ -5832,20 +5832,20 @@
       "hn": "C",
       "df": "C",
       "reb": "C-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 35.5,
+      "ppg": 20.7,
+      "rpg": 5.1,
+      "apg": 3.0,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.495,
+      "ft_pct": 0.734,
+      "three_p_pct": 0.375,
+      "topg": 2.1
      },
      "salary": {
       "year_1": 13260000,
@@ -5876,17 +5876,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 19.0,
+      "ppg": 4.4,
+      "rpg": 2.9,
+      "apg": 1.2,
+      "spg": 0.6,
+      "bpg": 0.1,
+      "fg_pct": 0.431,
+      "ft_pct": 0.607,
+      "three_p_pct": 0.367,
+      "topg": 1.0
      },
      "salary": {
       "year_1": 2600000,
@@ -5917,17 +5917,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
+      "games": 10,
+      "mpg": 2.5,
+      "ppg": 0.6,
+      "rpg": 0.4,
+      "apg": 0.2,
       "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
+      "bpg": 0.2,
+      "fg_pct": 0.429,
       "ft_pct": 0.0,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.1
      },
      "salary": {
       "year_1": 1620000,
@@ -6113,20 +6113,20 @@
       "hn": "F+",
       "df": "C",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 18.0,
+      "ppg": 9.4,
+      "rpg": 4.5,
+      "apg": 0.8,
+      "spg": 0.5,
+      "bpg": 0.5,
+      "fg_pct": 0.489,
+      "ft_pct": 0.664,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.5
      },
      "salary": {
       "year_1": 8171103,
@@ -6157,17 +6157,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 29.6,
+      "ppg": 5.1,
+      "rpg": 9.5,
+      "apg": 1.3,
+      "spg": 0.7,
+      "bpg": 0.9,
+      "fg_pct": 0.413,
+      "ft_pct": 0.699,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.7
      },
      "salary": {
       "year_1": 945600,
@@ -6195,20 +6195,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "B+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 32.8,
+      "ppg": 20.6,
+      "rpg": 10.2,
+      "apg": 2.6,
+      "spg": 1.1,
+      "bpg": 0.3,
+      "fg_pct": 0.48,
+      "ft_pct": 0.753,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.1
      },
      "salary": {
       "year_1": 11260483,
@@ -6239,17 +6239,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 17.0,
+      "ppg": 5.8,
+      "rpg": 4.4,
+      "apg": 1.3,
+      "spg": 0.5,
+      "bpg": 0.2,
+      "fg_pct": 0.439,
+      "ft_pct": 0.705,
+      "three_p_pct": 0.25,
+      "topg": 1.0
      },
      "salary": {
       "year_1": 5400000,
@@ -6277,20 +6277,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
+      "games": 6,
+      "mpg": 4.0,
+      "ppg": 0.3,
+      "rpg": 0.8,
+      "apg": 0.3,
       "spg": 0.0,
       "bpg": 0.0,
-      "fg_pct": 0.0,
+      "fg_pct": 1.0,
       "ft_pct": 0.0,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.2
      },
      "salary": {
       "year_1": 2793103,
@@ -6318,20 +6318,20 @@
       "hn": "C",
       "df": "B",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 35.3,
+      "ppg": 21.8,
+      "rpg": 5.8,
+      "apg": 4.3,
+      "spg": 1.4,
+      "bpg": 0.3,
+      "fg_pct": 0.47,
+      "ft_pct": 0.768,
+      "three_p_pct": 0.428,
+      "topg": 2.3
      },
      "salary": {
       "year_1": 15101625,
@@ -6362,14 +6362,14 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 5,
+      "mpg": 2.2,
+      "ppg": 0.4,
+      "rpg": 0.6,
+      "apg": 0.2,
+      "spg": 0.2,
       "bpg": 0.0,
-      "fg_pct": 0.0,
+      "fg_pct": 0.5,
       "ft_pct": 0.0,
       "three_p_pct": 0.0,
       "topg": 0.0
@@ -6400,20 +6400,20 @@
       "hn": "C",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 31.5,
+      "ppg": 9.0,
+      "rpg": 3.8,
+      "apg": 2.2,
+      "spg": 1.2,
+      "bpg": 0.1,
+      "fg_pct": 0.448,
+      "ft_pct": 0.727,
+      "three_p_pct": 0.323,
+      "topg": 1.5
      },
      "salary": {
       "year_1": 6364400,
@@ -6441,20 +6441,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 80,
+      "mpg": 21.7,
+      "ppg": 3.1,
+      "rpg": 3.0,
+      "apg": 0.9,
+      "spg": 0.9,
+      "bpg": 0.2,
+      "fg_pct": 0.416,
+      "ft_pct": 0.729,
+      "three_p_pct": 0.4,
+      "topg": 0.6
      },
      "salary": {
       "year_1": 3300000,
@@ -6485,17 +6485,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 26.5,
+      "ppg": 11.9,
+      "rpg": 2.7,
+      "apg": 4.0,
+      "spg": 1.0,
+      "bpg": 0.1,
+      "fg_pct": 0.449,
+      "ft_pct": 0.64,
+      "three_p_pct": 0.339,
+      "topg": 2.6
      },
      "salary": {
       "year_1": 688474,
@@ -6526,17 +6526,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 21.7,
+      "ppg": 6.4,
+      "rpg": 2.1,
+      "apg": 2.8,
+      "spg": 0.8,
+      "bpg": 0.1,
+      "fg_pct": 0.46,
+      "ft_pct": 0.659,
+      "three_p_pct": 0.348,
+      "topg": 1.8
      },
      "salary": {
       "year_1": 1793160,
@@ -6725,17 +6725,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 25.5,
+      "ppg": 6.7,
+      "rpg": 7.1,
+      "apg": 1.1,
+      "spg": 0.7,
+      "bpg": 1.2,
+      "fg_pct": 0.398,
+      "ft_pct": 0.701,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.8
      },
      "salary": {
       "year_1": 1689409,
@@ -6763,20 +6763,20 @@
       "hn": "D",
       "df": "B-",
       "reb": "C+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 31,
+      "mpg": 7.8,
+      "ppg": 2.5,
+      "rpg": 2.2,
+      "apg": 0.5,
+      "spg": 0.2,
+      "bpg": 0.5,
+      "fg_pct": 0.408,
+      "ft_pct": 0.737,
+      "three_p_pct": 1.0,
+      "topg": 0.5
      },
      "salary": {
       "year_1": 5400000,
@@ -6807,17 +6807,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 31.7,
+      "ppg": 16.4,
+      "rpg": 7.6,
+      "apg": 2.2,
+      "spg": 1.0,
+      "bpg": 1.0,
+      "fg_pct": 0.421,
+      "ft_pct": 0.616,
+      "three_p_pct": 0.301,
+      "topg": 2.5
      },
      "salary": {
       "year_1": 5525000,
@@ -6845,20 +6845,20 @@
       "hn": "C",
       "df": "B",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 28.1,
+      "ppg": 13.7,
+      "rpg": 4.8,
+      "apg": 1.9,
+      "spg": 1.0,
+      "bpg": 0.2,
+      "fg_pct": 0.483,
+      "ft_pct": 0.674,
+      "three_p_pct": 0.286,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 16901500,
@@ -6889,17 +6889,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 26.7,
+      "ppg": 9.4,
+      "rpg": 4.5,
+      "apg": 2.4,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.436,
+      "ft_pct": 0.667,
+      "three_p_pct": 0.241,
+      "topg": 1.7
      },
      "salary": {
       "year_1": 2201640,
@@ -6927,20 +6927,20 @@
       "hn": "C-",
       "df": "A-",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 25.8,
+      "ppg": 6.7,
+      "rpg": 4.4,
+      "apg": 1.3,
+      "spg": 1.4,
+      "bpg": 0.3,
+      "fg_pct": 0.408,
+      "ft_pct": 0.693,
+      "three_p_pct": 0.206,
+      "topg": 1.1
      },
      "salary": {
       "year_1": 1037280,
@@ -6971,17 +6971,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 79,
+      "mpg": 33.5,
+      "ppg": 10.0,
+      "rpg": 4.0,
+      "apg": 6.3,
+      "spg": 1.9,
+      "bpg": 0.1,
+      "fg_pct": 0.424,
+      "ft_pct": 0.745,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.8
      },
      "salary": {
       "year_1": 4400000,
@@ -7012,17 +7012,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 15.8,
+      "ppg": 2.8,
+      "rpg": 2.2,
+      "apg": 0.5,
+      "spg": 0.7,
+      "bpg": 0.1,
+      "fg_pct": 0.431,
+      "ft_pct": 0.705,
+      "three_p_pct": 0.378,
+      "topg": 1.0
      },
      "salary": {
       "year_1": 771751,
@@ -7208,20 +7208,20 @@
       "hn": "D",
       "df": "B",
       "reb": "B",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 63,
+      "mpg": 33.5,
+      "ppg": 15.4,
+      "rpg": 10.3,
+      "apg": 2.2,
+      "spg": 0.8,
+      "bpg": 1.6,
+      "fg_pct": 0.455,
+      "ft_pct": 0.676,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.1
      },
      "salary": {
       "year_1": 9442697,
@@ -7252,17 +7252,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 83,
+      "mpg": 23.7,
+      "ppg": 3.3,
+      "rpg": 5.9,
+      "apg": 1.2,
+      "spg": 0.5,
+      "bpg": 1.5,
+      "fg_pct": 0.411,
+      "ft_pct": 0.758,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.0
      },
      "salary": {
       "year_1": 688474,
@@ -7293,17 +7293,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 83,
+      "mpg": 12.5,
+      "ppg": 2.3,
+      "rpg": 3.5,
+      "apg": 0.4,
+      "spg": 0.3,
+      "bpg": 0.8,
+      "fg_pct": 0.435,
+      "ft_pct": 0.639,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.6
      },
      "salary": {
       "year_1": 11666667,
@@ -7334,17 +7334,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 23,
+      "mpg": 8.7,
+      "ppg": 3.0,
+      "rpg": 2.8,
+      "apg": 0.2,
+      "spg": 0.3,
+      "bpg": 0.3,
+      "fg_pct": 0.441,
+      "ft_pct": 0.833,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.8
      },
      "salary": {
       "year_1": 1887600,
@@ -7375,17 +7375,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 76,
+      "mpg": 33.6,
+      "ppg": 21.6,
+      "rpg": 10.1,
+      "apg": 3.4,
+      "spg": 1.2,
+      "bpg": 1.8,
+      "fg_pct": 0.464,
+      "ft_pct": 0.77,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.4
      },
      "salary": {
       "year_1": 14248000,
@@ -7413,20 +7413,20 @@
       "hn": "C",
       "df": "A-",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 83,
+      "mpg": 35.5,
+      "ppg": 14.0,
+      "rpg": 7.3,
+      "apg": 3.0,
+      "spg": 1.2,
+      "bpg": 1.9,
+      "fg_pct": 0.439,
+      "ft_pct": 0.652,
+      "three_p_pct": 0.315,
+      "topg": 2.3
      },
      "salary": {
       "year_1": 12338438,
@@ -7457,17 +7457,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 82,
+      "mpg": 7.2,
+      "ppg": 2.3,
+      "rpg": 1.3,
+      "apg": 0.5,
+      "spg": 0.3,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.497,
+      "ft_pct": 0.735,
+      "three_p_pct": 0.625,
+      "topg": 0.4
      },
      "salary": {
       "year_1": 2889000,
@@ -7495,20 +7495,20 @@
       "hn": "C",
       "df": "C+",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 83,
+      "mpg": 31.2,
+      "ppg": 9.3,
+      "rpg": 3.5,
+      "apg": 4.4,
+      "spg": 1.2,
+      "bpg": 0.2,
+      "fg_pct": 0.476,
+      "ft_pct": 0.634,
+      "three_p_pct": 0.373,
+      "topg": 2.4
      },
      "salary": {
       "year_1": 5883600,
@@ -7539,17 +7539,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 83,
+      "mpg": 10.6,
+      "ppg": 3.3,
+      "rpg": 0.9,
+      "apg": 1.0,
+      "spg": 0.3,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.472,
+      "ft_pct": 0.75,
+      "three_p_pct": 0.442,
+      "topg": 0.9
      },
      "salary": {
       "year_1": 729000,
@@ -7738,17 +7738,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 83,
+      "mpg": 27.1,
+      "ppg": 8.0,
+      "rpg": 8.5,
+      "apg": 1.4,
+      "spg": 1.0,
+      "bpg": 2.0,
+      "fg_pct": 0.407,
+      "ft_pct": 0.693,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.8
      },
      "salary": {
       "year_1": 3500000,
@@ -7779,17 +7779,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 81,
+      "mpg": 25.7,
+      "ppg": 8.9,
+      "rpg": 7.7,
+      "apg": 1.1,
+      "spg": 1.0,
+      "bpg": 0.9,
+      "fg_pct": 0.429,
+      "ft_pct": 0.693,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.3
      },
      "salary": {
       "year_1": 688474,
@@ -7820,17 +7820,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 45,
+      "mpg": 6.3,
+      "ppg": 1.3,
+      "rpg": 2.1,
+      "apg": 0.1,
+      "spg": 0.2,
+      "bpg": 0.1,
+      "fg_pct": 0.434,
+      "ft_pct": 0.611,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.2
      },
      "salary": {
       "year_1": 688474,
@@ -7858,20 +7858,20 @@
       "hn": "C-",
       "df": "B",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 83,
+      "mpg": 29.9,
+      "ppg": 12.4,
+      "rpg": 8.7,
+      "apg": 1.9,
+      "spg": 1.2,
+      "bpg": 1.1,
+      "fg_pct": 0.405,
+      "ft_pct": 0.67,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.6
      },
      "salary": {
       "year_1": 11818182,
@@ -7902,17 +7902,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 74,
+      "mpg": 25.4,
+      "ppg": 4.4,
+      "rpg": 4.2,
+      "apg": 0.8,
+      "spg": 1.2,
+      "bpg": 0.1,
+      "fg_pct": 0.427,
+      "ft_pct": 0.731,
+      "three_p_pct": 0.403,
+      "topg": 0.9
      },
      "salary": {
       "year_1": 6392100,
@@ -7940,20 +7940,20 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 72,
+      "mpg": 19.2,
+      "ppg": 4.6,
+      "rpg": 3.7,
+      "apg": 1.4,
+      "spg": 0.7,
+      "bpg": 0.1,
+      "fg_pct": 0.443,
+      "ft_pct": 0.769,
+      "three_p_pct": 0.387,
+      "topg": 0.5
      },
      "salary": {
       "year_1": 1375000,
@@ -7984,17 +7984,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 57,
+      "mpg": 11.7,
+      "ppg": 2.6,
+      "rpg": 1.8,
+      "apg": 0.3,
+      "spg": 0.4,
+      "bpg": 0.1,
+      "fg_pct": 0.42,
+      "ft_pct": 0.923,
+      "three_p_pct": 0.553,
+      "topg": 0.4
      },
      "salary": {
       "year_1": 1188000,
@@ -8025,17 +8025,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 35.7,
+      "ppg": 28.2,
+      "rpg": 5.5,
+      "apg": 2.4,
+      "spg": 1.3,
+      "bpg": 0.2,
+      "fg_pct": 0.466,
+      "ft_pct": 0.766,
+      "three_p_pct": 0.377,
+      "topg": 2.2
      },
      "salary": {
       "year_1": 14611570,
@@ -8066,17 +8066,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 71,
+      "mpg": 35.3,
+      "ppg": 19.6,
+      "rpg": 4.4,
+      "apg": 8.9,
+      "spg": 1.3,
+      "bpg": 0.2,
+      "fg_pct": 0.469,
+      "ft_pct": 0.82,
+      "three_p_pct": 0.394,
+      "topg": 3.2
      },
      "salary": {
       "year_1": 10500000,
@@ -8104,20 +8104,20 @@
       "hn": "B-",
       "df": "B-",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 83,
+      "mpg": 24.6,
+      "ppg": 7.6,
+      "rpg": 3.5,
+      "apg": 3.1,
+      "spg": 1.2,
+      "bpg": 0.1,
+      "fg_pct": 0.427,
+      "ft_pct": 0.658,
+      "three_p_pct": 0.351,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 4200000,
@@ -8306,17 +8306,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 78,
+      "mpg": 34.0,
+      "ppg": 21.6,
+      "rpg": 11.2,
+      "apg": 2.3,
+      "spg": 1.0,
+      "bpg": 1.3,
+      "fg_pct": 0.5,
+      "ft_pct": 0.656,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.8
      },
      "salary": {
       "year_1": 20000000,
@@ -8344,20 +8344,20 @@
       "hn": "D-",
       "df": "C+",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 77,
+      "mpg": 29.6,
+      "ppg": 6.9,
+      "rpg": 7.1,
+      "apg": 1.7,
+      "spg": 0.8,
+      "bpg": 1.5,
+      "fg_pct": 0.419,
+      "ft_pct": 0.676,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.1
      },
      "salary": {
       "year_1": 5400000,
@@ -8388,17 +8388,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 80,
+      "mpg": 33.6,
+      "ppg": 13.6,
+      "rpg": 6.4,
+      "apg": 1.9,
+      "spg": 1.5,
+      "bpg": 0.3,
+      "fg_pct": 0.451,
+      "ft_pct": 0.723,
+      "three_p_pct": 0.335,
+      "topg": 1.3
      },
      "salary": {
       "year_1": 1667603,
@@ -8429,17 +8429,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 6.4,
+      "ppg": 1.7,
+      "rpg": 0.9,
+      "apg": 0.4,
+      "spg": 0.2,
+      "bpg": 0.1,
+      "fg_pct": 0.411,
+      "ft_pct": 0.609,
+      "three_p_pct": 0.4,
+      "topg": 0.4
      },
      "salary": {
       "year_1": 1886113,
@@ -8470,17 +8470,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 36.1,
+      "ppg": 24.6,
+      "rpg": 6.3,
+      "apg": 4.5,
+      "spg": 1.1,
+      "bpg": 0.2,
+      "fg_pct": 0.479,
+      "ft_pct": 0.701,
+      "three_p_pct": 0.358,
+      "topg": 2.3
      },
      "salary": {
       "year_1": 15101625,
@@ -8508,20 +8508,20 @@
       "hn": "B",
       "df": "C+",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 76,
+      "mpg": 33.0,
+      "ppg": 10.9,
+      "rpg": 3.7,
+      "apg": 6.5,
+      "spg": 1.4,
+      "bpg": 0.1,
+      "fg_pct": 0.489,
+      "ft_pct": 0.768,
+      "three_p_pct": 0.319,
+      "topg": 2.5
      },
      "salary": {
       "year_1": 4100000,
@@ -8552,17 +8552,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 24.5,
+      "ppg": 5.0,
+      "rpg": 3.2,
+      "apg": 4.5,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.451,
+      "ft_pct": 0.8,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.8
      },
      "salary": {
       "year_1": 3481920,
@@ -8751,17 +8751,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 27.2,
+      "ppg": 7.5,
+      "rpg": 8.2,
+      "apg": 1.4,
+      "spg": 0.9,
+      "bpg": 0.9,
+      "fg_pct": 0.439,
+      "ft_pct": 0.704,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.8
      },
      "salary": {
       "year_1": 9000000,
@@ -8789,20 +8789,20 @@
       "hn": "D-",
       "df": "B-",
       "reb": "B-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 26.5,
+      "ppg": 11.4,
+      "rpg": 8.1,
+      "apg": 1.5,
+      "spg": 0.9,
+      "bpg": 1.2,
+      "fg_pct": 0.462,
+      "ft_pct": 0.697,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.1
      },
      "salary": {
       "year_1": 5883600,
@@ -8830,20 +8830,20 @@
       "hn": "D-",
       "df": "B",
       "reb": "B",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 72,
+      "mpg": 22.9,
+      "ppg": 5.7,
+      "rpg": 7.1,
+      "apg": 1.1,
+      "spg": 0.8,
+      "bpg": 0.9,
+      "fg_pct": 0.433,
+      "ft_pct": 0.655,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.5
      },
      "salary": {
       "year_1": 1998000,
@@ -8874,17 +8874,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 69,
+      "mpg": 7.3,
+      "ppg": 2.3,
+      "rpg": 1.9,
+      "apg": 0.3,
+      "spg": 0.2,
+      "bpg": 0.2,
+      "fg_pct": 0.442,
+      "ft_pct": 0.642,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.5
      },
      "salary": {
       "year_1": 1006800,
@@ -8915,17 +8915,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 66,
+      "mpg": 33.4,
+      "ppg": 17.8,
+      "rpg": 5.3,
+      "apg": 3.7,
+      "spg": 1.0,
+      "bpg": 0.2,
+      "fg_pct": 0.449,
+      "ft_pct": 0.71,
+      "three_p_pct": 0.386,
+      "topg": 2.3
      },
      "salary": {
       "year_1": 5883600,
@@ -8953,20 +8953,20 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 79,
+      "mpg": 27.6,
+      "ppg": 8.6,
+      "rpg": 4.1,
+      "apg": 1.9,
+      "spg": 0.8,
+      "bpg": 0.1,
+      "fg_pct": 0.426,
+      "ft_pct": 0.757,
+      "three_p_pct": 0.39,
+      "topg": 1.4
      },
      "salary": {
       "year_1": 8640000,
@@ -8994,20 +8994,20 @@
       "hn": "D+",
       "df": "C+",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 25,
+      "mpg": 16.8,
+      "ppg": 2.7,
+      "rpg": 1.7,
+      "apg": 0.6,
+      "spg": 0.7,
+      "bpg": 0.5,
+      "fg_pct": 0.453,
+      "ft_pct": 0.455,
+      "three_p_pct": 0.417,
+      "topg": 0.8
      },
      "salary": {
       "year_1": 1092600,
@@ -9038,17 +9038,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 35.3,
+      "ppg": 14.9,
+      "rpg": 4.3,
+      "apg": 6.5,
+      "spg": 1.4,
+      "bpg": 0.2,
+      "fg_pct": 0.465,
+      "ft_pct": 0.741,
+      "three_p_pct": 0.407,
+      "topg": 2.8
      },
      "salary": {
       "year_1": 1920000,
@@ -9234,20 +9234,20 @@
       "hn": "D-",
       "df": "B",
       "reb": "B+",
-      "pot": "F"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 77,
+      "mpg": 27.0,
+      "ppg": 8.3,
+      "rpg": 9.4,
+      "apg": 1.4,
+      "spg": 0.7,
+      "bpg": 1.6,
+      "fg_pct": 0.436,
+      "ft_pct": 0.674,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.9
      },
      "salary": {
       "year_1": 9464307,
@@ -9275,20 +9275,20 @@
       "hn": "D",
       "df": "C+",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 21.7,
+      "ppg": 6.8,
+      "rpg": 6.5,
+      "apg": 1.1,
+      "spg": 0.7,
+      "bpg": 0.6,
+      "fg_pct": 0.405,
+      "ft_pct": 0.661,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.4
      },
      "salary": {
       "year_1": 8287500,
@@ -9319,17 +9319,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 16,
+      "mpg": 5.6,
+      "ppg": 1.9,
+      "rpg": 1.8,
+      "apg": 0.1,
+      "spg": 0.2,
+      "bpg": 0.4,
+      "fg_pct": 0.571,
+      "ft_pct": 0.667,
+      "three_p_pct": 0.5,
+      "topg": 0.5
      },
      "salary": {
       "year_1": 11532038,
@@ -9401,17 +9401,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 17.4,
+      "ppg": 4.5,
+      "rpg": 4.8,
+      "apg": 0.9,
+      "spg": 0.4,
+      "bpg": 0.6,
+      "fg_pct": 0.45,
+      "ft_pct": 0.637,
+      "three_p_pct": 0.308,
+      "topg": 1.0
      },
      "salary": {
       "year_1": 688474,
@@ -9439,20 +9439,20 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 77,
+      "mpg": 25.3,
+      "ppg": 5.9,
+      "rpg": 4.1,
+      "apg": 0.9,
+      "spg": 0.9,
+      "bpg": 0.1,
+      "fg_pct": 0.417,
+      "ft_pct": 0.562,
+      "three_p_pct": 0.329,
+      "topg": 0.9
      },
      "salary": {
       "year_1": 7520000,
@@ -9480,7 +9480,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C-",
-      "pot": "D"
+      "pot": "F"
      },
      "season_stats": {
       "games": 0,
@@ -9524,17 +9524,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 35.1,
+      "ppg": 11.1,
+      "rpg": 4.3,
+      "apg": 2.9,
+      "spg": 1.7,
+      "bpg": 0.2,
+      "fg_pct": 0.446,
+      "ft_pct": 0.639,
+      "three_p_pct": 0.329,
+      "topg": 2.2
      },
      "salary": {
       "year_1": 688474,
@@ -9565,17 +9565,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 23.2,
+      "ppg": 8.2,
+      "rpg": 3.2,
+      "apg": 1.8,
+      "spg": 1.0,
+      "bpg": 0.1,
+      "fg_pct": 0.458,
+      "ft_pct": 0.722,
+      "three_p_pct": 0.353,
+      "topg": 1.8
      },
      "salary": {
       "year_1": 1048800,
@@ -9606,17 +9606,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 26.7,
+      "ppg": 10.7,
+      "rpg": 3.3,
+      "apg": 4.5,
+      "spg": 1.2,
+      "bpg": 0.2,
+      "fg_pct": 0.434,
+      "ft_pct": 0.664,
+      "three_p_pct": 0.342,
+      "topg": 2.5
      },
      "salary": {
       "year_1": 1185480,
@@ -9647,17 +9647,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 82,
+      "mpg": 7.6,
+      "ppg": 3.0,
+      "rpg": 0.8,
+      "apg": 1.1,
+      "spg": 0.3,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.398,
+      "ft_pct": 0.697,
+      "three_p_pct": 0.212,
+      "topg": 0.8
      },
      "salary": {
       "year_1": 688474,
@@ -9846,17 +9846,17 @@
       "pot": "F"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 75,
+      "mpg": 23.5,
+      "ppg": 4.5,
+      "rpg": 6.5,
+      "apg": 1.0,
+      "spg": 0.6,
+      "bpg": 0.9,
+      "fg_pct": 0.456,
+      "ft_pct": 0.67,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.9
      },
      "salary": {
       "year_1": 3500000,
@@ -9887,17 +9887,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 27.1,
+      "ppg": 4.8,
+      "rpg": 6.2,
+      "apg": 1.2,
+      "spg": 1.0,
+      "bpg": 1.1,
+      "fg_pct": 0.432,
+      "ft_pct": 0.702,
+      "three_p_pct": 0.259,
+      "topg": 1.0
      },
      "salary": {
       "year_1": 3315000,
@@ -9928,17 +9928,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 80,
+      "mpg": 33.8,
+      "ppg": 22.2,
+      "rpg": 5.1,
+      "apg": 3.2,
+      "spg": 1.5,
+      "bpg": 0.2,
+      "fg_pct": 0.463,
+      "ft_pct": 0.683,
+      "three_p_pct": 0.368,
+      "topg": 2.2
      },
      "salary": {
       "year_1": 7526316,
@@ -9966,20 +9966,20 @@
       "hn": "C",
       "df": "C+",
       "reb": "C-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 31.1,
+      "ppg": 15.3,
+      "rpg": 4.3,
+      "apg": 3.7,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.446,
+      "ft_pct": 0.701,
+      "three_p_pct": 0.39,
+      "topg": 2.4
      },
      "salary": {
       "year_1": 9187500,
@@ -10007,20 +10007,20 @@
       "hn": "C",
       "df": "C+",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 82,
+      "mpg": 25.6,
+      "ppg": 6.2,
+      "rpg": 3.0,
+      "apg": 1.3,
+      "spg": 1.1,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.408,
+      "ft_pct": 0.688,
+      "three_p_pct": 0.351,
+      "topg": 1.0
      },
      "salary": {
       "year_1": 3000000,
@@ -10051,7 +10051,7 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
+      "games": 1,
       "mpg": 0.0,
       "ppg": 0.0,
       "rpg": 0.0,
@@ -10092,17 +10092,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 80,
+      "mpg": 34.4,
+      "ppg": 11.6,
+      "rpg": 5.4,
+      "apg": 8.2,
+      "spg": 1.9,
+      "bpg": 0.2,
+      "fg_pct": 0.458,
+      "ft_pct": 0.688,
+      "three_p_pct": 0.411,
+      "topg": 2.5
      },
      "salary": {
       "year_1": 18084000,
@@ -10291,17 +10291,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 69,
+      "mpg": 32.3,
+      "ppg": 11.6,
+      "rpg": 10.2,
+      "apg": 2.0,
+      "spg": 1.0,
+      "bpg": 1.0,
+      "fg_pct": 0.439,
+      "ft_pct": 0.637,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.0
      },
      "salary": {
       "year_1": 4665960,
@@ -10329,20 +10329,20 @@
       "hn": "D+",
       "df": "C+",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 76,
+      "mpg": 30.5,
+      "ppg": 10.4,
+      "rpg": 7.6,
+      "apg": 2.1,
+      "spg": 0.6,
+      "bpg": 0.7,
+      "fg_pct": 0.406,
+      "ft_pct": 0.701,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.9
      },
      "salary": {
       "year_1": 1080480,
@@ -10370,20 +10370,20 @@
       "hn": "D",
       "df": "C",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
+      "games": 5,
+      "mpg": 5.6,
+      "ppg": 1.0,
+      "rpg": 2.2,
       "apg": 0.0,
-      "spg": 0.0,
+      "spg": 0.2,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "fg_pct": 0.143,
+      "ft_pct": 0.75,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.6
      },
      "salary": {
       "year_1": 2750000,
@@ -10414,17 +10414,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 16.1,
+      "ppg": 2.9,
+      "rpg": 5.3,
+      "apg": 0.7,
+      "spg": 0.3,
+      "bpg": 0.4,
+      "fg_pct": 0.447,
+      "ft_pct": 0.62,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.9
      },
      "salary": {
       "year_1": 2625000,
@@ -10452,20 +10452,20 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 79,
+      "mpg": 17.1,
+      "ppg": 6.9,
+      "rpg": 3.0,
+      "apg": 1.5,
+      "spg": 0.5,
+      "bpg": 0.2,
+      "fg_pct": 0.441,
+      "ft_pct": 0.779,
+      "three_p_pct": 0.386,
+      "topg": 1.2
      },
      "salary": {
       "year_1": 1870501,
@@ -10493,20 +10493,20 @@
       "hn": "D+",
       "df": "C+",
       "reb": "C+",
-      "pot": "D"
+      "pot": "F"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 77,
+      "mpg": 19.2,
+      "ppg": 4.5,
+      "rpg": 4.7,
+      "apg": 0.9,
+      "spg": 0.5,
+      "bpg": 0.5,
+      "fg_pct": 0.378,
+      "ft_pct": 0.759,
+      "three_p_pct": 0.5,
+      "topg": 0.9
      },
      "salary": {
       "year_1": 8000000,
@@ -10537,17 +10537,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.7,
+      "ppg": 17.7,
+      "rpg": 5.3,
+      "apg": 2.9,
+      "spg": 1.0,
+      "bpg": 0.3,
+      "fg_pct": 0.45,
+      "ft_pct": 0.722,
+      "three_p_pct": 0.285,
+      "topg": 2.5
      },
      "salary": {
       "year_1": 2614440,
@@ -10578,17 +10578,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 31.0,
+      "ppg": 12.2,
+      "rpg": 4.8,
+      "apg": 2.1,
+      "spg": 1.1,
+      "bpg": 0.4,
+      "fg_pct": 0.486,
+      "ft_pct": 0.707,
+      "three_p_pct": 0.412,
+      "topg": 2.1
      },
      "salary": {
       "year_1": 2535260,
@@ -10619,17 +10619,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 16,
+      "mpg": 3.1,
+      "ppg": 0.4,
+      "rpg": 0.8,
+      "apg": 0.1,
+      "spg": 0.2,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "fg_pct": 0.2,
+      "ft_pct": 0.5,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.2
      },
      "salary": {
       "year_1": 945360,
@@ -10701,17 +10701,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 23.6,
+      "ppg": 6.2,
+      "rpg": 3.0,
+      "apg": 2.3,
+      "spg": 1.2,
+      "bpg": 0.1,
+      "fg_pct": 0.446,
+      "ft_pct": 0.681,
+      "three_p_pct": 0.331,
+      "topg": 1.3
      },
      "salary": {
       "year_1": 5525000,
@@ -10739,20 +10739,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 38,
+      "mpg": 5.4,
+      "ppg": 0.9,
+      "rpg": 0.8,
+      "apg": 0.2,
+      "spg": 0.2,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.395,
+      "ft_pct": 0.8,
+      "three_p_pct": 0.2,
+      "topg": 0.2
      },
      "salary": {
       "year_1": 1962206,
@@ -10780,20 +10780,20 @@
       "hn": "C+",
       "df": "C",
       "reb": "D+",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 82,
+      "mpg": 31.4,
+      "ppg": 11.3,
+      "rpg": 3.2,
+      "apg": 5.2,
+      "spg": 1.3,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.452,
+      "ft_pct": 0.73,
+      "three_p_pct": 0.378,
+      "topg": 3.0
      },
      "salary": {
       "year_1": 967920,
@@ -10821,20 +10821,20 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 81,
+      "mpg": 10.1,
+      "ppg": 3.6,
+      "rpg": 1.0,
+      "apg": 1.4,
+      "spg": 0.3,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.424,
+      "ft_pct": 0.618,
+      "three_p_pct": 0.261,
+      "topg": 0.9
      },
      "salary": {
       "year_1": 4000000,
@@ -11020,20 +11020,20 @@
       "hn": "D-",
       "df": "C+",
       "reb": "B",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 29.0,
+      "ppg": 10.9,
+      "rpg": 9.6,
+      "apg": 1.8,
+      "spg": 0.7,
+      "bpg": 0.9,
+      "fg_pct": 0.471,
+      "ft_pct": 0.632,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.4
      },
      "salary": {
       "year_1": 8433334,
@@ -11061,20 +11061,20 @@
       "hn": "D-",
       "df": "B-",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 22.3,
+      "ppg": 5.2,
+      "rpg": 5.7,
+      "apg": 0.9,
+      "spg": 0.5,
+      "bpg": 1.1,
+      "fg_pct": 0.438,
+      "ft_pct": 0.64,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.1
      },
      "salary": {
       "year_1": 3024000,
@@ -11102,20 +11102,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 69,
+      "mpg": 8.2,
+      "ppg": 2.9,
+      "rpg": 2.1,
+      "apg": 0.6,
+      "spg": 0.2,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "fg_pct": 0.418,
+      "ft_pct": 0.738,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.5
      },
      "salary": {
       "year_1": 2376000,
@@ -11143,20 +11143,20 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 77,
+      "mpg": 30.1,
+      "ppg": 15.6,
+      "rpg": 4.3,
+      "apg": 1.9,
+      "spg": 1.0,
+      "bpg": 0.4,
+      "fg_pct": 0.469,
+      "ft_pct": 0.678,
+      "three_p_pct": 0.398,
+      "topg": 1.9
      },
      "salary": {
       "year_1": 1417800,
@@ -11187,17 +11187,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 34,
+      "mpg": 31.7,
+      "ppg": 8.0,
+      "rpg": 5.1,
+      "apg": 1.1,
+      "spg": 1.2,
+      "bpg": 0.1,
+      "fg_pct": 0.439,
+      "ft_pct": 0.69,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.5
      },
      "salary": {
       "year_1": 8037037,
@@ -11228,17 +11228,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 32.1,
+      "ppg": 16.0,
+      "rpg": 3.8,
+      "apg": 3.2,
+      "spg": 1.0,
+      "bpg": 0.1,
+      "fg_pct": 0.44,
+      "ft_pct": 0.692,
+      "three_p_pct": 0.337,
+      "topg": 2.0
      },
      "salary": {
       "year_1": 7200000,
@@ -11269,17 +11269,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 31,
+      "mpg": 29.7,
+      "ppg": 8.2,
+      "rpg": 4.2,
+      "apg": 1.7,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.467,
+      "ft_pct": 0.696,
+      "three_p_pct": 0.462,
+      "topg": 1.7
      },
      "salary": {
       "year_1": 4550000,
@@ -11307,7 +11307,7 @@
       "hn": "D+",
       "df": "C-",
       "reb": "D",
-      "pot": "F"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -11351,17 +11351,17 @@
       "pot": "A"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 29.6,
+      "ppg": 11.3,
+      "rpg": 3.1,
+      "apg": 7.2,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.475,
+      "ft_pct": 0.724,
+      "three_p_pct": 0.333,
+      "topg": 2.8
      },
      "salary": {
       "year_1": 3749040,
@@ -11550,17 +11550,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 25.9,
+      "ppg": 10.9,
+      "rpg": 7.7,
+      "apg": 1.4,
+      "spg": 0.7,
+      "bpg": 1.0,
+      "fg_pct": 0.447,
+      "ft_pct": 0.695,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.4
      },
      "salary": {
       "year_1": 1618320,
@@ -11591,17 +11591,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.2,
+      "ppg": 25.1,
+      "rpg": 9.3,
+      "apg": 2.2,
+      "spg": 1.0,
+      "bpg": 1.2,
+      "fg_pct": 0.457,
+      "ft_pct": 0.773,
+      "three_p_pct": 0.341,
+      "topg": 2.4
      },
      "salary": {
       "year_1": 4235220,
@@ -11632,17 +11632,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 27.6,
+      "ppg": 4.8,
+      "rpg": 7.8,
+      "apg": 1.2,
+      "spg": 0.7,
+      "bpg": 1.9,
+      "fg_pct": 0.371,
+      "ft_pct": 0.536,
+      "three_p_pct": 0.133,
+      "topg": 0.8
      },
      "salary": {
       "year_1": 2700000,
@@ -11673,17 +11673,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 9.4,
+      "ppg": 4.1,
+      "rpg": 2.7,
+      "apg": 0.5,
+      "spg": 0.4,
+      "bpg": 0.1,
+      "fg_pct": 0.396,
+      "ft_pct": 0.75,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.6
      },
      "salary": {
       "year_1": 6807000,
@@ -11714,17 +11714,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
+      "games": 18,
+      "mpg": 3.7,
+      "ppg": 1.0,
+      "rpg": 0.3,
+      "apg": 0.1,
       "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "bpg": 0.1,
+      "fg_pct": 0.571,
+      "ft_pct": 1.0,
+      "three_p_pct": 0.5,
+      "topg": 0.1
      },
      "salary": {
       "year_1": 2650000,
@@ -11752,20 +11752,20 @@
       "hn": "C",
       "df": "C",
       "reb": "C-",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 64,
+      "mpg": 32.1,
+      "ppg": 11.5,
+      "rpg": 4.9,
+      "apg": 2.9,
+      "spg": 1.2,
+      "bpg": 0.2,
+      "fg_pct": 0.439,
+      "ft_pct": 0.661,
+      "three_p_pct": 0.39,
+      "topg": 1.5
      },
      "salary": {
       "year_1": 9296874,
@@ -11796,17 +11796,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 83,
+      "mpg": 25.9,
+      "ppg": 6.1,
+      "rpg": 4.0,
+      "apg": 1.4,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.458,
+      "ft_pct": 0.704,
+      "three_p_pct": 0.412,
+      "topg": 1.2
      },
      "salary": {
       "year_1": 5117800,
@@ -11834,20 +11834,20 @@
       "hn": "B-",
       "df": "C+",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.4,
+      "ppg": 11.4,
+      "rpg": 4.2,
+      "apg": 6.4,
+      "spg": 1.6,
+      "bpg": 0.2,
+      "fg_pct": 0.464,
+      "ft_pct": 0.719,
+      "three_p_pct": 0.322,
+      "topg": 3.2
      },
      "salary": {
       "year_1": 3060840,
@@ -11878,17 +11878,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 17.2,
+      "ppg": 5.5,
+      "rpg": 2.4,
+      "apg": 2.2,
+      "spg": 0.5,
+      "bpg": 0.1,
+      "fg_pct": 0.419,
+      "ft_pct": 0.862,
+      "three_p_pct": 0.293,
+      "topg": 1.2
      },
      "salary": {
       "year_1": 1137960,
@@ -12077,17 +12077,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 78,
+      "mpg": 30.8,
+      "ppg": 11.5,
+      "rpg": 9.3,
+      "apg": 2.1,
+      "spg": 0.9,
+      "bpg": 0.8,
+      "fg_pct": 0.453,
+      "ft_pct": 0.769,
+      "three_p_pct": 0.289,
+      "topg": 1.5
      },
      "salary": {
       "year_1": 9625000,
@@ -12118,17 +12118,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 79,
+      "mpg": 24.1,
+      "ppg": 3.8,
+      "rpg": 7.4,
+      "apg": 0.9,
+      "spg": 0.9,
+      "bpg": 0.5,
+      "fg_pct": 0.464,
+      "ft_pct": 0.634,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.9
      },
      "salary": {
       "year_1": 688474,
@@ -12159,17 +12159,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 33.9,
+      "ppg": 22.4,
+      "rpg": 11.9,
+      "apg": 2.2,
+      "spg": 1.4,
+      "bpg": 1.8,
+      "fg_pct": 0.476,
+      "ft_pct": 0.715,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.9
      },
      "salary": {
       "year_1": 17429672,
@@ -12200,17 +12200,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 45,
+      "mpg": 9.2,
+      "ppg": 3.2,
+      "rpg": 2.2,
+      "apg": 0.6,
+      "spg": 0.3,
+      "bpg": 0.4,
+      "fg_pct": 0.403,
+      "ft_pct": 0.855,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.6
      },
      "salary": {
       "year_1": 688474,
@@ -12238,7 +12238,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -12282,17 +12282,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 27.3,
+      "ppg": 15.2,
+      "rpg": 4.9,
+      "apg": 2.0,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.449,
+      "ft_pct": 0.743,
+      "three_p_pct": 0.417,
+      "topg": 1.4
      },
      "salary": {
       "year_1": 7000000,
@@ -12323,17 +12323,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 16,
+      "mpg": 26.2,
+      "ppg": 3.7,
+      "rpg": 3.5,
+      "apg": 0.8,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.407,
+      "ft_pct": 0.667,
+      "three_p_pct": 0.455,
+      "topg": 1.1
      },
      "salary": {
       "year_1": 2700000,
@@ -12361,20 +12361,20 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
+      "games": 7,
+      "mpg": 8.9,
+      "ppg": 0.6,
+      "rpg": 1.1,
+      "apg": 0.3,
+      "spg": 0.3,
+      "bpg": 0.3,
+      "fg_pct": 0.222,
       "ft_pct": 0.0,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.3
      },
      "salary": {
       "year_1": 1325160,
@@ -12405,17 +12405,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 68,
+      "mpg": 35.2,
+      "ppg": 22.6,
+      "rpg": 4.2,
+      "apg": 7.8,
+      "spg": 1.6,
+      "bpg": 0.2,
+      "fg_pct": 0.455,
+      "ft_pct": 0.713,
+      "three_p_pct": 0.335,
+      "topg": 3.0
      },
      "salary": {
       "year_1": 18281250,
@@ -12443,20 +12443,20 @@
       "hn": "B-",
       "df": "C",
       "reb": "D",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 31.7,
+      "ppg": 9.3,
+      "rpg": 3.4,
+      "apg": 3.0,
+      "spg": 1.2,
+      "bpg": 0.2,
+      "fg_pct": 0.455,
+      "ft_pct": 0.771,
+      "three_p_pct": 0.438,
+      "topg": 1.5
      },
      "salary": {
       "year_1": 8250000,
@@ -12487,17 +12487,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 23.2,
+      "ppg": 7.8,
+      "rpg": 2.6,
+      "apg": 2.2,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.471,
+      "ft_pct": 0.659,
+      "three_p_pct": 0.456,
+      "topg": 1.5
      },
      "salary": {
       "year_1": 3500000,
@@ -12686,17 +12686,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 77,
+      "mpg": 29.7,
+      "ppg": 10.6,
+      "rpg": 9.2,
+      "apg": 1.6,
+      "spg": 1.0,
+      "bpg": 1.2,
+      "fg_pct": 0.435,
+      "ft_pct": 0.691,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 2.1
      },
      "salary": {
       "year_1": 4500000,
@@ -12724,20 +12724,20 @@
       "hn": "D",
       "df": "B-",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 75,
+      "mpg": 18.9,
+      "ppg": 5.0,
+      "rpg": 5.6,
+      "apg": 0.9,
+      "spg": 0.5,
+      "bpg": 1.1,
+      "fg_pct": 0.412,
+      "ft_pct": 0.614,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.0
      },
      "salary": {
       "year_1": 7280000,
@@ -12768,17 +12768,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 20.3,
+      "ppg": 6.5,
+      "rpg": 5.5,
+      "apg": 1.0,
+      "spg": 0.4,
+      "bpg": 0.2,
+      "fg_pct": 0.444,
+      "ft_pct": 0.768,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.2
      },
      "salary": {
       "year_1": 5525000,
@@ -12809,10 +12809,10 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
+      "games": 1,
+      "mpg": 3.0,
       "ppg": 0.0,
-      "rpg": 0.0,
+      "rpg": 1.0,
       "apg": 0.0,
       "spg": 0.0,
       "bpg": 0.0,
@@ -12850,17 +12850,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 79,
+      "mpg": 28.2,
+      "ppg": 5.5,
+      "rpg": 7.9,
+      "apg": 1.1,
+      "spg": 0.5,
+      "bpg": 0.7,
+      "fg_pct": 0.383,
+      "ft_pct": 0.688,
+      "three_p_pct": 0.25,
+      "topg": 1.2
      },
      "salary": {
       "year_1": 688474,
@@ -12888,20 +12888,20 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 70,
+      "mpg": 34.9,
+      "ppg": 18.9,
+      "rpg": 5.8,
+      "apg": 2.6,
+      "spg": 1.1,
+      "bpg": 0.2,
+      "fg_pct": 0.46,
+      "ft_pct": 0.749,
+      "three_p_pct": 0.438,
+      "topg": 2.2
      },
      "salary": {
       "year_1": 9350649,
@@ -12932,17 +12932,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 14.4,
+      "ppg": 3.4,
+      "rpg": 2.3,
+      "apg": 0.8,
+      "spg": 0.6,
+      "bpg": 0.1,
+      "fg_pct": 0.448,
+      "ft_pct": 0.733,
+      "three_p_pct": 0.479,
+      "topg": 0.5
      },
      "salary": {
       "year_1": 1037280,
@@ -12970,20 +12970,20 @@
       "hn": "D",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 14,
+      "mpg": 8.8,
+      "ppg": 1.6,
+      "rpg": 1.7,
+      "apg": 0.4,
+      "spg": 0.3,
+      "bpg": 0.2,
+      "fg_pct": 0.381,
+      "ft_pct": 0.714,
+      "three_p_pct": 0.333,
+      "topg": 0.7
      },
      "salary": {
       "year_1": 7825000,
@@ -13011,20 +13011,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 26.8,
+      "ppg": 15.5,
+      "rpg": 3.7,
+      "apg": 1.9,
+      "spg": 1.0,
+      "bpg": 0.1,
+      "fg_pct": 0.461,
+      "ft_pct": 0.665,
+      "three_p_pct": 0.393,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 1002840,
@@ -13055,17 +13055,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
+      "games": 5,
+      "mpg": 4.4,
+      "ppg": 1.4,
       "rpg": 0.0,
-      "apg": 0.0,
+      "apg": 0.2,
       "spg": 0.0,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "fg_pct": 0.667,
+      "ft_pct": 1.0,
+      "three_p_pct": 1.0,
+      "topg": 0.4
      },
      "salary": {
       "year_1": 1837000,
@@ -13093,20 +13093,20 @@
       "hn": "B+",
       "df": "B",
       "reb": "C-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 35.3,
+      "ppg": 16.7,
+      "rpg": 4.5,
+      "apg": 8.0,
+      "spg": 1.5,
+      "bpg": 0.1,
+      "fg_pct": 0.455,
+      "ft_pct": 0.77,
+      "three_p_pct": 0.346,
+      "topg": 2.7
      },
      "salary": {
       "year_1": 6364400,
@@ -13137,17 +13137,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 79,
+      "mpg": 27.6,
+      "ppg": 7.6,
+      "rpg": 3.6,
+      "apg": 2.4,
+      "spg": 1.0,
+      "bpg": 0.2,
+      "fg_pct": 0.407,
+      "ft_pct": 0.8,
+      "three_p_pct": 0.355,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 2425878,
@@ -13336,17 +13336,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 81,
+      "mpg": 33.5,
+      "ppg": 23.7,
+      "rpg": 11.1,
+      "apg": 1.9,
+      "spg": 1.2,
+      "bpg": 1.5,
+      "fg_pct": 0.452,
+      "ft_pct": 0.687,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 3.5
      },
      "salary": {
       "year_1": 4806720,
@@ -13377,17 +13377,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 25.9,
+      "ppg": 8.5,
+      "rpg": 8.3,
+      "apg": 1.1,
+      "spg": 0.5,
+      "bpg": 0.8,
+      "fg_pct": 0.42,
+      "ft_pct": 0.686,
+      "three_p_pct": 0.222,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 1703520,
@@ -13415,20 +13415,20 @@
       "hn": "C-",
       "df": "A-",
       "reb": "C",
-      "pot": "C"
+      "pot": "F"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 26.5,
+      "ppg": 5.1,
+      "rpg": 3.8,
+      "apg": 0.8,
+      "spg": 0.9,
+      "bpg": 0.3,
+      "fg_pct": 0.433,
+      "ft_pct": 0.73,
+      "three_p_pct": 0.407,
+      "topg": 1.1
      },
      "salary": {
       "year_1": 5393300,
@@ -13456,7 +13456,7 @@
       "hn": "C",
       "df": "C-",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 0,
@@ -13497,20 +13497,20 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 66,
+      "mpg": 28.2,
+      "ppg": 8.8,
+      "rpg": 3.4,
+      "apg": 1.9,
+      "spg": 1.0,
+      "bpg": 0.2,
+      "fg_pct": 0.438,
+      "ft_pct": 0.753,
+      "three_p_pct": 0.395,
+      "topg": 1.6
      },
      "salary": {
       "year_1": 4500000,
@@ -13541,17 +13541,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 33.9,
+      "ppg": 15.1,
+      "rpg": 4.2,
+      "apg": 7.6,
+      "spg": 1.3,
+      "bpg": 0.1,
+      "fg_pct": 0.446,
+      "ft_pct": 0.728,
+      "three_p_pct": 0.376,
+      "topg": 3.0
      },
      "salary": {
       "year_1": 1272120,
@@ -13579,20 +13579,20 @@
       "hn": "C+",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 26.3,
+      "ppg": 8.8,
+      "rpg": 3.5,
+      "apg": 3.1,
+      "spg": 1.0,
+      "bpg": 0.1,
+      "fg_pct": 0.457,
+      "ft_pct": 0.797,
+      "three_p_pct": 0.409,
+      "topg": 1.8
      },
      "salary": {
       "year_1": 1330000,
@@ -13623,17 +13623,17 @@
       "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 81,
+      "mpg": 8.3,
+      "ppg": 3.1,
+      "rpg": 0.8,
+      "apg": 1.5,
+      "spg": 0.3,
+      "bpg": 0.1,
+      "fg_pct": 0.439,
+      "ft_pct": 0.588,
+      "three_p_pct": 0.306,
+      "topg": 0.8
      },
      "salary": {
       "year_1": 2492161,
@@ -13822,17 +13822,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 63,
+      "mpg": 33.3,
+      "ppg": 8.8,
+      "rpg": 11.3,
+      "apg": 2.7,
+      "spg": 1.4,
+      "bpg": 2.7,
+      "fg_pct": 0.437,
+      "ft_pct": 0.657,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.6
      },
      "salary": {
       "year_1": 9800000,
@@ -13863,17 +13863,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 26,
+      "mpg": 14.0,
+      "ppg": 2.8,
+      "rpg": 3.7,
+      "apg": 0.8,
+      "spg": 0.3,
+      "bpg": 0.3,
+      "fg_pct": 0.4,
+      "ft_pct": 0.667,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.5
      },
      "salary": {
       "year_1": 2500000,
@@ -13901,20 +13901,20 @@
       "hn": "C-",
       "df": "C",
       "reb": "C+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 74,
+      "mpg": 32.7,
+      "ppg": 21.1,
+      "rpg": 7.2,
+      "apg": 2.7,
+      "spg": 1.1,
+      "bpg": 0.2,
+      "fg_pct": 0.454,
+      "ft_pct": 0.705,
+      "three_p_pct": 0.415,
+      "topg": 2.2
      },
      "salary": {
       "year_1": 15101625,
@@ -13945,17 +13945,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 59,
+      "mpg": 13.9,
+      "ppg": 4.9,
+      "rpg": 3.7,
+      "apg": 1.0,
+      "spg": 0.4,
+      "bpg": 0.3,
+      "fg_pct": 0.462,
+      "ft_pct": 0.744,
+      "three_p_pct": 0.435,
+      "topg": 0.7
      },
      "salary": {
       "year_1": 1817141,
@@ -13983,20 +13983,20 @@
       "hn": "D-",
       "df": "C",
       "reb": "B-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 18.6,
+      "ppg": 5.0,
+      "rpg": 5.6,
+      "apg": 1.0,
+      "spg": 0.5,
+      "bpg": 0.5,
+      "fg_pct": 0.401,
+      "ft_pct": 0.586,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 1.1
      },
      "salary": {
       "year_1": 2696956,
@@ -14027,17 +14027,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 40,
+      "mpg": 34.4,
+      "ppg": 23.1,
+      "rpg": 9.1,
+      "apg": 3.4,
+      "spg": 1.2,
+      "bpg": 1.4,
+      "fg_pct": 0.453,
+      "ft_pct": 0.72,
+      "three_p_pct": 0.472,
+      "topg": 2.4
      },
      "salary": {
       "year_1": 15070000,
@@ -14068,17 +14068,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 76,
+      "mpg": 28.7,
+      "ppg": 11.6,
+      "rpg": 5.3,
+      "apg": 1.9,
+      "spg": 0.8,
+      "bpg": 0.5,
+      "fg_pct": 0.467,
+      "ft_pct": 0.737,
+      "three_p_pct": 0.394,
+      "topg": 1.9
      },
      "salary": {
       "year_1": 3950000,
@@ -14109,17 +14109,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 25.9,
+      "ppg": 6.3,
+      "rpg": 3.8,
+      "apg": 1.3,
+      "spg": 1.1,
+      "bpg": 0.1,
+      "fg_pct": 0.453,
+      "ft_pct": 0.678,
+      "three_p_pct": 0.463,
+      "topg": 1.0
      },
      "salary": {
       "year_1": 2564127,
@@ -14150,17 +14150,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 68,
+      "mpg": 14.9,
+      "ppg": 3.6,
+      "rpg": 1.7,
+      "apg": 0.5,
+      "spg": 0.5,
+      "bpg": 0.1,
+      "fg_pct": 0.497,
+      "ft_pct": 0.673,
+      "three_p_pct": 0.353,
+      "topg": 0.7
      },
      "salary": {
       "year_1": 1653720,
@@ -14188,20 +14188,20 @@
       "hn": "A-",
       "df": "C+",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 34.7,
+      "ppg": 13.5,
+      "rpg": 4.2,
+      "apg": 7.9,
+      "spg": 1.5,
+      "bpg": 0.2,
+      "fg_pct": 0.473,
+      "ft_pct": 0.756,
+      "three_p_pct": 0.161,
+      "topg": 2.6
      },
      "salary": {
       "year_1": 8733333,
@@ -14229,20 +14229,20 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 77,
+      "mpg": 10.4,
+      "ppg": 3.6,
+      "rpg": 0.6,
+      "apg": 1.3,
+      "spg": 0.4,
+      "bpg": 0.1,
+      "fg_pct": 0.469,
+      "ft_pct": 0.763,
+      "three_p_pct": 0.371,
+      "topg": 0.9
      },
      "salary": {
       "year_1": 3884678,
@@ -14431,17 +14431,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "games": 82,
+      "mpg": 20.9,
+      "ppg": 5.5,
+      "rpg": 6.1,
+      "apg": 1.0,
+      "spg": 0.9,
+      "bpg": 0.5,
+      "fg_pct": 0.372,
+      "ft_pct": 0.715,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.9
      },
      "salary": {
       "year_1": 5800000,
@@ -14469,20 +14469,20 @@
       "hn": "D+",
       "df": "C+",
       "reb": "C+",
-      "pot": "F"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 27.7,
+      "ppg": 9.0,
+      "rpg": 7.7,
+      "apg": 1.2,
+      "spg": 0.8,
+      "bpg": 0.6,
+      "fg_pct": 0.411,
+      "ft_pct": 0.675,
+      "three_p_pct": 0.408,
+      "topg": 1.3
      },
      "salary": {
       "year_1": 5183036,
@@ -14513,17 +14513,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 79,
+      "mpg": 24.8,
+      "ppg": 6.7,
+      "rpg": 6.6,
+      "apg": 1.0,
+      "spg": 0.6,
+      "bpg": 0.2,
+      "fg_pct": 0.417,
+      "ft_pct": 0.735,
+      "three_p_pct": 0.397,
+      "topg": 1.3
      },
      "salary": {
       "year_1": 688474,
@@ -14554,17 +14554,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
+      "games": 10,
+      "mpg": 7.2,
+      "ppg": 1.9,
+      "rpg": 1.9,
       "apg": 0.0,
       "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "bpg": 0.1,
+      "fg_pct": 0.333,
+      "ft_pct": 0.833,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.4
      },
      "salary": {
       "year_1": 2537880,
@@ -14636,17 +14636,17 @@
       "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 35.4,
+      "ppg": 25.2,
+      "rpg": 6.3,
+      "apg": 2.5,
+      "spg": 1.3,
+      "bpg": 0.2,
+      "fg_pct": 0.459,
+      "ft_pct": 0.738,
+      "three_p_pct": 0.377,
+      "topg": 3.1
      },
      "salary": {
       "year_1": 11200000,
@@ -14674,20 +14674,20 @@
       "hn": "D+",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 82,
+      "mpg": 11.1,
+      "ppg": 2.9,
+      "rpg": 1.6,
+      "apg": 0.5,
+      "spg": 0.4,
+      "bpg": 0.1,
+      "fg_pct": 0.445,
+      "ft_pct": 0.736,
+      "three_p_pct": 0.414,
+      "topg": 0.6
      },
      "salary": {
       "year_1": 688474,
@@ -14718,17 +14718,17 @@
       "pot": "B"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
+      "games": 6,
+      "mpg": 4.8,
+      "ppg": 0.5,
+      "rpg": 0.3,
+      "apg": 0.2,
+      "spg": 0.3,
       "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
+      "fg_pct": 0.1,
+      "ft_pct": 0.5,
       "three_p_pct": 0.0,
-      "topg": 0.0
+      "topg": 0.3
      },
      "salary": {
       "year_1": 2780160,
@@ -14756,20 +14756,20 @@
       "hn": "C",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 80,
+      "mpg": 29.4,
+      "ppg": 6.8,
+      "rpg": 3.4,
+      "apg": 1.5,
+      "spg": 1.3,
+      "bpg": 0.2,
+      "fg_pct": 0.485,
+      "ft_pct": 0.697,
+      "three_p_pct": 0.4,
+      "topg": 1.2
      },
      "salary": {
       "year_1": 2500000,
@@ -14797,20 +14797,20 @@
       "hn": "B",
       "df": "C+",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
-      "games": 0,
-      "mpg": 0.0,
-      "ppg": 0.0,
-      "rpg": 0.0,
-      "apg": 0.0,
-      "spg": 0.0,
-      "bpg": 0.0,
-      "fg_pct": 0.0,
-      "ft_pct": 0.0,
-      "three_p_pct": 0.0,
-      "topg": 0.0
+      "games": 75,
+      "mpg": 35.9,
+      "ppg": 19.4,
+      "rpg": 4.2,
+      "apg": 8.1,
+      "spg": 1.4,
+      "bpg": 0.2,
+      "fg_pct": 0.457,
+      "ft_pct": 0.729,
+      "three_p_pct": 0.253,
+      "topg": 3.5
      },
      "salary": {
       "year_1": 9450000,

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-02T08:07:32Z",
-  "parsed_at": "2026-12-02T08:08:40Z"
+  "crawled_at": "2026-12-03T12:53:24Z",
+  "parsed_at": "2026-12-03T12:55:06Z"
  },
  "free_agents": [
   {
@@ -33,7 +33,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -43,7 +43,7 @@
    "pos": "C",
    "height": "6'11''",
    "weight": 280,
-   "age": 26,
+   "age": 27,
    "in": "C",
    "out": "C-",
    "hn": "F+",
@@ -65,7 +65,7 @@
    "hn": "D-",
    "df": "C-",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -81,7 +81,7 @@
    "hn": "D",
    "df": "B-",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -97,7 +97,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -113,7 +113,7 @@
    "hn": "D",
    "df": "B-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -129,7 +129,7 @@
    "hn": "D",
    "df": "C",
    "reb": "B-",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -139,13 +139,13 @@
    "pos": "C",
    "height": "6'11''",
    "weight": 250,
-   "age": 33,
+   "age": 41,
    "in": "C",
    "out": "C-",
    "hn": "D-",
    "df": "C-",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -161,7 +161,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -225,7 +225,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -235,7 +235,7 @@
    "pos": "C",
    "height": "7'0''",
    "weight": 275,
-   "age": 25,
+   "age": 26,
    "in": "C",
    "out": "D+",
    "hn": "F+",
@@ -321,7 +321,7 @@
    "hn": "D+",
    "df": "B-",
    "reb": "C+",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -337,7 +337,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "B",
+   "pot": "A",
    "last_team": "N/A",
    "height_in": 85
   },
@@ -385,7 +385,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 87
   },
@@ -395,13 +395,13 @@
    "pos": "C",
    "height": "7'0''",
    "weight": 260,
-   "age": 26,
+   "age": 29,
    "in": "C",
    "out": "D+",
    "hn": "F+",
    "df": "C-",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -417,7 +417,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -449,7 +449,7 @@
    "hn": "D-",
    "df": "B-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -481,7 +481,7 @@
    "hn": "D",
    "df": "B-",
    "reb": "C",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -497,7 +497,7 @@
    "hn": "D",
    "df": "B+",
    "reb": "B",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 90
   },
@@ -513,7 +513,7 @@
    "hn": "D",
    "df": "B-",
    "reb": "B+",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -561,7 +561,7 @@
    "hn": "D-",
    "df": "A-",
    "reb": "B-",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -699,13 +699,13 @@
    "pos": "C",
    "height": "6'11''",
    "weight": 255,
-   "age": 24,
+   "age": 25,
    "in": "C",
    "out": "D",
    "hn": "D-",
    "df": "C-",
    "reb": "C",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -737,7 +737,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "A",
    "last_team": "N/A",
    "height_in": 85
   },
@@ -747,13 +747,13 @@
    "pos": "C",
    "height": "7'3''",
    "weight": 305,
-   "age": 21,
+   "age": 22,
    "in": "C",
    "out": "D",
    "hn": "F+",
    "df": "C-",
    "reb": "C",
-   "pot": "C",
+   "pot": "A",
    "last_team": "N/A",
    "height_in": 87
   },
@@ -769,7 +769,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "D+",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -785,7 +785,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -817,7 +817,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -939,13 +939,13 @@
    "pos": "PF",
    "height": "6'9''",
    "weight": 215,
-   "age": 31,
+   "age": 38,
    "in": "C",
    "out": "D+",
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -993,7 +993,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1009,7 +1009,7 @@
    "hn": "D-",
    "df": "D+",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1041,7 +1041,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -1057,7 +1057,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -1131,7 +1131,7 @@
    "pos": "PF",
    "height": "6'10''",
    "weight": 240,
-   "age": 25,
+   "age": 26,
    "in": "C",
    "out": "C",
    "hn": "D",
@@ -1153,7 +1153,7 @@
    "hn": "F+",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1217,7 +1217,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1281,7 +1281,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C+",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -1329,7 +1329,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1393,7 +1393,7 @@
    "hn": "D-",
    "df": "C+",
    "reb": "C+",
-   "pot": "B",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1425,7 +1425,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1441,7 +1441,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -1457,7 +1457,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1537,7 +1537,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1553,7 +1553,7 @@
    "hn": "D-",
    "df": "C-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1585,7 +1585,7 @@
    "hn": "D-",
    "df": "C-",
    "reb": "C+",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1611,7 +1611,7 @@
    "pos": "PF",
    "height": "6'10''",
    "weight": 250,
-   "age": 25,
+   "age": 26,
    "in": "C",
    "out": "D+",
    "hn": "D-",
@@ -1643,13 +1643,13 @@
    "pos": "PF",
    "height": "6'8''",
    "weight": 235,
-   "age": 26,
+   "age": 27,
    "in": "C",
    "out": "D",
    "hn": "D-",
    "df": "C-",
    "reb": "C+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -1665,7 +1665,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "B-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -1681,7 +1681,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -1697,7 +1697,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -1761,7 +1761,7 @@
    "hn": "D-",
    "df": "C+",
    "reb": "C+",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1777,7 +1777,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C+",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1931,13 +1931,13 @@
    "pos": "SF",
    "height": "6'8''",
    "weight": 214,
-   "age": 24,
+   "age": 25,
    "in": "C",
    "out": "C",
    "hn": "C-",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -2001,7 +2001,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -2049,7 +2049,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C-",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -2145,7 +2145,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -2161,7 +2161,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -2193,7 +2193,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -2337,7 +2337,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C-",
-   "pot": "A",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -2369,7 +2369,7 @@
    "hn": "C",
    "df": "B",
    "reb": "C",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -2379,13 +2379,13 @@
    "pos": "SF",
    "height": "6'8''",
    "weight": 240,
-   "age": 25,
+   "age": 26,
    "in": "C",
    "out": "C-",
    "hn": "D+",
    "df": "C",
    "reb": "C-",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -2401,7 +2401,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "C",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -2411,7 +2411,7 @@
    "pos": "SF",
    "height": "6'6''",
    "weight": 225,
-   "age": 29,
+   "age": 32,
    "in": "C",
    "out": "C",
    "hn": "D",
@@ -2433,7 +2433,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -2449,7 +2449,7 @@
    "hn": "C-",
    "df": "B-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -2465,7 +2465,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -2481,7 +2481,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "C",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -2513,7 +2513,7 @@
    "hn": "D+",
    "df": "C-",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -2545,7 +2545,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -2593,7 +2593,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -2641,7 +2641,7 @@
    "hn": "C-",
    "df": "D+",
    "reb": "D",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -2689,7 +2689,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -2699,7 +2699,7 @@
    "pos": "SG",
    "height": "6'5''",
    "weight": 230,
-   "age": 24,
+   "age": 25,
    "in": "C",
    "out": "C",
    "hn": "D+",
@@ -2721,7 +2721,7 @@
    "hn": "C-",
    "df": "C-",
    "reb": "D+",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -2785,7 +2785,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -2881,7 +2881,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -2897,7 +2897,7 @@
    "hn": "C",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -2945,7 +2945,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "D+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -2961,7 +2961,7 @@
    "hn": "C-",
    "df": "C-",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3009,7 +3009,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "D+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3057,7 +3057,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3067,13 +3067,13 @@
    "pos": "SG",
    "height": "6'6''",
    "weight": 210,
-   "age": 26,
+   "age": 27,
    "in": "C",
    "out": "C-",
    "hn": "C-",
    "df": "C+",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -3089,7 +3089,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "C-",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -3105,7 +3105,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3147,7 +3147,7 @@
    "pos": "SG",
    "height": "6'7''",
    "weight": 215,
-   "age": 23,
+   "age": 24,
    "in": "C",
    "out": "C",
    "hn": "C-",
@@ -3201,7 +3201,7 @@
    "hn": "C+",
    "df": "C+",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3211,7 +3211,7 @@
    "pos": "SG",
    "height": "6'4''",
    "weight": 208,
-   "age": 31,
+   "age": 38,
    "in": "C",
    "out": "C",
    "hn": "D+",
@@ -3249,7 +3249,7 @@
    "hn": "C",
    "df": "C-",
    "reb": "D",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3297,7 +3297,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 73
   },
@@ -3329,7 +3329,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 71
   },
@@ -3345,7 +3345,7 @@
    "hn": "C",
    "df": "B-",
    "reb": "D+",
-   "pot": "B",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3409,7 +3409,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "D-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 72
   },
@@ -3473,7 +3473,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "D+",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 72
   },
@@ -3489,7 +3489,7 @@
    "hn": "B",
    "df": "B+",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 71
   },
@@ -3521,7 +3521,7 @@
    "hn": "C+",
    "df": "C-",
    "reb": "D+",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3537,7 +3537,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 73
   },
@@ -3553,7 +3553,7 @@
    "hn": "C",
    "df": "C",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3569,7 +3569,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D",
-   "pot": "F",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3585,7 +3585,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "D",
-   "pot": "B",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -3633,7 +3633,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "D+",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 72
   },
@@ -3649,7 +3649,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "C-",
-   "pot": "F",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3697,7 +3697,7 @@
    "hn": "C+",
    "df": "B",
    "reb": "D+",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -3777,7 +3777,7 @@
    "hn": "C",
    "df": "C-",
    "reb": "D+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3793,7 +3793,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3803,7 +3803,7 @@
    "pos": "PG",
    "height": "6'1''",
    "weight": 180,
-   "age": 32,
+   "age": 36,
    "in": "C-",
    "out": "C",
    "hn": "C-",
@@ -3825,7 +3825,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3857,7 +3857,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 71
   },
@@ -3873,7 +3873,7 @@
    "hn": "B-",
    "df": "C",
    "reb": "D",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3889,7 +3889,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 71
   },
@@ -3905,7 +3905,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3921,7 +3921,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -4049,7 +4049,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -4113,7 +4113,7 @@
    "hn": "C",
    "df": "C-",
    "reb": "D",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -4129,7 +4129,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D+",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 73
   },
@@ -4161,7 +4161,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D+",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 70
   },
@@ -4193,7 +4193,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -4209,7 +4209,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D+",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 73
   },
