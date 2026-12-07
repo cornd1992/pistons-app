@@ -1,8 +1,23 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-06T19:07:32Z",
-  "parsed_at": "2026-12-06T19:09:13Z"
+  "crawled_at": "2026-12-07T23:49:13Z",
+  "parsed_at": "2026-12-07T23:49:23Z"
  },
- "transactions": []
+ "transactions": [
+  {
+   "season": 2006,
+   "day": 180,
+   "team": "Timberwolves",
+   "action": "Trade SF Hedo Turkoglu to the Wizards for PF Malik Allen and SG Greg Buckner",
+   "type": "trade"
+  },
+  {
+   "season": 2006,
+   "day": 180,
+   "team": "Wizards",
+   "action": "Trade PF Malik Allen and SG Greg Buckner to the Timberwolves for SF Hedo Turkoglu",
+   "type": "trade"
+  }
+ ]
 }

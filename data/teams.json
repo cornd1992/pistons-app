@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-06T19:07:32Z",
-  "parsed_at": "2026-12-06T19:09:13Z"
+  "crawled_at": "2026-12-07T23:49:13Z",
+  "parsed_at": "2026-12-07T23:49:23Z"
  },
  "teams": [
   {
@@ -28,7 +28,7 @@
    },
    "players": [
     {
-     "player_id": 137,
+     "player_id": 143,
      "name": "Andrew Bynum",
      "pos": "C",
      "age": 19,
@@ -66,7 +66,7 @@
       "year_7": null
      },
      "salary_total": 2030284,
-     "profile_url": "https://simba.mygamesonline.org/players/player137.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player143.htm"
     },
     {
      "player_id": 547,
@@ -82,7 +82,7 @@
       "hn": "C",
       "df": "B-",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 81,
@@ -110,7 +110,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player547.htm"
     },
     {
-     "player_id": 164,
+     "player_id": 170,
      "name": "Austin Croshere",
      "pos": "PF",
      "age": 31,
@@ -148,7 +148,7 @@
       "year_7": null
      },
      "salary_total": 9560000,
-     "profile_url": "https://simba.mygamesonline.org/players/player164.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player170.htm"
     },
     {
      "player_id": 608,
@@ -164,7 +164,7 @@
       "hn": "D",
       "df": "C-",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 1,
@@ -190,6 +190,47 @@
      },
      "salary_total": 1286284,
      "profile_url": "https://simba.mygamesonline.org/players/player608.htm"
+    },
+    {
+     "player_id": 352,
+     "name": "Solomon Jones",
+     "pos": "PF",
+     "age": 22,
+     "height": "6'10''",
+     "height_in": 82,
+     "weight": 245,
+     "ratings": {
+      "in": "C",
+      "out": "C-",
+      "hn": "D-",
+      "df": "C",
+      "reb": "C",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player352.htm"
     },
     {
      "player_id": 566,
@@ -328,7 +369,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 13,
@@ -354,11 +395,58 @@
      },
      "salary_total": 1537442,
      "profile_url": "https://simba.mygamesonline.org/players/player550.htm"
+    },
+    {
+     "player_id": 290,
+     "name": "George Hill",
+     "pos": "PG",
+     "age": 20,
+     "height": "6'3''",
+     "height_in": 75,
+     "weight": 188,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "C",
+      "df": "C+",
+      "reb": "D+",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 3163320,
+      "year_2": 3321360,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 6484684,
+     "profile_url": "https://simba.mygamesonline.org/players/player290.htm"
     }
    ],
    "cut_players": [],
    "draft_picks": [],
-   "injuries": [],
+   "injuries": [
+    {
+     "name": "Austin Croshere",
+     "injury": "Ruptured Achilles",
+     "duration": 54
+    }
+   ],
    "history": {
     "team_information": {
      "championships": 0,
@@ -483,12 +571,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 89.7,
-    "rpg": 47.5,
-    "apg": 21.0,
-    "spg": 8.9,
-    "bpg": 5.0,
-    "topg": 16.4
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -527,7 +615,7 @@
       "hn": "D-",
       "df": "B",
       "reb": "B",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -568,7 +656,7 @@
       "hn": "C",
       "df": "B-",
       "reb": "C+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 80,
@@ -609,7 +697,7 @@
       "hn": "D-",
       "df": "C+",
       "reb": "C+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -650,7 +738,7 @@
       "hn": "D+",
       "df": "B-",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -676,6 +764,47 @@
      },
      "salary_total": 688474,
      "profile_url": "https://simba.mygamesonline.org/players/player427.htm"
+    },
+    {
+     "player_id": 227,
+     "name": "Randy Foye",
+     "pos": "SG",
+     "age": 23,
+     "height": "6'4''",
+     "height_in": 76,
+     "weight": 213,
+     "ratings": {
+      "in": "C",
+      "out": "B",
+      "hn": "C",
+      "df": "C",
+      "reb": "D",
+      "pot": "A"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1623480,
+      "year_2": 1704720,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 3328204,
+     "profile_url": "https://simba.mygamesonline.org/players/player227.htm"
     },
     {
      "player_id": 518,
@@ -887,12 +1016,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 89.1,
-    "rpg": 49.0,
-    "apg": 22.2,
-    "spg": 8.5,
-    "bpg": 5.2,
-    "topg": 14.8
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -1000,7 +1129,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player497.htm"
     },
     {
-     "player_id": 113,
+     "player_id": 119,
      "name": "Bruce Bowen",
      "pos": "SF",
      "age": 35,
@@ -1038,7 +1167,48 @@
       "year_7": null
      },
      "salary_total": 7875000,
-     "profile_url": "https://simba.mygamesonline.org/players/player113.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player119.htm"
+    },
+    {
+     "player_id": 243,
+     "name": "Alonzo Gee",
+     "pos": "SF",
+     "age": 19,
+     "height": "6'6''",
+     "height_in": 78,
+     "weight": 225,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "D",
+      "df": "C+",
+      "reb": "C-",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1329360,
+      "year_2": 1395720,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 2725084,
+     "profile_url": "https://simba.mygamesonline.org/players/player243.htm"
     },
     {
      "player_id": 253,
@@ -1123,7 +1293,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player468.htm"
     },
     {
-     "player_id": 73,
+     "player_id": 79,
      "name": "Gilbert Arenas",
      "pos": "PG",
      "age": 25,
@@ -1161,7 +1331,48 @@
       "year_7": null
      },
      "salary_total": 23047201,
-     "profile_url": "https://simba.mygamesonline.org/players/player73.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player79.htm"
+    },
+    {
+     "player_id": 535,
+     "name": "Mustafa Shakur",
+     "pos": "PG",
+     "age": 22,
+     "height": "6'3''",
+     "height_in": 75,
+     "weight": 190,
+     "ratings": {
+      "in": "C",
+      "out": "C",
+      "hn": "C",
+      "df": "C",
+      "reb": "D+",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player535.htm"
     }
    ],
    "cut_players": [],
@@ -1291,12 +1502,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 92.7,
-    "rpg": 49.5,
-    "apg": 21.0,
-    "spg": 7.7,
-    "bpg": 3.1,
-    "topg": 15.2
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -1322,6 +1533,47 @@
    },
    "players": [
     {
+     "player_id": 384,
+     "name": "Jamaal Magloire",
+     "pos": "C",
+     "age": 28,
+     "height": "6'11''",
+     "height_in": 83,
+     "weight": 259,
+     "ratings": {
+      "in": "C+",
+      "out": "D+",
+      "hn": "D-",
+      "df": "C+",
+      "reb": "B",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 82,
+      "mpg": 29.0,
+      "ppg": 10.9,
+      "rpg": 9.6,
+      "apg": 1.8,
+      "spg": 0.7,
+      "bpg": 0.9,
+      "fg_pct": 0.471,
+      "ft_pct": 0.632,
+      "three_p_pct": 0.0,
+      "topg": 2.4
+     },
+     "salary": {
+      "year_1": 8433334,
+      "year_2": null,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 8433334,
+     "profile_url": "https://simba.mygamesonline.org/players/player384.htm"
+    },
+    {
      "player_id": 385,
      "name": "Ian Mahinmi",
      "pos": "C",
@@ -1335,7 +1587,7 @@
       "hn": "D-",
       "df": "B-",
       "reb": "C+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -1376,7 +1628,7 @@
       "hn": "D",
       "df": "C+",
       "reb": "C",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -1417,7 +1669,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "B-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 79,
@@ -1443,6 +1695,47 @@
      },
      "salary_total": 926044,
      "profile_url": "https://simba.mygamesonline.org/players/player373.htm"
+    },
+    {
+     "player_id": 449,
+     "name": "Steve Novak",
+     "pos": "PF",
+     "age": 23,
+     "height": "6'10''",
+     "height_in": 82,
+     "weight": 225,
+     "ratings": {
+      "in": "C",
+      "out": "B+",
+      "hn": "D",
+      "df": "C-",
+      "reb": "D+",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1129080,
+      "year_2": 1185600,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 2314684,
+     "profile_url": "https://simba.mygamesonline.org/players/player449.htm"
     },
     {
      "player_id": 636,
@@ -1527,47 +1820,6 @@
      "profile_url": "https://simba.mygamesonline.org/players/player471.htm"
     },
     {
-     "player_id": 424,
-     "name": "Cuttino Mobley",
-     "pos": "SG",
-     "age": 31,
-     "height": "6'4''",
-     "height_in": 76,
-     "weight": 215,
-     "ratings": {
-      "in": "C+",
-      "out": "B",
-      "hn": "C",
-      "df": "C+",
-      "reb": "C-",
-      "pot": "D"
-     },
-     "season_stats": {
-      "games": 81,
-      "mpg": 28.2,
-      "ppg": 7.9,
-      "rpg": 3.6,
-      "apg": 1.9,
-      "spg": 0.9,
-      "bpg": 0.2,
-      "fg_pct": 0.443,
-      "ft_pct": 0.709,
-      "three_p_pct": 0.361,
-      "topg": 1.6
-     },
-     "salary": {
-      "year_1": 7800000,
-      "year_2": 8350000,
-      "year_3": 8900000,
-      "year_4": 9450000,
-      "year_5": null,
-      "year_6": null,
-      "year_7": null
-     },
-     "salary_total": 34500000,
-     "profile_url": "https://simba.mygamesonline.org/players/player424.htm"
-    },
-    {
      "player_id": 544,
      "name": "J.R. Smith",
      "pos": "SG",
@@ -1648,6 +1900,88 @@
      },
      "salary_total": 1347004,
      "profile_url": "https://simba.mygamesonline.org/players/player259.htm"
+    },
+    {
+     "player_id": 532,
+     "name": "Thabo Sefolosha",
+     "pos": "SG",
+     "age": 22,
+     "height": "6'7''",
+     "height_in": 79,
+     "weight": 215,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "D+",
+      "df": "B-",
+      "reb": "C",
+      "pot": "A"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1465200,
+      "year_2": 1538520,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 3003724,
+     "profile_url": "https://simba.mygamesonline.org/players/player532.htm"
+    },
+    {
+     "player_id": 90,
+     "name": "J.J. Barea",
+     "pos": "PG",
+     "age": 22,
+     "height": "5'10''",
+     "height_in": 70,
+     "weight": 180,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "B",
+      "df": "C",
+      "reb": "D+",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 2402760,
+      "year_2": 2522880,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 4925644,
+     "profile_url": "https://simba.mygamesonline.org/players/player90.htm"
     },
     {
      "player_id": 618,
@@ -1859,12 +2193,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 90.8,
-    "rpg": 47.5,
-    "apg": 21.2,
-    "spg": 8.1,
-    "bpg": 3.2,
-    "topg": 15.5
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -1890,6 +2224,47 @@
    },
    "players": [
     {
+     "player_id": 292,
+     "name": "Steven Hill",
+     "pos": "C",
+     "age": 21,
+     "height": "7'0''",
+     "height_in": 84,
+     "weight": 248,
+     "ratings": {
+      "in": "C",
+      "out": "D-",
+      "hn": "F+",
+      "df": "C",
+      "reb": "C",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player292.htm"
+    },
+    {
      "player_id": 238,
      "name": "Kevin Garnett",
      "pos": "PF",
@@ -1903,7 +2278,7 @@
       "hn": "C+",
       "df": "A-",
       "reb": "B+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 70,
@@ -1972,6 +2347,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player225.htm"
     },
     {
+     "player_id": 392,
+     "name": "Cartier Martin",
+     "pos": "SF",
+     "age": 22,
+     "height": "6'7''",
+     "height_in": 79,
+     "weight": 220,
+     "ratings": {
+      "in": "C",
+      "out": "B-",
+      "hn": "D",
+      "df": "C",
+      "reb": "C-",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 977040,
+      "year_2": 1025880,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 2002924,
+     "profile_url": "https://simba.mygamesonline.org/players/player392.htm"
+    },
+    {
      "player_id": 305,
      "name": "Larry Hughes",
      "pos": "SG",
@@ -1985,7 +2401,7 @@
       "hn": "C",
       "df": "B-",
       "reb": "C-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 75,
@@ -2013,7 +2429,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player305.htm"
     },
     {
-     "player_id": 83,
+     "player_id": 89,
      "name": "Leandro Barbosa",
      "pos": "SG",
      "age": 24,
@@ -2026,7 +2442,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -2051,7 +2467,7 @@
       "year_7": null
      },
      "salary_total": 1679733,
-     "profile_url": "https://simba.mygamesonline.org/players/player83.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player89.htm"
     },
     {
      "player_id": 224,
@@ -2067,7 +2483,7 @@
       "hn": "B+",
       "df": "C+",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 73,
@@ -2136,7 +2552,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player559.htm"
     },
     {
-     "player_id": 168,
+     "player_id": 174,
      "name": "Antonio Daniels",
      "pos": "PG",
      "age": 31,
@@ -2174,7 +2590,7 @@
       "year_7": null
      },
      "salary_total": 24000000,
-     "profile_url": "https://simba.mygamesonline.org/players/player168.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player174.htm"
     }
    ],
    "cut_players": [],
@@ -2304,12 +2720,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 94.7,
-    "rpg": 49.8,
-    "apg": 22.0,
-    "spg": 10.0,
-    "bpg": 5.7,
-    "topg": 14.4
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -2376,6 +2792,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player228.htm"
     },
     {
+     "player_id": 81,
+     "name": "Hilton Armstrong",
+     "pos": "C",
+     "age": 22,
+     "height": "6'11''",
+     "height_in": 83,
+     "weight": 235,
+     "ratings": {
+      "in": "C",
+      "out": "D+",
+      "hn": "D-",
+      "df": "C+",
+      "reb": "C",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1176120,
+      "year_2": 1234920,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 2411044,
+     "profile_url": "https://simba.mygamesonline.org/players/player81.htm"
+    },
+    {
      "player_id": 617,
      "name": "David West",
      "pos": "PF",
@@ -2389,7 +2846,7 @@
       "hn": "C-",
       "df": "B",
       "reb": "C+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 37,
@@ -2430,7 +2887,7 @@
       "hn": "B",
       "df": "B+",
       "reb": "C",
-      "pot": "A"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -2471,7 +2928,7 @@
       "hn": "C",
       "df": "C",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 72,
@@ -2512,7 +2969,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 17,
@@ -2553,7 +3010,7 @@
       "hn": "B-",
       "df": "B-",
       "reb": "D+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -2620,6 +3077,47 @@
      },
      "salary_total": 24512000,
      "profile_url": "https://simba.mygamesonline.org/players/player303.htm"
+    },
+    {
+     "player_id": 129,
+     "name": "Dee Brown",
+     "pos": "PG",
+     "age": 22,
+     "height": "6'0''",
+     "height_in": 72,
+     "weight": 185,
+     "ratings": {
+      "in": "C-",
+      "out": "C",
+      "hn": "C",
+      "df": "C",
+      "reb": "D",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player129.htm"
     }
    ],
    "cut_players": [],
@@ -2749,12 +3247,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 93.6,
-    "rpg": 48.2,
-    "apg": 22.6,
-    "spg": 9.5,
-    "bpg": 5.1,
-    "topg": 15.2
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -2793,7 +3291,7 @@
       "hn": "C-",
       "df": "B+",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 80,
@@ -2821,7 +3319,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player605.htm"
     },
     {
-     "player_id": 104,
+     "player_id": 110,
      "name": "Andray Blatche",
      "pos": "PF",
      "age": 20,
@@ -2859,48 +3357,48 @@
       "year_7": null
      },
      "salary_total": 688474,
-     "profile_url": "https://simba.mygamesonline.org/players/player104.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player110.htm"
     },
     {
-     "player_id": 57,
-     "name": "Malik Allen",
-     "pos": "PF",
-     "age": 28,
+     "player_id": 585,
+     "name": "Hedo Turkoglu",
+     "pos": "SF",
+     "age": 27,
      "height": "6'10''",
      "height_in": 82,
-     "weight": 255,
+     "weight": 220,
      "ratings": {
       "in": "C+",
-      "out": "C",
-      "hn": "D",
-      "df": "B-",
+      "out": "B",
+      "hn": "C",
+      "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
-      "games": 16,
-      "mpg": 10.5,
-      "ppg": 3.8,
-      "rpg": 2.8,
-      "apg": 0.9,
-      "spg": 0.4,
+      "games": 66,
+      "mpg": 33.4,
+      "ppg": 17.8,
+      "rpg": 5.3,
+      "apg": 3.7,
+      "spg": 1.0,
       "bpg": 0.2,
-      "fg_pct": 0.453,
-      "ft_pct": 0.632,
-      "three_p_pct": 0.0,
-      "topg": 0.8
+      "fg_pct": 0.449,
+      "ft_pct": 0.71,
+      "three_p_pct": 0.386,
+      "topg": 2.3
      },
      "salary": {
-      "year_1": 1803600,
-      "year_2": null,
-      "year_3": null,
-      "year_4": null,
+      "year_1": 5883600,
+      "year_2": 6373900,
+      "year_3": 6864200,
+      "year_4": 1,
       "year_5": null,
       "year_6": null,
       "year_7": null
      },
-     "salary_total": 1803600,
-     "profile_url": "https://simba.mygamesonline.org/players/player57.htm"
+     "salary_total": 19121701,
+     "profile_url": "https://simba.mygamesonline.org/players/player585.htm"
     },
     {
      "player_id": 247,
@@ -2916,7 +3414,7 @@
       "hn": "C+",
       "df": "B",
       "reb": "C",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 74,
@@ -2944,48 +3442,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player247.htm"
     },
     {
-     "player_id": 129,
-     "name": "Greg Buckner",
-     "pos": "SG",
-     "age": 30,
-     "height": "6'4''",
-     "height_in": 76,
-     "weight": 205,
-     "ratings": {
-      "in": "C",
-      "out": "B-",
-      "hn": "C-",
-      "df": "C+",
-      "reb": "C-",
-      "pot": "D"
-     },
-     "season_stats": {
-      "games": 66,
-      "mpg": 9.3,
-      "ppg": 1.5,
-      "rpg": 1.5,
-      "apg": 0.3,
-      "spg": 0.4,
-      "bpg": 0.1,
-      "fg_pct": 0.422,
-      "ft_pct": 0.636,
-      "three_p_pct": 0.438,
-      "topg": 0.5
-     },
-     "salary": {
-      "year_1": 1803600,
-      "year_2": null,
-      "year_3": null,
-      "year_4": null,
-      "year_5": null,
-      "year_6": null,
-      "year_7": null
-     },
-     "salary_total": 1803600,
-     "profile_url": "https://simba.mygamesonline.org/players/player129.htm"
-    },
-    {
-     "player_id": 171,
+     "player_id": 177,
      "name": "Baron Davis",
      "pos": "PG",
      "age": 27,
@@ -3023,7 +3480,48 @@
       "year_7": null
      },
      "salary_total": 31510001,
-     "profile_url": "https://simba.mygamesonline.org/players/player171.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player177.htm"
+    },
+    {
+     "player_id": 196,
+     "name": "Quincy Douby",
+     "pos": "PG",
+     "age": 22,
+     "height": "6'3''",
+     "height_in": 75,
+     "weight": 175,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "C-",
+      "df": "C",
+      "reb": "D",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player196.htm"
     }
    ],
    "cut_players": [],
@@ -3153,12 +3651,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 91.6,
-    "rpg": 49.5,
-    "apg": 21.9,
-    "spg": 9.0,
-    "bpg": 4.8,
-    "topg": 15.2
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -3320,7 +3818,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "B-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -3348,7 +3846,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player531.htm"
     },
     {
-     "player_id": 108,
+     "player_id": 114,
      "name": "Matt Bonner",
      "pos": "PF",
      "age": 26,
@@ -3361,7 +3859,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 61,
@@ -3386,7 +3884,7 @@
       "year_7": null
      },
      "salary_total": 2000000,
-     "profile_url": "https://simba.mygamesonline.org/players/player108.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player114.htm"
     },
     {
      "player_id": 438,
@@ -3402,7 +3900,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 1,
@@ -3512,7 +4010,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player597.htm"
     },
     {
-     "player_id": 140,
+     "player_id": 146,
      "name": "Jose Calderon",
      "pos": "PG",
      "age": 25,
@@ -3550,7 +4048,7 @@
       "year_7": null
      },
      "salary_total": 4804938,
-     "profile_url": "https://simba.mygamesonline.org/players/player140.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player146.htm"
     }
    ],
    "cut_players": [],
@@ -3680,12 +4178,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 87.4,
-    "rpg": 47.5,
-    "apg": 23.0,
-    "spg": 8.4,
-    "bpg": 4.1,
-    "topg": 15.5
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -3752,7 +4250,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player454.htm"
     },
     {
-     "player_id": 167,
+     "player_id": 173,
      "name": "Erick Dampier",
      "pos": "C",
      "age": 31,
@@ -3765,7 +4263,7 @@
       "hn": "D-",
       "df": "B",
       "reb": "A-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -3790,7 +4288,48 @@
       "year_7": null
      },
      "salary_total": 44275000,
-     "profile_url": "https://simba.mygamesonline.org/players/player167.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player173.htm"
+    },
+    {
+     "player_id": 422,
+     "name": "Paul Millsap",
+     "pos": "PF",
+     "age": 21,
+     "height": "6'8''",
+     "height_in": 80,
+     "weight": 253,
+     "ratings": {
+      "in": "C+",
+      "out": "C+",
+      "hn": "C-",
+      "df": "B-",
+      "reb": "C+",
+      "pot": "A"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 3874440,
+      "year_2": 4068000,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 7942444,
+     "profile_url": "https://simba.mygamesonline.org/players/player422.htm"
     },
     {
      "player_id": 520,
@@ -3834,7 +4373,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player520.htm"
     },
     {
-     "player_id": 70,
+     "player_id": 76,
      "name": "Carmelo Anthony",
      "pos": "SF",
      "age": 22,
@@ -3872,7 +4411,7 @@
       "year_7": null
      },
      "salary_total": 4694041,
-     "profile_url": "https://simba.mygamesonline.org/players/player70.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player76.htm"
     },
     {
      "player_id": 461,
@@ -3888,7 +4427,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -3929,7 +4468,7 @@
       "hn": "C",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 76,
@@ -3957,7 +4496,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player342.htm"
     },
     {
-     "player_id": 100,
+     "player_id": 106,
      "name": "Mike Bibby",
      "pos": "PG",
      "age": 28,
@@ -3995,7 +4534,7 @@
       "year_7": null
      },
      "salary_total": 12500001,
-     "profile_url": "https://simba.mygamesonline.org/players/player100.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player106.htm"
     },
     {
      "player_id": 198,
@@ -4166,12 +4705,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 93.7,
-    "rpg": 47.4,
-    "apg": 22.8,
-    "spg": 7.4,
-    "bpg": 4.1,
-    "topg": 13.8
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -4251,7 +4790,7 @@
       "hn": "D-",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 74,
@@ -4320,7 +4859,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player612.htm"
     },
     {
-     "player_id": 158,
+     "player_id": 164,
      "name": "Nick Collison",
      "pos": "PF",
      "age": 26,
@@ -4358,10 +4897,10 @@
       "year_7": null
      },
      "salary_total": 2501070,
-     "profile_url": "https://simba.mygamesonline.org/players/player158.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player164.htm"
     },
     {
-     "player_id": 185,
+     "player_id": 191,
      "name": "Ike Diogu",
      "pos": "PF",
      "age": 23,
@@ -4399,7 +4938,7 @@
       "year_7": null
      },
      "salary_total": 2137204,
-     "profile_url": "https://simba.mygamesonline.org/players/player185.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player191.htm"
     },
     {
      "player_id": 251,
@@ -4415,7 +4954,7 @@
       "hn": "D",
       "df": "C-",
       "reb": "C",
-      "pot": "F"
+      "pot": "B"
      },
      "season_stats": {
       "games": 0,
@@ -4443,6 +4982,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player251.htm"
     },
     {
+     "player_id": 502,
+     "name": "J.J. Redick",
+     "pos": "SG",
+     "age": 22,
+     "height": "6'4''",
+     "height_in": 76,
+     "weight": 190,
+     "ratings": {
+      "in": "C",
+      "out": "B+",
+      "hn": "C-",
+      "df": "C",
+      "reb": "D",
+      "pot": "A"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 2622720,
+      "year_2": 2754000,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 5376724,
+     "profile_url": "https://simba.mygamesonline.org/players/player502.htm"
+    },
+    {
      "player_id": 472,
      "name": "Chris Paul",
      "pos": "PG",
@@ -4456,7 +5036,7 @@
       "hn": "A-",
       "df": "B-",
       "reb": "C-",
-      "pot": "A"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -4484,7 +5064,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player472.htm"
     },
     {
-     "player_id": 115,
+     "player_id": 121,
      "name": "Earl Boykins",
      "pos": "PG",
      "age": 30,
@@ -4497,7 +5077,7 @@
       "hn": "B-",
       "df": "C",
       "reb": "D",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 81,
@@ -4522,7 +5102,7 @@
       "year_7": null
      },
      "salary_total": 2950001,
-     "profile_url": "https://simba.mygamesonline.org/players/player115.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player121.htm"
     },
     {
      "player_id": 276,
@@ -4538,7 +5118,7 @@
       "hn": "C+",
       "df": "B-",
       "reb": "D+",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -4693,12 +5273,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 92.0,
-    "rpg": 48.2,
-    "apg": 20.1,
-    "spg": 8.9,
-    "bpg": 3.5,
-    "topg": 15.7
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -4765,6 +5345,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player414.htm"
     },
     {
+     "player_id": 91,
+     "name": "Andrea Bargnani",
+     "pos": "C",
+     "age": 21,
+     "height": "7'0''",
+     "height_in": 84,
+     "weight": 250,
+     "ratings": {
+      "in": "C+",
+      "out": "B-",
+      "hn": "D",
+      "df": "C",
+      "reb": "C-",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 2208600,
+      "year_2": 2319120,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 4527724,
+     "profile_url": "https://simba.mygamesonline.org/players/player91.htm"
+    },
+    {
      "player_id": 452,
      "name": "Lamar Odom",
      "pos": "PF",
@@ -4819,7 +5440,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 67,
@@ -4845,6 +5466,47 @@
      },
      "salary_total": 8125000,
      "profile_url": "https://simba.mygamesonline.org/players/player557.htm"
+    },
+    {
+     "player_id": 168,
+     "name": "Chris Copeland",
+     "pos": "SF",
+     "age": 22,
+     "height": "6'8''",
+     "height_in": 80,
+     "weight": 239,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "D+",
+      "df": "C",
+      "reb": "C-",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player168.htm"
     },
     {
      "player_id": 408,
@@ -4929,7 +5591,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player611.htm"
     },
     {
-     "player_id": 189,
+     "player_id": 195,
      "name": "Keyon Dooling",
      "pos": "PG",
      "age": 26,
@@ -4942,7 +5604,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "D",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 68,
@@ -4967,12 +5629,18 @@
       "year_7": null
      },
      "salary_total": 3348001,
-     "profile_url": "https://simba.mygamesonline.org/players/player189.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player195.htm"
     }
    ],
    "cut_players": [],
    "draft_picks": [],
-   "injuries": [],
+   "injuries": [
+    {
+     "name": "Tracy McGrady",
+     "injury": "Ruptured Achilles",
+     "duration": 46
+    }
+   ],
    "history": {
     "team_information": {
      "championships": 0,
@@ -5097,12 +5765,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 88.2,
-    "rpg": 48.1,
-    "apg": 20.7,
-    "spg": 8.5,
-    "bpg": 4.0,
-    "topg": 15.7
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -5141,7 +5809,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "A-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -5223,7 +5891,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "B-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -5305,7 +5973,7 @@
       "hn": "C",
       "df": "B-",
       "reb": "C-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -5333,7 +6001,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player322.htm"
     },
     {
-     "player_id": 128,
+     "player_id": 134,
      "name": "Kobe Bryant",
      "pos": "SG",
      "age": 28,
@@ -5371,7 +6039,7 @@
       "year_7": null
      },
      "salary_total": 58471876,
-     "profile_url": "https://simba.mygamesonline.org/players/player128.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player134.htm"
     },
     {
      "player_id": 365,
@@ -5428,7 +6096,7 @@
       "hn": "A-",
       "df": "B+",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 81,
@@ -5624,12 +6292,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 92.4,
-    "rpg": 47.5,
-    "apg": 23.3,
-    "spg": 9.2,
-    "bpg": 2.4,
-    "topg": 14.4
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -5655,7 +6323,7 @@
    },
    "players": [
     {
-     "player_id": 101,
+     "player_id": 107,
      "name": "Andris Biedrins",
      "pos": "C",
      "age": 20,
@@ -5693,7 +6361,7 @@
       "year_7": null
      },
      "salary_total": 1986962,
-     "profile_url": "https://simba.mygamesonline.org/players/player101.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player107.htm"
     },
     {
      "player_id": 437,
@@ -5778,6 +6446,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player406.htm"
     },
     {
+     "player_id": 638,
+     "name": "Reggie Williams",
+     "pos": "SF",
+     "age": 20,
+     "height": "6'6''",
+     "height_in": 78,
+     "weight": 205,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "C-",
+      "df": "C-",
+      "reb": "D+",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 970920,
+      "year_2": 1019640,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1990564,
+     "profile_url": "https://simba.mygamesonline.org/players/player638.htm"
+    },
+    {
      "player_id": 598,
      "name": "Dwyane Wade",
      "pos": "SG",
@@ -5832,7 +6541,7 @@
       "hn": "C",
       "df": "C",
       "reb": "C-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -5860,7 +6569,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player501.htm"
     },
     {
-     "player_id": 124,
+     "player_id": 130,
      "name": "Devin Brown",
      "pos": "SG",
      "age": 28,
@@ -5873,7 +6582,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -5898,7 +6607,7 @@
       "year_7": null
      },
      "salary_total": 2600000,
-     "profile_url": "https://simba.mygamesonline.org/players/player124.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player130.htm"
     },
     {
      "player_id": 210,
@@ -5940,6 +6649,47 @@
      },
      "salary_total": 3360000,
      "profile_url": "https://simba.mygamesonline.org/players/player210.htm"
+    },
+    {
+     "player_id": 499,
+     "name": "Allan Ray",
+     "pos": "SG",
+     "age": 22,
+     "height": "6'2''",
+     "height_in": 74,
+     "weight": 190,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "C-",
+      "df": "C",
+      "reb": "D+",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player499.htm"
     }
    ],
    "cut_players": [],
@@ -6069,12 +6819,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 92.5,
-    "rpg": 49.1,
-    "apg": 22.0,
-    "spg": 8.7,
-    "bpg": 4.8,
-    "topg": 16.1
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -6100,7 +6850,7 @@
    },
    "players": [
     {
-     "player_id": 165,
+     "player_id": 171,
      "name": "Eddy Curry",
      "pos": "C",
      "age": 24,
@@ -6113,7 +6863,7 @@
       "hn": "F+",
       "df": "C",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -6138,7 +6888,7 @@
       "year_7": null
      },
      "salary_total": 26842630,
-     "profile_url": "https://simba.mygamesonline.org/players/player165.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player171.htm"
     },
     {
      "player_id": 591,
@@ -6154,7 +6904,7 @@
       "hn": "D+",
       "df": "B-",
       "reb": "B",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -6182,7 +6932,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player591.htm"
     },
     {
-     "player_id": 110,
+     "player_id": 116,
      "name": "Carlos Boozer",
      "pos": "PF",
      "age": 25,
@@ -6220,10 +6970,10 @@
       "year_7": null
      },
      "salary_total": 34114784,
-     "profile_url": "https://simba.mygamesonline.org/players/player110.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player116.htm"
     },
     {
-     "player_id": 53,
+     "player_id": 59,
      "name": "Shareef Abdur-Rahim",
      "pos": "PF",
      "age": 30,
@@ -6236,7 +6986,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -6261,7 +7011,7 @@
       "year_7": null
      },
      "salary_total": 24000000,
-     "profile_url": "https://simba.mygamesonline.org/players/player53.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player59.htm"
     },
     {
      "player_id": 528,
@@ -6346,7 +7096,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player478.htm"
     },
     {
-     "player_id": 151,
+     "player_id": 157,
      "name": "Josh Childress",
      "pos": "SF",
      "age": 23,
@@ -6384,10 +7134,51 @@
       "year_7": null
      },
      "salary_total": 2863922,
-     "profile_url": "https://simba.mygamesonline.org/players/player151.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player157.htm"
     },
     {
-     "player_id": 175,
+     "player_id": 126,
+     "name": "Ronnie Brewer",
+     "pos": "SF",
+     "age": 21,
+     "height": "6'7''",
+     "height_in": 79,
+     "weight": 227,
+     "ratings": {
+      "in": "C+",
+      "out": "C",
+      "hn": "C-",
+      "df": "C+",
+      "reb": "C-",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1542360,
+      "year_2": 1619520,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 3161884,
+     "profile_url": "https://simba.mygamesonline.org/players/player126.htm"
+    },
+    {
+     "player_id": 181,
      "name": "Ricky Davis",
      "pos": "SG",
      "age": 27,
@@ -6400,7 +7191,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -6425,7 +7216,7 @@
       "year_7": null
      },
      "salary_total": 13183400,
-     "profile_url": "https://simba.mygamesonline.org/players/player175.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player181.htm"
     },
     {
      "player_id": 521,
@@ -6441,7 +7232,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "F"
      },
      "season_stats": {
       "games": 80,
@@ -6549,6 +7340,47 @@
      },
      "salary_total": 1793162,
      "profile_url": "https://simba.mygamesonline.org/players/player570.htm"
+    },
+    {
+     "player_id": 336,
+     "name": "Eugene Jeter",
+     "pos": "PG",
+     "age": 23,
+     "height": "5'11''",
+     "height_in": 71,
+     "weight": 175,
+     "ratings": {
+      "in": "C-",
+      "out": "C+",
+      "hn": "C",
+      "df": "C",
+      "reb": "D",
+      "pot": "A"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player336.htm"
     }
    ],
    "cut_players": [],
@@ -6678,12 +7510,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 94.9,
-    "rpg": 46.9,
-    "apg": 21.1,
-    "spg": 8.4,
-    "bpg": 2.8,
-    "topg": 15.7
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -6722,7 +7554,7 @@
       "hn": "D-",
       "df": "B",
       "reb": "C+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -6791,6 +7623,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player539.htm"
     },
     {
+     "player_id": 542,
+     "name": "Craig Smith",
+     "pos": "PF",
+     "age": 23,
+     "height": "6'7''",
+     "height_in": 79,
+     "weight": 250,
+     "ratings": {
+      "in": "C+",
+      "out": "C-",
+      "hn": "D-",
+      "df": "C-",
+      "reb": "C",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player542.htm"
+    },
+    {
      "player_id": 604,
      "name": "Gerald Wallace",
      "pos": "SF",
@@ -6804,7 +7677,7 @@
       "hn": "C-",
       "df": "B+",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -6914,7 +7787,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player310.htm"
     },
     {
-     "player_id": 59,
+     "player_id": 65,
      "name": "Tony Allen",
      "pos": "SG",
      "age": 25,
@@ -6927,7 +7800,7 @@
       "hn": "C-",
       "df": "A-",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -6952,7 +7825,48 @@
       "year_7": null
      },
      "salary_total": 1037282,
-     "profile_url": "https://simba.mygamesonline.org/players/player59.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player65.htm"
+    },
+    {
+     "player_id": 515,
+     "name": "Rajon Rondo",
+     "pos": "PG",
+     "age": 20,
+     "height": "6'1''",
+     "height_in": 73,
+     "weight": 171,
+     "ratings": {
+      "in": "C",
+      "out": "C",
+      "hn": "A-",
+      "df": "B-",
+      "reb": "C-",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 4314360,
+      "year_2": 4530240,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 8844604,
+     "profile_url": "https://simba.mygamesonline.org/players/player515.htm"
     },
     {
      "player_id": 363,
@@ -7164,12 +8078,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 83.4,
-    "rpg": 47.6,
-    "apg": 19.8,
-    "spg": 9.7,
-    "bpg": 4.5,
-    "topg": 17.0
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -7208,7 +8122,7 @@
       "hn": "D",
       "df": "B",
       "reb": "B",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 63,
@@ -7249,7 +8163,7 @@
       "hn": "D+",
       "df": "B",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 83,
@@ -7331,7 +8245,7 @@
       "hn": "F+",
       "df": "C",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 23,
@@ -7359,7 +8273,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player564.htm"
     },
     {
-     "player_id": 118,
+     "player_id": 124,
      "name": "Elton Brand",
      "pos": "PF",
      "age": 27,
@@ -7397,7 +8311,7 @@
       "year_7": null
      },
      "salary_total": 29592001,
-     "profile_url": "https://simba.mygamesonline.org/players/player118.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player124.htm"
     },
     {
      "player_id": 361,
@@ -7482,6 +8396,88 @@
      "profile_url": "https://simba.mygamesonline.org/players/player218.htm"
     },
     {
+     "player_id": 268,
+     "name": "Mike Hall",
+     "pos": "SF",
+     "age": 22,
+     "height": "6'8''",
+     "height_in": 80,
+     "weight": 230,
+     "ratings": {
+      "in": "C",
+      "out": "C",
+      "hn": "D+",
+      "df": "C-",
+      "reb": "C",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player268.htm"
+    },
+    {
+     "player_id": 621,
+     "name": "James White",
+     "pos": "SF",
+     "age": 24,
+     "height": "6'7''",
+     "height_in": 79,
+     "weight": 200,
+     "ratings": {
+      "in": "C+",
+      "out": "C",
+      "hn": "D+",
+      "df": "C",
+      "reb": "D+",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1040520,
+      "year_2": 1092480,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 2133004,
+     "profile_url": "https://simba.mygamesonline.org/players/player621.htm"
+    },
+    {
      "player_id": 219,
      "name": "Derek Fisher",
      "pos": "PG",
@@ -7495,7 +8491,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "D+",
-      "pot": "D"
+      "pot": "F"
      },
      "season_stats": {
       "games": 83,
@@ -7691,12 +8687,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 88.6,
-    "rpg": 48.4,
-    "apg": 22.4,
-    "spg": 7.9,
-    "bpg": 7.8,
-    "topg": 15.3
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -7722,7 +8718,7 @@
    },
    "players": [
     {
-     "player_id": 64,
+     "player_id": 70,
      "name": "Chris Andersen",
      "pos": "C",
      "age": 28,
@@ -7760,7 +8756,7 @@
       "year_7": null
      },
      "salary_total": 10500000,
-     "profile_url": "https://simba.mygamesonline.org/players/player64.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player70.htm"
     },
     {
      "player_id": 254,
@@ -7802,6 +8798,47 @@
      },
      "salary_total": 688474,
      "profile_url": "https://simba.mygamesonline.org/players/player254.htm"
+    },
+    {
+     "player_id": 180,
+     "name": "Paul Davis",
+     "pos": "C",
+     "age": 22,
+     "height": "6'11''",
+     "height_in": 83,
+     "weight": 270,
+     "ratings": {
+      "in": "C",
+      "out": "D+",
+      "hn": "D",
+      "df": "C",
+      "reb": "C",
+      "pot": "F"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player180.htm"
     },
     {
      "player_id": 347,
@@ -7899,7 +8936,7 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 74,
@@ -7940,7 +8977,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 72,
@@ -8009,7 +9046,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player354.htm"
     },
     {
-     "player_id": 58,
+     "player_id": 64,
      "name": "Ray Allen",
      "pos": "SG",
      "age": 31,
@@ -8047,7 +9084,7 @@
       "year_7": null
      },
      "salary_total": 66776859,
-     "profile_url": "https://simba.mygamesonline.org/players/player58.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player64.htm"
     },
     {
      "player_id": 441,
@@ -8091,7 +9128,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player441.htm"
     },
     {
-     "player_id": 62,
+     "player_id": 68,
      "name": "Rafer Alston",
      "pos": "PG",
      "age": 30,
@@ -8129,7 +9166,48 @@
       "year_7": null
      },
      "salary_total": 18900000,
-     "profile_url": "https://simba.mygamesonline.org/players/player62.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player68.htm"
+    },
+    {
+     "player_id": 523,
+     "name": "Walker Russell",
+     "pos": "PG",
+     "age": 24,
+     "height": "6'0''",
+     "height_in": 72,
+     "weight": 170,
+     "ratings": {
+      "in": "C-",
+      "out": "C",
+      "hn": "C+",
+      "df": "C",
+      "reb": "D",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player523.htm"
     }
    ],
    "cut_players": [],
@@ -8259,12 +9337,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 96.2,
-    "rpg": 49.3,
-    "apg": 21.1,
-    "spg": 9.5,
-    "bpg": 4.9,
-    "topg": 13.7
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -8303,7 +9381,7 @@
       "hn": "D+",
       "df": "B",
       "reb": "B+",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 78,
@@ -8344,7 +9422,7 @@
       "hn": "D-",
       "df": "C+",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 77,
@@ -8454,7 +9532,48 @@
      "profile_url": "https://simba.mygamesonline.org/players/player345.htm"
     },
     {
-     "player_id": 147,
+     "player_id": 150,
+     "name": "Rodney Carney",
+     "pos": "SF",
+     "age": 22,
+     "height": "6'7''",
+     "height_in": 79,
+     "weight": 205,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "D",
+      "df": "C",
+      "reb": "C-",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1006080,
+      "year_2": 1056240,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 2062324,
+     "profile_url": "https://simba.mygamesonline.org/players/player150.htm"
+    },
+    {
+     "player_id": 153,
      "name": "Vince Carter",
      "pos": "SG",
      "age": 30,
@@ -8467,7 +9586,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -8492,10 +9611,10 @@
       "year_7": null
      },
      "salary_total": 15101626,
-     "profile_url": "https://simba.mygamesonline.org/players/player147.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player153.htm"
     },
     {
-     "player_id": 76,
+     "player_id": 82,
      "name": "Carlos Arroyo",
      "pos": "PG",
      "age": 27,
@@ -8508,7 +9627,7 @@
       "hn": "B",
       "df": "C+",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 76,
@@ -8533,7 +9652,7 @@
       "year_7": null
      },
      "salary_total": 8200000,
-     "profile_url": "https://simba.mygamesonline.org/players/player76.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player82.htm"
     },
     {
      "player_id": 377,
@@ -8704,12 +9823,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 93.6,
-    "rpg": 49.9,
-    "apg": 23.4,
-    "spg": 8.3,
-    "bpg": 4.1,
-    "topg": 15.7
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -8735,7 +9854,7 @@
    },
    "players": [
     {
-     "player_id": 150,
+     "player_id": 156,
      "name": "Tyson Chandler",
      "pos": "C",
      "age": 24,
@@ -8773,7 +9892,7 @@
       "year_7": null
      },
      "salary_total": 41400000,
-     "profile_url": "https://simba.mygamesonline.org/players/player150.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player156.htm"
     },
     {
      "player_id": 573,
@@ -8789,7 +9908,7 @@
       "hn": "D-",
       "df": "B-",
       "reb": "B-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -8817,7 +9936,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player573.htm"
     },
     {
-     "player_id": 186,
+     "player_id": 192,
      "name": "DeSagana Diop",
      "pos": "C",
      "age": 25,
@@ -8855,7 +9974,7 @@
       "year_7": null
      },
      "salary_total": 1998002,
-     "profile_url": "https://simba.mygamesonline.org/players/player186.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player192.htm"
     },
     {
      "player_id": 476,
@@ -8871,7 +9990,7 @@
       "hn": "D-",
       "df": "C",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 69,
@@ -8899,45 +10018,127 @@
      "profile_url": "https://simba.mygamesonline.org/players/player476.htm"
     },
     {
-     "player_id": 585,
-     "name": "Hedo Turkoglu",
-     "pos": "SF",
-     "age": 27,
+     "player_id": 63,
+     "name": "Malik Allen",
+     "pos": "PF",
+     "age": 28,
      "height": "6'10''",
      "height_in": 82,
-     "weight": 220,
+     "weight": 255,
      "ratings": {
       "in": "C+",
-      "out": "B",
-      "hn": "C",
-      "df": "C+",
+      "out": "C",
+      "hn": "D",
+      "df": "B-",
       "reb": "C",
       "pot": "C"
      },
      "season_stats": {
-      "games": 66,
-      "mpg": 33.4,
-      "ppg": 17.8,
-      "rpg": 5.3,
-      "apg": 3.7,
-      "spg": 1.0,
+      "games": 16,
+      "mpg": 10.5,
+      "ppg": 3.8,
+      "rpg": 2.8,
+      "apg": 0.9,
+      "spg": 0.4,
       "bpg": 0.2,
-      "fg_pct": 0.449,
-      "ft_pct": 0.71,
-      "three_p_pct": 0.386,
-      "topg": 2.3
+      "fg_pct": 0.453,
+      "ft_pct": 0.632,
+      "three_p_pct": 0.0,
+      "topg": 0.8
      },
      "salary": {
-      "year_1": 5883600,
-      "year_2": 6373900,
-      "year_3": 6864200,
-      "year_4": 1,
+      "year_1": 1803600,
+      "year_2": null,
+      "year_3": null,
+      "year_4": null,
       "year_5": null,
       "year_6": null,
       "year_7": null
      },
-     "salary_total": 19121701,
-     "profile_url": "https://simba.mygamesonline.org/players/player585.htm"
+     "salary_total": 1803600,
+     "profile_url": "https://simba.mygamesonline.org/players/player63.htm"
+    },
+    {
+     "player_id": 69,
+     "name": "Lou Amundson",
+     "pos": "PF",
+     "age": 24,
+     "height": "6'9''",
+     "height_in": 81,
+     "weight": 225,
+     "ratings": {
+      "in": "C",
+      "out": "C-",
+      "hn": "D-",
+      "df": "B-",
+      "reb": "B-",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 2098200,
+      "year_2": 2203080,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 4301284,
+     "profile_url": "https://simba.mygamesonline.org/players/player69.htm"
+    },
+    {
+     "player_id": 242,
+     "name": "Rudy Gay",
+     "pos": "SF",
+     "age": 20,
+     "height": "6'8''",
+     "height_in": 80,
+     "weight": 230,
+     "ratings": {
+      "in": "B-",
+      "out": "C+",
+      "hn": "C-",
+      "df": "C+",
+      "reb": "C",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 3493200,
+      "year_2": 3667800,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 7161004,
+     "profile_url": "https://simba.mygamesonline.org/players/player242.htm"
     },
     {
      "player_id": 537,
@@ -8953,7 +10154,7 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 79,
@@ -9020,6 +10221,47 @@
      },
      "salary_total": 1092604,
      "profile_url": "https://simba.mygamesonline.org/players/player237.htm"
+    },
+    {
+     "player_id": 135,
+     "name": "Greg Buckner",
+     "pos": "SG",
+     "age": 30,
+     "height": "6'4''",
+     "height_in": 76,
+     "weight": 205,
+     "ratings": {
+      "in": "C",
+      "out": "B-",
+      "hn": "C-",
+      "df": "C+",
+      "reb": "C-",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 66,
+      "mpg": 9.3,
+      "ppg": 1.5,
+      "rpg": 1.5,
+      "apg": 0.3,
+      "spg": 0.4,
+      "bpg": 0.1,
+      "fg_pct": 0.422,
+      "ft_pct": 0.636,
+      "three_p_pct": 0.438,
+      "topg": 0.5
+     },
+     "salary": {
+      "year_1": 1803600,
+      "year_2": null,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1803600,
+     "profile_url": "https://simba.mygamesonline.org/players/player135.htm"
     },
     {
      "player_id": 637,
@@ -9190,12 +10432,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 93.0,
-    "rpg": 48.7,
-    "apg": 20.9,
-    "spg": 8.8,
-    "bpg": 4.6,
-    "topg": 16.0
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -9221,7 +10463,7 @@
    },
    "players": [
     {
-     "player_id": 166,
+     "player_id": 172,
      "name": "Samuel Dalembert",
      "pos": "C",
      "age": 25,
@@ -9259,10 +10501,10 @@
       "year_7": null
      },
      "salary_total": 42978565,
-     "profile_url": "https://simba.mygamesonline.org/players/player166.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player172.htm"
     },
     {
-     "player_id": 125,
+     "player_id": 131,
      "name": "Kwame Brown",
      "pos": "C",
      "age": 24,
@@ -9275,7 +10517,7 @@
       "hn": "D",
       "df": "C+",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -9300,7 +10542,7 @@
       "year_7": null
      },
      "salary_total": 17362500,
-     "profile_url": "https://simba.mygamesonline.org/players/player125.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player131.htm"
     },
     {
      "player_id": 367,
@@ -9344,7 +10586,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player367.htm"
     },
     {
-     "player_id": 69,
+     "player_id": 75,
      "name": "Martynas Andriuskevicius",
      "pos": "C",
      "age": 20,
@@ -9357,7 +10599,7 @@
       "hn": "F+",
       "df": "C",
       "reb": "C",
-      "pot": "D"
+      "pot": "F"
      },
      "season_stats": {
       "games": 0,
@@ -9382,7 +10624,7 @@
       "year_7": null
      },
      "salary_total": 688474,
-     "profile_url": "https://simba.mygamesonline.org/players/player69.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player75.htm"
     },
     {
      "player_id": 338,
@@ -9398,7 +10640,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "C+",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
       "games": 82,
@@ -9439,7 +10681,7 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 77,
@@ -9480,7 +10722,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C-",
-      "pot": "F"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -9521,7 +10763,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "D",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -9590,6 +10832,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player286.htm"
     },
     {
+     "player_id": 217,
+     "name": "Rudy Fernandez",
+     "pos": "SG",
+     "age": 21,
+     "height": "6'6''",
+     "height_in": 78,
+     "weight": 185,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "C-",
+      "df": "C",
+      "reb": "D+",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1893720,
+      "year_2": 1988400,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 3882124,
+     "profile_url": "https://simba.mygamesonline.org/players/player217.htm"
+    },
+    {
      "player_id": 513,
      "name": "Nate Robinson",
      "pos": "PG",
@@ -9631,7 +10914,48 @@
      "profile_url": "https://simba.mygamesonline.org/players/player513.htm"
     },
     {
-     "player_id": 184,
+     "player_id": 494,
+     "name": "Chris Quinn",
+     "pos": "PG",
+     "age": 23,
+     "height": "6'2''",
+     "height_in": 74,
+     "weight": 175,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "C",
+      "df": "C",
+      "reb": "D",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player494.htm"
+    },
+    {
+     "player_id": 190,
      "name": "Travis Diener",
      "pos": "PG",
      "age": 24,
@@ -9644,7 +10968,7 @@
       "hn": "C",
       "df": "C-",
       "reb": "D",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -9669,7 +10993,7 @@
       "year_7": null
      },
      "salary_total": 688474,
-     "profile_url": "https://simba.mygamesonline.org/players/player184.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player190.htm"
     }
    ],
    "cut_players": [],
@@ -9799,12 +11123,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 91.5,
-    "rpg": 49.9,
-    "apg": 18.0,
-    "spg": 9.0,
-    "bpg": 5.0,
-    "topg": 17.2
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -9830,7 +11154,7 @@
    },
    "players": [
     {
-     "player_id": 172,
+     "player_id": 178,
      "name": "Dale Davis",
      "pos": "C",
      "age": 37,
@@ -9843,7 +11167,7 @@
       "hn": "D",
       "df": "B-",
       "reb": "B",
-      "pot": "F"
+      "pot": "D"
      },
      "season_stats": {
       "games": 75,
@@ -9868,7 +11192,48 @@
       "year_7": null
      },
      "salary_total": 3500000,
-     "profile_url": "https://simba.mygamesonline.org/players/player172.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player178.htm"
+    },
+    {
+     "player_id": 297,
+     "name": "Ryan Hollins",
+     "pos": "C",
+     "age": 22,
+     "height": "7'0''",
+     "height_in": 84,
+     "weight": 245,
+     "ratings": {
+      "in": "C",
+      "out": "C-",
+      "hn": "D-",
+      "df": "C",
+      "reb": "C",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player297.htm"
     },
     {
      "player_id": 298,
@@ -9912,7 +11277,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player298.htm"
     },
     {
-     "player_id": 77,
+     "player_id": 83,
      "name": "Ron Artest",
      "pos": "SF",
      "age": 27,
@@ -9925,7 +11290,7 @@
       "hn": "C",
       "df": "A-",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 80,
@@ -9950,7 +11315,7 @@
       "year_7": null
      },
      "salary_total": 15736843,
-     "profile_url": "https://simba.mygamesonline.org/players/player77.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player83.htm"
     },
     {
      "player_id": 269,
@@ -10007,7 +11372,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -10048,7 +11413,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 1,
@@ -10115,6 +11480,47 @@
      },
      "salary_total": 59184000,
      "profile_url": "https://simba.mygamesonline.org/players/player359.htm"
+    },
+    {
+     "player_id": 610,
+     "name": "C.J. Watson",
+     "pos": "PG",
+     "age": 22,
+     "height": "6'2''",
+     "height_in": 74,
+     "weight": 175,
+     "ratings": {
+      "in": "C",
+      "out": "B-",
+      "hn": "C",
+      "df": "C+",
+      "reb": "D+",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1709040,
+      "year_2": 1794600,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 3503644,
+     "profile_url": "https://simba.mygamesonline.org/players/player610.htm"
     }
    ],
    "cut_players": [],
@@ -10244,12 +11650,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 85.1,
-    "rpg": 46.3,
-    "apg": 23.7,
-    "spg": 9.4,
-    "bpg": 4.2,
-    "topg": 15.2
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -10275,7 +11681,7 @@
    },
    "players": [
     {
-     "player_id": 107,
+     "player_id": 113,
      "name": "Andrew Bogut",
      "pos": "C",
      "age": 22,
@@ -10313,7 +11719,7 @@
       "year_7": null
      },
      "salary_total": 4665964,
-     "profile_url": "https://simba.mygamesonline.org/players/player107.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player113.htm"
     },
     {
      "player_id": 366,
@@ -10329,7 +11735,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 76,
@@ -10357,7 +11763,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player366.htm"
     },
     {
-     "player_id": 121,
+     "player_id": 127,
      "name": "Primoz Brezec",
      "pos": "C",
      "age": 27,
@@ -10395,7 +11801,7 @@
       "year_7": null
      },
      "salary_total": 2750001,
-     "profile_url": "https://simba.mygamesonline.org/players/player121.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player127.htm"
     },
     {
      "player_id": 266,
@@ -10411,7 +11817,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "B-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -10439,7 +11845,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player266.htm"
     },
     {
-     "player_id": 180,
+     "player_id": 186,
      "name": "Boris Diaw",
      "pos": "PF",
      "age": 24,
@@ -10452,7 +11858,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 79,
@@ -10477,10 +11883,10 @@
       "year_7": null
      },
      "salary_total": 1870501,
-     "profile_url": "https://simba.mygamesonline.org/players/player180.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player186.htm"
     },
     {
-     "player_id": 126,
+     "player_id": 132,
      "name": "P.J. Brown",
      "pos": "PF",
      "age": 37,
@@ -10493,7 +11899,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "C+",
-      "pot": "F"
+      "pot": "D"
      },
      "season_stats": {
       "games": 77,
@@ -10518,10 +11924,10 @@
       "year_7": null
      },
      "salary_total": 8000000,
-     "profile_url": "https://simba.mygamesonline.org/players/player126.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player132.htm"
     },
     {
-     "player_id": 179,
+     "player_id": 185,
      "name": "Luol Deng",
      "pos": "SF",
      "age": 21,
@@ -10559,7 +11965,7 @@
       "year_7": null
      },
      "salary_total": 2614442,
-     "profile_url": "https://simba.mygamesonline.org/players/player179.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player185.htm"
     },
     {
      "player_id": 479,
@@ -10575,7 +11981,7 @@
       "hn": "D+",
       "df": "B",
       "reb": "C-",
-      "pot": "C"
+      "pot": "A"
      },
      "season_stats": {
       "games": 82,
@@ -10767,6 +12173,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player473.htm"
     },
     {
+     "player_id": 514,
+     "name": "Sergio Rodriguez",
+     "pos": "PG",
+     "age": 20,
+     "height": "6'3''",
+     "height_in": 75,
+     "weight": 176,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "B",
+      "df": "C",
+      "reb": "D+",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1798920,
+      "year_2": 1888920,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 3687844,
+     "profile_url": "https://simba.mygamesonline.org/players/player514.htm"
+    },
+    {
      "player_id": 587,
      "name": "Beno Udrih",
      "pos": "PG",
@@ -10780,7 +12227,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "D+",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -10821,7 +12268,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 81,
@@ -10976,12 +12423,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 84.8,
-    "rpg": 46.2,
-    "apg": 20.7,
-    "spg": 7.8,
-    "bpg": 3.4,
-    "topg": 16.3
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -11007,45 +12454,45 @@
    },
    "players": [
     {
-     "player_id": 384,
-     "name": "Jamaal Magloire",
+     "player_id": 240,
+     "name": "Marc Gasol",
      "pos": "C",
-     "age": 28,
-     "height": "6'11''",
-     "height_in": 83,
-     "weight": 259,
+     "age": 22,
+     "height": "7'1''",
+     "height_in": 85,
+     "weight": 255,
      "ratings": {
       "in": "C+",
-      "out": "D+",
-      "hn": "D-",
-      "df": "C+",
-      "reb": "B",
+      "out": "C+",
+      "hn": "C-",
+      "df": "B-",
+      "reb": "C",
       "pot": "B"
      },
      "season_stats": {
-      "games": 82,
-      "mpg": 29.0,
-      "ppg": 10.9,
-      "rpg": 9.6,
-      "apg": 1.8,
-      "spg": 0.7,
-      "bpg": 0.9,
-      "fg_pct": 0.471,
-      "ft_pct": 0.632,
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
       "three_p_pct": 0.0,
-      "topg": 2.4
+      "topg": 0.0
      },
      "salary": {
-      "year_1": 8433334,
-      "year_2": null,
-      "year_3": null,
-      "year_4": null,
+      "year_1": 2873040,
+      "year_2": 3016680,
+      "year_3": 2,
+      "year_4": 2,
       "year_5": null,
       "year_6": null,
       "year_7": null
      },
-     "salary_total": 8433334,
-     "profile_url": "https://simba.mygamesonline.org/players/player384.htm"
+     "salary_total": 5889724,
+     "profile_url": "https://simba.mygamesonline.org/players/player240.htm"
     },
     {
      "player_id": 309,
@@ -11061,7 +12508,7 @@
       "hn": "D-",
       "df": "B-",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -11102,7 +12549,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 69,
@@ -11212,7 +12659,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player397.htm"
     },
     {
-     "player_id": 163,
+     "player_id": 169,
      "name": "Jamal Crawford",
      "pos": "SG",
      "age": 26,
@@ -11225,7 +12672,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -11250,7 +12697,48 @@
       "year_7": null
      },
      "salary_total": 33120000,
-     "profile_url": "https://simba.mygamesonline.org/players/player163.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player169.htm"
+    },
+    {
+     "player_id": 424,
+     "name": "Cuttino Mobley",
+     "pos": "SG",
+     "age": 31,
+     "height": "6'4''",
+     "height_in": 76,
+     "weight": 215,
+     "ratings": {
+      "in": "C+",
+      "out": "B",
+      "hn": "C",
+      "df": "C+",
+      "reb": "C-",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 81,
+      "mpg": 28.2,
+      "ppg": 7.9,
+      "rpg": 3.6,
+      "apg": 1.9,
+      "spg": 0.9,
+      "bpg": 0.2,
+      "fg_pct": 0.443,
+      "ft_pct": 0.709,
+      "three_p_pct": 0.361,
+      "topg": 1.6
+     },
+     "salary": {
+      "year_1": 7800000,
+      "year_2": 8350000,
+      "year_3": 8900000,
+      "year_4": 9450000,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 34500000,
+     "profile_url": "https://simba.mygamesonline.org/players/player424.htm"
     },
     {
      "player_id": 475,
@@ -11266,7 +12754,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 31,
@@ -11378,7 +12866,13 @@
    ],
    "cut_players": [],
    "draft_picks": [],
-   "injuries": [],
+   "injuries": [
+    {
+     "name": "Morris Peterson",
+     "injury": "Torn ACL",
+     "duration": 17
+    }
+   ],
    "history": {
     "team_information": {
      "championships": 0,
@@ -11503,12 +12997,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 91.3,
-    "rpg": 48.0,
-    "apg": 21.3,
-    "spg": 7.6,
-    "bpg": 3.6,
-    "topg": 16.4
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -11575,7 +13069,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player331.htm"
     },
     {
-     "player_id": 112,
+     "player_id": 118,
      "name": "Chris Bosh",
      "pos": "PF",
      "age": 22,
@@ -11613,7 +13107,7 @@
       "year_7": null
      },
      "salary_total": 4235220,
-     "profile_url": "https://simba.mygamesonline.org/players/player112.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player118.htm"
     },
     {
      "player_id": 264,
@@ -11629,7 +13123,7 @@
       "hn": "D",
       "df": "B-",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -11752,7 +13246,7 @@
       "hn": "C",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 64,
@@ -11780,7 +13274,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player555.htm"
     },
     {
-     "player_id": 89,
+     "player_id": 95,
      "name": "Brent Barry",
      "pos": "SG",
      "age": 35,
@@ -11818,7 +13312,7 @@
       "year_7": null
      },
      "salary_total": 10662170,
-     "profile_url": "https://simba.mygamesonline.org/players/player89.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player95.htm"
     },
     {
      "player_id": 216,
@@ -11834,7 +13328,7 @@
       "hn": "B-",
       "df": "C+",
       "reb": "D+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -11901,6 +13395,47 @@
      },
      "salary_total": 1137964,
      "profile_url": "https://simba.mygamesonline.org/players/player316.htm"
+    },
+    {
+     "player_id": 213,
+     "name": "Jordan Farmar",
+     "pos": "PG",
+     "age": 20,
+     "height": "6'2''",
+     "height_in": 74,
+     "weight": 180,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "C",
+      "df": "C+",
+      "reb": "D+",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1392000,
+      "year_2": 1461480,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 2853484,
+     "profile_url": "https://simba.mygamesonline.org/players/player213.htm"
     }
    ],
    "cut_players": [],
@@ -12030,12 +13565,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 92.5,
-    "rpg": 49.0,
-    "apg": 21.0,
-    "spg": 8.1,
-    "bpg": 4.9,
-    "topg": 14.5
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -12074,7 +13609,7 @@
       "hn": "C",
       "df": "B",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 78,
@@ -12115,7 +13650,7 @@
       "hn": "D+",
       "df": "B-",
       "reb": "B-",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 79,
@@ -12184,7 +13719,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player199.htm"
     },
     {
-     "player_id": 91,
+     "player_id": 97,
      "name": "Brandon Bass",
      "pos": "PF",
      "age": 21,
@@ -12222,7 +13757,48 @@
       "year_7": null
      },
      "salary_total": 688474,
-     "profile_url": "https://simba.mygamesonline.org/players/player91.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player97.htm"
+    },
+    {
+     "player_id": 640,
+     "name": "Shelden Williams",
+     "pos": "PF",
+     "age": 23,
+     "height": "6'9''",
+     "height_in": 81,
+     "weight": 250,
+     "ratings": {
+      "in": "C",
+      "out": "C-",
+      "hn": "D-",
+      "df": "C",
+      "reb": "C+",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 963960,
+      "year_2": 1012080,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1976044,
+     "profile_url": "https://simba.mygamesonline.org/players/player640.htm"
     },
     {
      "player_id": 486,
@@ -12238,7 +13814,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C+",
-      "pot": "D"
+      "pot": "A"
      },
      "season_stats": {
       "games": 0,
@@ -12279,7 +13855,7 @@
       "hn": "C",
       "df": "C",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 81,
@@ -12639,12 +14215,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 99.4,
-    "rpg": 50.0,
-    "apg": 21.7,
-    "spg": 9.5,
-    "bpg": 4.1,
-    "topg": 13.4
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -12765,7 +14341,7 @@
       "hn": "D",
       "df": "C+",
       "reb": "B-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -12916,7 +14492,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player375.htm"
     },
     {
-     "player_id": 177,
+     "player_id": 183,
      "name": "Carlos Delfino",
      "pos": "SF",
      "age": 24,
@@ -12954,10 +14530,10 @@
       "year_7": null
      },
      "salary_total": 1037282,
-     "profile_url": "https://simba.mygamesonline.org/players/player177.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player183.htm"
     },
     {
-     "player_id": 99,
+     "player_id": 105,
      "name": "Jonathan Bender",
      "pos": "SF",
      "age": 26,
@@ -12995,7 +14571,7 @@
       "year_7": null
      },
      "salary_total": 7825000,
-     "profile_url": "https://simba.mygamesonline.org/players/player99.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player105.htm"
     },
     {
      "player_id": 395,
@@ -13039,7 +14615,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player395.htm"
     },
     {
-     "player_id": 67,
+     "player_id": 73,
      "name": "Derek Anderson",
      "pos": "SG",
      "age": 32,
@@ -13077,10 +14653,10 @@
       "year_7": null
      },
      "salary_total": 1837000,
-     "profile_url": "https://simba.mygamesonline.org/players/player67.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player73.htm"
     },
     {
-     "player_id": 102,
+     "player_id": 108,
      "name": "Chauncey Billups",
      "pos": "PG",
      "age": 30,
@@ -13093,7 +14669,7 @@
       "hn": "B+",
       "df": "B",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -13118,7 +14694,7 @@
       "year_7": null
      },
      "salary_total": 6364401,
-     "profile_url": "https://simba.mygamesonline.org/players/player102.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player108.htm"
     },
     {
      "player_id": 509,
@@ -13134,7 +14710,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 79,
@@ -13160,6 +14736,47 @@
      },
      "salary_total": 2425878,
      "profile_url": "https://simba.mygamesonline.org/players/player509.htm"
+    },
+    {
+     "player_id": 533,
+     "name": "Ramon Sessions",
+     "pos": "PG",
+     "age": 20,
+     "height": "6'3''",
+     "height_in": 75,
+     "weight": 190,
+     "ratings": {
+      "in": "C",
+      "out": "C",
+      "hn": "C+",
+      "df": "C",
+      "reb": "D+",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1276080,
+      "year_2": 1339920,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 2616004,
+     "profile_url": "https://simba.mygamesonline.org/players/player533.htm"
     }
    ],
    "cut_players": [],
@@ -13289,12 +14906,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 89.7,
-    "rpg": 47.6,
-    "apg": 21.0,
-    "spg": 7.8,
-    "bpg": 3.7,
-    "topg": 14.6
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -13361,6 +14978,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player300.htm"
     },
     {
+     "player_id": 433,
+     "name": "Timofey Mozgov",
+     "pos": "C",
+     "age": 20,
+     "height": "7'1''",
+     "height_in": 85,
+     "weight": 275,
+     "ratings": {
+      "in": "C",
+      "out": "C-",
+      "hn": "D-",
+      "df": "C+",
+      "reb": "C+",
+      "pot": "A"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1993200,
+      "year_2": 2093040,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 4086244,
+     "profile_url": "https://simba.mygamesonline.org/players/player433.htm"
+    },
+    {
      "player_id": 306,
      "name": "Kris Humphries",
      "pos": "PF",
@@ -13402,7 +15060,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player306.htm"
     },
     {
-     "player_id": 95,
+     "player_id": 101,
      "name": "Shane Battier",
      "pos": "SF",
      "age": 28,
@@ -13415,7 +15073,7 @@
       "hn": "C-",
       "df": "A-",
       "reb": "C",
-      "pot": "F"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -13440,7 +15098,7 @@
       "year_7": null
      },
      "salary_total": 24590000,
-     "profile_url": "https://simba.mygamesonline.org/players/player95.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player101.htm"
     },
     {
      "player_id": 516,
@@ -13484,7 +15142,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player516.htm"
     },
     {
-     "player_id": 98,
+     "player_id": 104,
      "name": "Raja Bell",
      "pos": "SG",
      "age": 30,
@@ -13522,7 +15180,7 @@
       "year_7": null
      },
      "salary_total": 19500000,
-     "profile_url": "https://simba.mygamesonline.org/players/player98.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player104.htm"
     },
     {
      "player_id": 443,
@@ -13566,7 +15224,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player443.htm"
     },
     {
-     "player_id": 103,
+     "player_id": 109,
      "name": "Steve Blake",
      "pos": "PG",
      "age": 26,
@@ -13579,7 +15237,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -13604,10 +15262,10 @@
       "year_7": null
      },
      "salary_total": 1330000,
-     "profile_url": "https://simba.mygamesonline.org/players/player103.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player109.htm"
     },
     {
-     "player_id": 182,
+     "player_id": 188,
      "name": "Dan Dickau",
      "pos": "PG",
      "age": 28,
@@ -13620,7 +15278,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "D",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 81,
@@ -13645,6 +15303,47 @@
       "year_7": null
      },
      "salary_total": 5226483,
+     "profile_url": "https://simba.mygamesonline.org/players/player188.htm"
+    },
+    {
+     "player_id": 182,
+     "name": "Nando De Colo",
+     "pos": "PG",
+     "age": 19,
+     "height": "6'5''",
+     "height_in": 77,
+     "weight": 200,
+     "ratings": {
+      "in": "C",
+      "out": "C+",
+      "hn": "C",
+      "df": "C",
+      "reb": "D+",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
      "profile_url": "https://simba.mygamesonline.org/players/player182.htm"
     }
    ],
@@ -13775,12 +15474,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 90.1,
-    "rpg": 48.8,
-    "apg": 20.6,
-    "spg": 8.4,
-    "bpg": 4.5,
-    "topg": 16.8
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -13806,7 +15505,7 @@
    },
    "players": [
     {
-     "player_id": 141,
+     "player_id": 147,
      "name": "Marcus Camby",
      "pos": "C",
      "age": 32,
@@ -13844,7 +15543,7 @@
       "year_7": null
      },
      "salary_total": 39700000,
-     "profile_url": "https://simba.mygamesonline.org/players/player141.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player147.htm"
     },
     {
      "player_id": 451,
@@ -13860,7 +15559,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "B-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 26,
@@ -13901,7 +15600,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 74,
@@ -13929,7 +15628,7 @@
      "profile_url": "https://simba.mygamesonline.org/players/player327.htm"
     },
     {
-     "player_id": 160,
+     "player_id": 166,
      "name": "Brian Cook",
      "pos": "PF",
      "age": 26,
@@ -13942,7 +15641,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 59,
@@ -13967,7 +15666,7 @@
       "year_7": null
      },
      "salary_total": 1817141,
-     "profile_url": "https://simba.mygamesonline.org/players/player160.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player166.htm"
     },
     {
      "player_id": 563,
@@ -13983,7 +15682,7 @@
       "hn": "D-",
       "df": "C",
       "reb": "B-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -14024,7 +15723,7 @@
       "hn": "C-",
       "df": "A-",
       "reb": "B-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 40,
@@ -14134,6 +15833,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player284.htm"
     },
     {
+     "player_id": 431,
+     "name": "Adam Morrison",
+     "pos": "SF",
+     "age": 22,
+     "height": "6'8''",
+     "height_in": 80,
+     "weight": 205,
+     "ratings": {
+      "in": "C",
+      "out": "B-",
+      "hn": "C-",
+      "df": "C-",
+      "reb": "D+",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 1083960,
+      "year_2": 1138200,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 2222164,
+     "profile_url": "https://simba.mygamesonline.org/players/player431.htm"
+    },
+    {
      "player_id": 402,
      "name": "Rashad McCants",
      "pos": "SG",
@@ -14147,7 +15887,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 68,
@@ -14384,12 +16124,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 89.7,
-    "rpg": 47.3,
-    "apg": 23.1,
-    "spg": 9.0,
-    "bpg": 4.7,
-    "topg": 14.4
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   },
   {
@@ -14415,7 +16155,7 @@
    },
    "players": [
     {
-     "player_id": 156,
+     "player_id": 162,
      "name": "Jason Collins",
      "pos": "C",
      "age": 28,
@@ -14453,7 +16193,48 @@
       "year_7": null
      },
      "salary_total": 18100000,
-     "profile_url": "https://simba.mygamesonline.org/players/player156.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player162.htm"
+    },
+    {
+     "player_id": 412,
+     "name": "Salah Mejri",
+     "pos": "C",
+     "age": 20,
+     "height": "7'2''",
+     "height_in": 86,
+     "weight": 235,
+     "ratings": {
+      "in": "C",
+      "out": "C-",
+      "hn": "F+",
+      "df": "C",
+      "reb": "C+",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 443937,
+      "year_2": 750172,
+      "year_3": null,
+      "year_4": null,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 1194109,
+     "profile_url": "https://simba.mygamesonline.org/players/player412.htm"
     },
     {
      "player_id": 390,
@@ -14510,7 +16291,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 79,
@@ -14551,7 +16332,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 10,
@@ -14633,7 +16414,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -14674,7 +16455,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -14715,7 +16496,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 6,
@@ -14743,7 +16524,48 @@
      "profile_url": "https://simba.mygamesonline.org/players/player613.htm"
     },
     {
-     "player_id": 187,
+     "player_id": 519,
+     "name": "Brandon Roy",
+     "pos": "SG",
+     "age": 22,
+     "height": "6'6''",
+     "height_in": 78,
+     "weight": 211,
+     "ratings": {
+      "in": "B-",
+      "out": "C+",
+      "hn": "C",
+      "df": "C",
+      "reb": "C-",
+      "pot": "A"
+     },
+     "season_stats": {
+      "games": 0,
+      "mpg": 0.0,
+      "ppg": 0.0,
+      "rpg": 0.0,
+      "apg": 0.0,
+      "spg": 0.0,
+      "bpg": 0.0,
+      "fg_pct": 0.0,
+      "ft_pct": 0.0,
+      "three_p_pct": 0.0,
+      "topg": 0.0
+     },
+     "salary": {
+      "year_1": 4822080,
+      "year_2": 5063280,
+      "year_3": 2,
+      "year_4": 2,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 9885364,
+     "profile_url": "https://simba.mygamesonline.org/players/player519.htm"
+    },
+    {
+     "player_id": 193,
      "name": "Juan Dixon",
      "pos": "SG",
      "age": 28,
@@ -14781,7 +16603,7 @@
       "year_7": null
      },
      "salary_total": 5000000,
-     "profile_url": "https://simba.mygamesonline.org/players/player187.htm"
+     "profile_url": "https://simba.mygamesonline.org/players/player193.htm"
     },
     {
      "player_id": 470,
@@ -14952,12 +16774,12 @@
     ]
    },
    "team_stats": {
-    "ppg": 90.5,
-    "rpg": 46.7,
-    "apg": 19.1,
-    "spg": 9.1,
-    "bpg": 2.9,
-    "topg": 15.2
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0
    }
   }
  ]
