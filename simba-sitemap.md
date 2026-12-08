@@ -1,6 +1,6 @@
 # Sitemap: simba.mygamesonline.org
 
-- **Crawl date:** 2026-12-07
+- **Crawl date:** 2026-12-08
 - **Pages found:** 1324
 - **Broken/errored links:** 2
 - **URLs fetched:** 1326
@@ -11,7 +11,7 @@
 - No `/robots.txt` (404) and no `/sitemap.xml` (404).
 - Home is a frameset (`index2.htm` menu + `index1.htm`); JS `<select>` menu option values extracted as links.
 - Full crawl: every discovered same-host page was fetched.
-- Crawl took 1327.3 s, 1326 HTTP requests.
+- Crawl took 1327.0 s, 1327 HTTP requests.
 - Player pages embed a stats iframe (`playerNstats.htm`), crawled as separate pages.
 
 ## Pages (1324)
