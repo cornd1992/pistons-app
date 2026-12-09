@@ -308,7 +308,7 @@ function capPanel(t){const c=CR(),m=capMath(t),usedRoom=SET.get('usedRoom',false
   return h;}
 /* ---------- My Team ---------- */
 function vTeam(){
-  const t=B.myTeam,cap=B.meta.salary_cap,cr=capRank();
+  const t=B.myTeam,cap=CR().salary_cap||B.meta.salary_cap,cr=capRank();
   const rec=t.record||{};const sal=t.team_salary||0;
   let h=`<div class="card"><h2>${esc(t.name)} <span class="chip">${esc(t.division||'')}</span></h2>
   <div class="kpis"><div class="kpi"><div class="v">${rec.w??0}-${rec.l??0}</div><div class="l">Record</div></div>
@@ -329,13 +329,13 @@ function vTeam(){
     h+=table([{k:'name',l:'Player',f:(v,r)=>r.player_id?plink(v,r.player_id):esc(v)},...yrs.map(y=>({k:'y'+y,l:'Yr '+y,n:1,f:(v,r)=>(r.opts||{})['year_'+y]?optBadge(r.opts['year_'+y]):v?mm(v):'—'}))],[...rows,tot],{me:r=>r.name==='Team total'});
     h+=`<p class="note small">Option years (site $1/$2/$3) show as Player/Team/Mutual option badges and are not counted in team totals.</p>`;
     h+=`<h3>Cap room by year (vs ${mm(cap)} cap, flat)</h3>`+table([{k:'l',l:''},...yrs.map(y=>({k:'y'+y,l:'Yr '+y,n:1,f:v=>mm(v)}))],[{l:'Room',...Object.fromEntries(yrs.map(y=>['y'+y,cap-tot['y'+y]]))}]);
-    h+=`<p class="note small">Season 2005 = Year 1. Year 1 is each player's stats-site salary; later years are as shown on the site (a $1 entry is the site's own placeholder).</p>`;
+    h+=`<p class="note small">Season ${esc((CR()._meta||{}).season||'')} = Year 1. Year 1 is each player's stats-site salary; later years are as shown on the site (a $1 entry is the site's own placeholder).</p>`;
   }
   if((t.cut_players||[]).length) h+=`<h3>Cut players (dead money)</h3>`+table([{k:'name',l:'Player',f:(v,r)=>plink(v,r.player_id)},{k:'total',l:'Total',n:1,f:mm}],t.cut_players);
   h+=`</div><div class="card"><h2>Owned draft picks</h2>${(t.draft_picks||[]).length?table([{k:'season',l:'Season'},{k:'round',l:'Round',n:1},{k:'original_team',l:'Originally'}],[...t.draft_picks].sort((a,b)=>a.season-b.season||a.round-b.round)):empty('No future picks','')}
   </div>`;
   h+=`<div class="card"><h2>Injuries</h2>${(t.injuries||[]).length?table([{k:'name',l:'Player',f:(v,r)=>plink(v,r.player_id)},{k:'injury',l:'Injury'},{k:'duration',l:'Duration'}],t.injuries):empty('No injuries','Your roster is healthy.')}</div>`;
-  h+=`<div class="card"><h2>Season stats</h2>${allZero(t.yearly_stats)?empty('Fills in once games are played','The 2005 season has not tipped off yet.'):
+  h+=`<div class="card"><h2>Season stats</h2>${allZero(t.yearly_stats)?empty('Fills in once games are played',`The ${esc((CR()._meta||{}).season||'current')} season has not tipped off yet.`):
      table([{k:'k',l:'Stat'},{k:'v',l:'Value',n:1}],Object.entries(t.yearly_stats).map(([k,v])=>({k:k.replace(/_/g,' '),v})))}</div>`;
   return h;
 }
@@ -351,10 +351,10 @@ function vLeague(){
     if(zero) h+=`<div class="callout">Season hasn't started — every team is 0-0.</div>`;
     B.standings.divisional.forEach(d=>{h+=`<div class="card"><h2>${esc(d.division)}</h2>${table([{k:'team',l:'Team'},{k:'w',l:'W',n:1},{k:'l',l:'L',n:1},{k:'win_pct',l:'Pct',n:1,f:pct3},{k:'gb',l:'GB',n:1},{k:'last10',l:'L10'},{k:'home',l:'Home'}],d.teams,{me})}</div>`;});
   } else if(sub==='cap'){
-    const c=capRank().sorted.map((x,i)=>{const used=x.team_salary!=null?x.team_salary:B.meta.salary_cap-x.cap_room,cr=CR();return {...x,rank:i+1,used,status:capStatus(used).k,toFloor:Math.max(0,(cr.salary_floor||0)-used),underTax:(cr.luxury_tax||0)-used,projTax:luxTax(used-(cr.luxury_tax||0),false).tax};});
+    const c=capRank().sorted.map((x,i)=>{const used=x.team_salary!=null?x.team_salary:(CR().salary_cap||B.meta.salary_cap)-x.cap_room,cr=CR();return {...x,rank:i+1,used,status:capStatus(used).k,toFloor:Math.max(0,(cr.salary_floor||0)-used),underTax:(cr.luxury_tax||0)-used,projTax:luxTax(used-(cr.luxury_tax||0),false).tax};});
     const cnt={};c.forEach(x=>cnt[x.status]=(cnt[x.status]||0)+1);
     h+=`<div class="card"><h2>League cap picture</h2><div>${Object.entries(cnt).map(([k,v])=>`<span class="chip">${esc(k)}: ${v}</span>`).join('')}</div><p class="note small">Payrolls use the league stats site's salaries (real 2005-06 only where the site has none) plus pending creation-draft picks.</p><p class="note small">Floor ${mm(CR().salary_floor)} · Cap ${mm(CR().salary_cap)} · Tax ${mm(CR().luxury_tax)} · 1st apron ${mm(CR().first_apron)} · 2nd apron ${mm(CR().second_apron)}</p></div>`;
-    h+=`<div class="card"><h2>Cap room (cap ${mm(B.meta.salary_cap)})</h2>${table([{k:'rank',l:'#',n:1},{k:'team',l:'Team'},{k:'cap_room',l:'Room',n:1,f:mm},{k:'used',l:'Payroll',n:1,f:mm},{k:'status',l:'Status',f:(v,r)=>statusChip(r.used)},{k:'toFloor',l:'To floor',n:1,f:v=>v?mm(v):'—'},{k:'underTax',l:'Under tax',n:1,f:mm},{k:'projTax',l:'Proj. tax',n:1,f:v=>v?mm(v):'$0'}],c.map(x=>({...x,_team:x.team_id})),{me,id:'capx'})}<p class="note small">Projected tax uses non-repeater rates on current payroll (tax is actually assessed on salary at the final regular-season game).</p></div>`;
+    h+=`<div class="card"><h2>Cap room (cap ${mm(CR().salary_cap||B.meta.salary_cap)})</h2>${table([{k:'rank',l:'#',n:1},{k:'team',l:'Team'},{k:'cap_room',l:'Room',n:1,f:mm},{k:'used',l:'Payroll',n:1,f:mm},{k:'status',l:'Status',f:(v,r)=>statusChip(r.used)},{k:'toFloor',l:'To floor',n:1,f:v=>v?mm(v):'—'},{k:'underTax',l:'Under tax',n:1,f:mm},{k:'projTax',l:'Proj. tax',n:1,f:v=>v?mm(v):'$0'}],c.map(x=>({...x,_team:x.team_id})),{me,id:'capx'})}<p class="note small">Projected tax uses non-repeater rates on current payroll (tax is actually assessed on salary at the final regular-season game).</p></div>`;
   } else if(sub==='stats'){
     const ts=(B.teamstats['tmstats/offense/team.htm']||[]).map(r=>({...r,team_id:r.team_id||B.teamByShort.get(r.team)?.team_id}));
     const z=ts.every(r=>allZero({a:r.ppg,b:r.rpg,c:r.apg}));
@@ -689,20 +689,20 @@ function vFinder(){
 function salYears(x){ // 5 seasons for a roster entry. Year 1 = real 2005-06 salary; later years = site contract years scaled by real÷site year 1
   const s=x.salary||{},y1=s.year_1||0,site1=x.siteSal||y1,k=x.pending?1:site1>10?Math.min(3,y1/site1):1; // pending picks already carry real salary history
   return [1,2,3,4,5].map(y=>{if(y===1)return {v:y1};const v=s['year_'+y]||0;return v>0&&v<=10?{v:0,opt:true}:{v:Math.round(v*k)};});}
-const SEAS=['2005-06','2006-07','2007-08','2008-09','2009-10'];
+const SEAS_LBL=()=>{const y=+(B&&(CR()._meta||{}).season)||2006;return [0,1,2,3,4].map(i=>`${y+i}-${String((y+i+1)%100).padStart(2,'0')}`);};
 function vCapPlan(){
   const c=CR(),thr=[['salary_floor','Floor'],['salary_cap','Cap'],['luxury_tax','Tax'],['first_apron','1st apron'],['second_apron','2nd apron']];
-  const proj=t=>{const per=(t.players||[]).map(x=>({x,y:salYears(x)}));return {per,tot:SEAS.map((_,i)=>per.reduce((a,p)=>a+p.y[i].v,0))};};
+  const proj=t=>{const per=(t.players||[]).map(x=>({x,y:salYears(x)}));return {per,tot:SEAS_LBL().map((_,i)=>per.reduce((a,p)=>a+p.y[i].v,0))};};
   const my=B.myTeam,P=proj(my);
-  let h=`<div class="card"><h2>Pistons payroll by season</h2><div class="kpis">${SEAS.map((s,i)=>`<div class="kpi"><div class="v">${mm(P.tot[i])}</div><div class="l">${s}<br>${esc(capStatus(P.tot[i]).k)}</div></div>`).join('')}</div>
-   ${table([{k:'name',l:'Player',f:(v,r)=>plink(v,r.id)},...SEAS.map((s,i)=>({k:'y'+i,l:s.slice(2),n:1,p:i>2?3:i?2:0,f:v=>v==null?'—':v==='opt'?'opt':v?f1(v/1e6):'—'}))],
+  let h=`<div class="card"><h2>Pistons payroll by season</h2><div class="kpis">${SEAS_LBL().map((s,i)=>`<div class="kpi"><div class="v">${mm(P.tot[i])}</div><div class="l">${s}<br>${esc(capStatus(P.tot[i]).k)}</div></div>`).join('')}</div>
+   ${table([{k:'name',l:'Player',f:(v,r)=>plink(v,r.id)},...SEAS_LBL().map((s,i)=>({k:'y'+i,l:s.slice(2),n:1,p:i>2?3:i?2:0,f:v=>v==null?'—':v==='opt'?'opt':v?f1(v/1e6):'—'}))],
      P.per.map(p=>({name:p.x.name,id:p.x.player_id,...Object.fromEntries(p.y.map((y,i)=>['y'+i,y.opt?'opt':y.v]))})).sort((a,b)=>b.y0-a.y0))}
-   <p class="note small">$ millions. Thresholds held flat at 2005-06 levels: ${thr.map(([k,l])=>`${l} ${mm(c[k])}`).join(' · ')}.</p>
-   ${line(SEAS.map((s,i)=>({l:s.slice(2),v:P.tot[i]/1e6})),{label:'Payroll $M'})}</div>`;
+   <p class="note small">$ millions. Thresholds held flat at ${esc((CR()._meta||{}).season||'current')}-season levels: ${thr.map(([k,l])=>`${l} ${mm(c[k])}`).join(' · ')}.</p>
+   ${line(SEAS_LBL().map((s,i)=>({l:s.slice(2),v:P.tot[i]/1e6})),{label:'Payroll $M'})}</div>`;
   const rows=B.teams.map(t=>{const p=proj(t);return {team:t.name,_team:t.team_id,team_id:t.team_id,...Object.fromEntries(p.tot.map((v,i)=>['y'+i,v]))};}).sort((a,b)=>b.y0-a.y0);
-  h+=`<div class="card"><h2>League payroll outlook</h2>${table([{k:'team',l:'Team',f:v=>esc(v.split(' ').pop())},...SEAS.map((s,i)=>({k:'y'+i,l:s.slice(2),n:1,p:i>2?3:i?2:0,f:v=>`<span class="${v>c.first_apron?'bad':v<c.salary_floor?'note':''}">${f1(v/1e6)}</span>`}))],rows,{me:r=>r.team_id===my.team_id})}
+  h+=`<div class="card"><h2>League payroll outlook</h2>${table([{k:'team',l:'Team',f:v=>esc(v.split(' ').pop())},...SEAS_LBL().map((s,i)=>({k:'y'+i,l:s.slice(2),n:1,p:i>2?3:i?2:0,f:v=>`<span class="${v>c.first_apron?'bad':v<c.salary_floor?'note':''}">${f1(v/1e6)}</span>`}))],rows,{me:r=>r.team_id===my.team_id})}
    <p class="note small">Red = above the 1st apron; grey = under the floor.</p></div>`;
-  h+=`<div class="card"><h2>Assumptions</h2><ul class="rl"><li>Rosters as of today, including pending creation-draft picks; no re-signings, extensions, options exercised, or future signings.</li><li>2005-06 uses each player's real 2005-06 salary (site salary where none exists). Later seasons: for rostered players, the stats-site contract's remaining years scaled by real÷site 2005-06 (capped at 3×) so the level matches real salaries while length and raises follow the site contract; for pending draft picks, the real Basketball Reference salary history (0 once it ends).</li><li>Site contract cells with a placeholder value (≤ $10) are shown as “opt” and counted as $0 — treat them as options/unguaranteed years.</li><li>Cap, tax, apron and floor are held at 2005-06 values; the league hasn't published future cap figures.</li></ul></div>`;
+  h+=`<div class="card"><h2>Assumptions</h2><ul class="rl"><li>Rosters as of today, including pending creation-draft picks; no re-signings, extensions, options exercised, or future signings.</li><li>2005-06 uses each player's real 2005-06 salary (site salary where none exists). Later seasons: for rostered players, the stats-site contract's remaining years scaled by real÷site 2005-06 (capped at 3×) so the level matches real salaries while length and raises follow the site contract; for pending draft picks, the real Basketball Reference salary history (0 once it ends).</li><li>Site contract cells with a placeholder value (≤ $10) are shown as “opt” and counted as $0 — treat them as options/unguaranteed years.</li><li>Cap, tax, apron and floor are held at ${esc((CR()._meta||{}).season||'current')}-season values for every year shown${CR().next_season_projected_salary_cap?`; the league's projected cap for next season is ${mm(CR().next_season_projected_salary_cap)} (subject to change), but no future tax, apron or floor figures have been published`:''}.</li></ul></div>`;
   return h;
 }
 /* ---------- Free agents & waivers ---------- */
@@ -790,7 +790,8 @@ function capRulesHtml(q){
   let h=`<div class="card" id="capaprons"><h2>Cap & Aprons <span class="chip">${esc(c._meta?.season||'')} season</span></h2>
    ${table([{k:'l',l:'Item'},{k:'v',l:'Amount',n:1,f:mm},{k:'d',l:'vs cap',n:1}],[
       {l:'Salary floor (90%)',v:c.salary_floor,d:'−'+mm(c.salary_cap-c.salary_floor)},{l:'Salary cap',v:c.salary_cap,d:'—'},{l:'Luxury tax',v:c.luxury_tax,d:'+'+mm(c.luxury_tax-c.salary_cap)},
-      {l:'1st apron',v:c.first_apron,d:'+'+mm(c.first_apron-c.salary_cap)},{l:'2nd apron',v:c.second_apron,d:'+'+mm(c.second_apron-c.salary_cap)}])}
+      {l:'1st apron',v:c.first_apron,d:'+'+mm(c.first_apron-c.salary_cap)},{l:'2nd apron',v:c.second_apron,d:'+'+mm(c.second_apron-c.salary_cap)},
+      ...(c.next_season_projected_salary_cap?[{l:'Next season projected cap (subject to change)',v:c.next_season_projected_salary_cap,d:'+'+mm(c.next_season_projected_salary_cap-c.salary_cap)}]:[])])}
    <h3>Exceptions</h3>${table([{k:'l',l:'Exception'},{k:'v',l:'Amount',n:1,f:mm},{k:'w',l:'Who can use it'}],[
       {l:'Non-Taxpayer MLE',v:ex.non_taxpayer_mle,w:'over-cap teams below the 1st apron (hard cap at 1st apron)'},{l:'Bi-Annual Exception',v:ex.bi_annual_exception,w:'over-cap teams below the 1st apron (hard cap at 1st apron)'},
       {l:'Taxpayer MLE',v:ex.taxpayer_mle,w:'teams above the 1st apron, below the 2nd (hard cap at 2nd apron)'},{l:'Room Exception',v:ex.room_exception,w:'teams that used cap room (under-the-cap mode)'}])}

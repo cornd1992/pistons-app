@@ -72,8 +72,8 @@ def main():
         players.append(q)
     # schedule: keep league calendar + all teams (small enough after dropping raw text)
     cap_path=os.path.join(SRC,"cap_rules.json")  # manual, hand-maintained (never overwritten by refresh)
-    CAP=json.load(open(cap_path)) if os.path.exists(cap_path) else {"salary_cap":49500000}
-    bundle={"meta":{**meta,"my_team_id":MY_TEAM,"salary_cap":CAP["salary_cap"],"cap_rules":CAP},
+    CAP=json.load(open(cap_path)) if os.path.exists(cap_path) else {}  # manual cap_rules.json missing: no hardcoded fallback cap
+    bundle={"meta":{**meta,"my_team_id":MY_TEAM,"salary_cap":CAP.get("salary_cap"),"cap_rules":CAP},
             "teams":data["teams"]["teams"],"players":players,"standings":data["standings"],
             "draft":data["draft"],"caproom":data["caproom"]["teams"],"transactions":data["transactions"]["transactions"],
             "leaders":data["leaders"],"teamstats":data["teamstats"]["pages"],"injuries":data["injuries"],
