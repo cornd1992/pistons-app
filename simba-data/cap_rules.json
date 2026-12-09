@@ -1,51 +1,53 @@
 {
  "_meta": {
   "source": "manual — pasted by the user from login-only league forum threads (Salary Cap Explained, Aprons Explained, Minimum Salary Table); summary in manual/cap_rules_full.md",
-  "season": 2005,
+  "season": 2006,
   "entered_at": "2026-10-17T08:34:00Z",
   "note": "Hand-maintained file. Not produced or overwritten by scrape.py/forum.py/refresh.sh; edit by hand when the league publishes new figures.",
-  "updated_at": "2026-10-30",
-  "thresholds_source": "league site 2026-10-30 (user screenshot of Detroit Pistons roster page): Team Salary $57,772,264 + Below Tax $1,582,862 / Below 1st Apron $4,148,862 / Below 2nd Apron $7,950,862 = tax $59,355,126, 1st apron $61,921,126, 2nd apron $65,723,126 (measured on team salary, holds excluded). Cap unchanged at $49,500,000: salary $57,772,264 + 1 incomplete-roster hold $407,425 − $49,500,000 = $8,679,689 over, matching Cap Room −$8,679,689. PREVIOUS: Derived 2026-10-24 from the league stats site's Detroit Pistons roster page (user screenshot): Team Salary $53,192,016 + Below Tax $3,275,984 / Below 1st Apron $5,841,984 / Below 2nd Apron $9,643,984 = tax $56,468,000, 1st apron $59,034,000, 2nd apron $62,836,000 (measured from team salary, excluding cap holds — yields round thousands). Rookie minimum $407,425 = Incomplete Roster Charge $2,037,125 / 5 (12 − 7 players). Cap $49.5M confirmed: salary + holds − cap = $5,729,141 over. Previous 60,143,000/62,709,000/66,511,000 and 398,762 placeholder were wrong."
+  "updated_at": "2026-12-09",
+  "thresholds_source": "league official 2006 figures, pasted by the user from the league on 2026-12-04: salary cap $53,936,000; luxury tax $65,532,000; 1st apron $68,329,000; 2nd apron $72,472,000; salary floor $48,542,400 (90% of cap); Non-Taxpayer MLE $4,919,000; Taxpayer MLE $1,983,000; Bi-Annual Exception $1,791,000; Room Exception $3,062,000; next year's projected cap $57,500,000 (subject to change). Derived: tax bracket increment = T-MLE $1,983,000; league cash max per trade = T-MLE rounded down to nearest $1M = $1,000,000. Not re-checked against 2006: rookie minimum ($407,425), trade matching-tier limits (league note says they rise with the cap each season), minimum-salary placeholder. PREVIOUS (2005): league site 2026-10-30 (user screenshot of Detroit Pistons roster page): Team Salary $57,772,264 + Below Tax $1,582,862 / Below 1st Apron $4,148,862 / Below 2nd Apron $7,950,862 = tax $59,355,126, 1st apron $61,921,126, 2nd apron $65,723,126 (measured on team salary, holds excluded). Cap unchanged at $49,500,000: salary $57,772,264 + 1 incomplete-roster hold $407,425 − $49,500,000 = $8,679,689 over, matching Cap Room −$8,679,689. PREVIOUS: Derived 2026-10-24 from the league stats site's Detroit Pistons roster page (user screenshot): Team Salary $53,192,016 + Below Tax $3,275,984 / Below 1st Apron $5,841,984 / Below 2nd Apron $9,643,984 = tax $56,468,000, 1st apron $59,034,000, 2nd apron $62,836,000 (measured from team salary, excluding cap holds — yields round thousands). Rookie minimum $407,425 = Incomplete Roster Charge $2,037,125 / 5 (12 − 7 players). Cap $49.5M confirmed: salary + holds − cap = $5,729,141 over. Previous 60,143,000/62,709,000/66,511,000 and 398,762 placeholder were wrong."
  },
- "salary_cap": 49500000,
- "luxury_tax": 59355126,
- "first_apron": 61921126,
- "second_apron": 65723126,
- "salary_floor": 44550000,
+ "salary_cap": 53936000,
+ "luxury_tax": 65532000,
+ "first_apron": 68329000,
+ "second_apron": 72472000,
+ "salary_floor": 48542400,
  "exceptions": {
-  "non_taxpayer_mle": 4514000,
-  "taxpayer_mle": 1820000,
-  "bi_annual_exception": 1643000,
-  "room_exception": 2811000
+  "non_taxpayer_mle": 4919000,
+  "taxpayer_mle": 1983000,
+  "bi_annual_exception": 1791000,
+  "room_exception": 3062000
  },
  "salary_floor_pct_of_cap": 0.9,
+ "next_season_projected_salary_cap": 57500000,
+ "next_season_projected_salary_cap_note": "League's projected cap for next season, subject to change (pasted by the user 2026-12-04). Informational only; thresholds are not projected forward automatically.",
  "roster_minimum_for_charge": 12,
  "rookie_minimum": 407425,
  "luxury_tax_brackets": {
-  "increment": 1820000,
-  "increment_note": "brackets are in Taxpayer-MLE-sized increments ($1,820,000)",
+  "increment": 1983000,
+  "increment_note": "brackets are in Taxpayer-MLE-sized increments ($1,983,000 for 2006; PREVIOUS 2005: $1,820,000)",
   "rates": [
    {
     "from": 0,
-    "to": 1820000,
+    "to": 1983000,
     "non_repeater": 1.0,
     "repeater": 3.0
    },
    {
-    "from": 1820000,
-    "to": 3640000,
+    "from": 1983000,
+    "to": 3966000,
     "non_repeater": 1.25,
     "repeater": 3.25
    },
    {
-    "from": 3640000,
-    "to": 5460000,
+    "from": 3966000,
+    "to": 5949000,
     "non_repeater": 3.5,
     "repeater": 5.5
    },
    {
-    "from": 5460000,
-    "to": 7280000,
+    "from": 5949000,
+    "to": 7932000,
     "non_repeater": 4.75,
     "repeater": 6.75
    }
@@ -54,7 +56,7 @@
   "check": {
    "over_by": 5000000,
    "repeater": false,
-   "expected_tax": 8855000
+   "expected_tax": 8080750
   }
  },
  "hard_cap_triggers": [
@@ -105,8 +107,9 @@
    "id": "cap",
    "title": "Salary Cap & Cap Room",
    "items": [
-    "The salary cap for 2005 is $49,500,000.",
-    "Cap room = salary cap − team salary (cap salary, including cap holds and charges). A team with cap room can sign free agents or absorb salary up to the cap."
+    "The salary cap for 2006 is $53,936,000.",
+    "Cap room = salary cap − team salary (cap salary, including cap holds and charges). A team with cap room can sign free agents or absorb salary up to the cap.",
+    "Next season's projected salary cap: $57,500,000 (subject to change)."
    ]
   },
   {
@@ -127,7 +130,7 @@
    "title": "Over vs under the cap",
    "items": [
     "By default every team operates as an over-the-cap team (exceptions available: Non-Taxpayer MLE and Bi-Annual Exception, subject to aprons).",
-    "Once a team uses its cap room it becomes an under-the-cap team for the season and cannot switch back; only the Room Exception ($2,811,000) remains."
+    "Once a team uses its cap room it becomes an under-the-cap team for the season and cannot switch back; only the Room Exception ($3,062,000) remains."
    ]
   },
   {
@@ -135,16 +138,16 @@
    "title": "Luxury tax",
    "items": [
     "Computed on team salary (tax salary) as of the final regular-season game; cap holds and exceptions are excluded.",
-    "Tax line: $59,355,126 ($9,855,126 above the cap; measured on team salary, cap holds excluded).",
-    "Rates rise in $1,820,000 brackets (see table); every further bracket adds $0.50 per $1.",
+    "Tax line: $65,532,000 ($11,596,000 above the cap; measured on team salary, cap holds excluded).",
+    "Rates rise in $1,983,000 brackets (see table); every further bracket adds $0.50 per $1.",
     "Repeater: a team that paid tax in at least 3 of the previous 4 seasons pays repeater rates.",
     "About 50% of tax collected is split evenly among non-taxpaying teams; paid at season end.",
-    "Example: a non-repeater $5,000,000 over the tax pays $8,855,000."
+    "Example: a non-repeater $5,000,000 over the tax pays $8,080,750."
    ]
   },
   {
    "id": "apron1",
-   "title": "1st apron ($61,921,126) restrictions",
+   "title": "1st apron ($68,329,000) restrictions",
    "items": [
     "No acquiring players via sign-and-trade.",
     "No Bi-Annual Exception.",
@@ -157,7 +160,7 @@
   },
   {
    "id": "apron2",
-   "title": "2nd apron ($65,723,126) restrictions",
+   "title": "2nd apron ($72,472,000) restrictions",
    "items": [
     "All 1st-apron restrictions, plus:",
     "No Taxpayer MLE.",
@@ -180,7 +183,7 @@
    "id": "floor",
    "title": "Salary floor",
    "items": [
-    "Salary floor = 90% of the cap = $44,550,000.",
+    "Salary floor = 90% of the cap = $48,542,400.",
     "Cap holds do not count toward the floor.",
     "Any team below the floor when offseason free agency ends will have players auto-signed to reach the floor, and players may be cut as needed to make room."
    ]
@@ -250,7 +253,7 @@
    "qualifying_min_two_team": 110000,
    "qualifying_min_multi_team": 1100000,
    "max_per_trade": 1000000,
-   "max_per_trade_note": "League rule: Taxpayer MLE rounded DOWN to the nearest $1M (app computes it from exceptions.taxpayer_mle: $1,820,000 → $1,000,000). Exceeding it fails the trade.",
+   "max_per_trade_note": "League rule: Taxpayer MLE rounded DOWN to the nearest $1M (app computes it from exceptions.taxpayer_mle: $1,983,000 → $1,000,000; unchanged from 2005). Exceeding it fails the trade.",
    "no_sending_above_second_apron": true,
    "one_sender_only": true,
    "cannot_exceed_balance": true
