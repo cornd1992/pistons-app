@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-08T22:00:19Z",
-  "parsed_at": "2026-12-08T22:00:32Z"
+  "crawled_at": "2026-12-10T00:49:00Z",
+  "parsed_at": "2026-12-10T00:49:11Z"
  },
  "free_agents": [
   {
@@ -17,7 +17,7 @@
    "hn": "D-",
    "df": "D+",
    "reb": "C",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -43,7 +43,7 @@
    "pos": "C",
    "height": "6'11''",
    "weight": 280,
-   "age": 27,
+   "age": 26,
    "in": "C",
    "out": "C-",
    "hn": "F+",
@@ -81,7 +81,7 @@
    "hn": "D",
    "df": "B-",
    "reb": "C+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -129,7 +129,7 @@
    "hn": "D",
    "df": "C",
    "reb": "B-",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -139,13 +139,13 @@
    "pos": "C",
    "height": "6'11''",
    "weight": 250,
-   "age": 41,
+   "age": 33,
    "in": "C",
    "out": "C-",
    "hn": "D-",
    "df": "C-",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -161,7 +161,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -193,7 +193,7 @@
    "hn": "D+",
    "df": "C+",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -225,7 +225,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -235,7 +235,7 @@
    "pos": "C",
    "height": "7'0''",
    "weight": 275,
-   "age": 26,
+   "age": 25,
    "in": "C",
    "out": "D+",
    "hn": "F+",
@@ -257,7 +257,7 @@
    "hn": "D",
    "df": "B-",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -273,7 +273,7 @@
    "hn": "D",
    "df": "C+",
    "reb": "C",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -289,7 +289,7 @@
    "hn": "F+",
    "df": "C-",
    "reb": "C",
-   "pot": "D",
+   "pot": "A",
    "last_team": "N/A",
    "height_in": 85
   },
@@ -321,7 +321,7 @@
    "hn": "D+",
    "df": "B-",
    "reb": "C+",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -337,7 +337,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -395,7 +395,7 @@
    "pos": "C",
    "height": "7'3''",
    "weight": 275,
-   "age": 21,
+   "age": 1,
    "in": "C",
    "out": "D",
    "hn": "D-",
@@ -411,7 +411,7 @@
    "pos": "C",
    "height": "7'0''",
    "weight": 260,
-   "age": 29,
+   "age": 26,
    "in": "C",
    "out": "D+",
    "hn": "F+",
@@ -433,7 +433,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -465,7 +465,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -513,25 +513,9 @@
    "hn": "D",
    "df": "B-",
    "reb": "C",
-   "pot": "D",
-   "last_team": "N/A",
-   "height_in": 84
-  },
-  {
-   "name": "Yao Ming",
-   "player_id": 423,
-   "pos": "C",
-   "height": "7'6''",
-   "weight": 310,
-   "age": 26,
-   "in": "B",
-   "out": "C-",
-   "hn": "D",
-   "df": "B+",
-   "reb": "B",
    "pot": "C",
    "last_team": "N/A",
-   "height_in": 90
+   "height_in": 84
   },
   {
    "name": "Nazr Mohammed",
@@ -577,7 +561,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -609,7 +593,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -657,7 +641,7 @@
    "hn": "F+",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 89
   },
@@ -673,7 +657,7 @@
    "hn": "D",
    "df": "B-",
    "reb": "B-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -721,7 +705,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -731,7 +715,7 @@
    "pos": "C",
    "height": "6'11''",
    "weight": 255,
-   "age": 25,
+   "age": 24,
    "in": "C",
    "out": "D",
    "hn": "D-",
@@ -795,7 +779,7 @@
    "pos": "C",
    "height": "7'3''",
    "weight": 305,
-   "age": 22,
+   "age": 21,
    "in": "C",
    "out": "D",
    "hn": "F+",
@@ -817,7 +801,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -833,7 +817,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C+",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -865,25 +849,9 @@
    "hn": "D",
    "df": "C",
    "reb": "C+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 83
-  },
-  {
-   "name": "Ben Wallace",
-   "player_id": 603,
-   "pos": "C",
-   "height": "6'9''",
-   "weight": 240,
-   "age": 32,
-   "in": "C",
-   "out": "D+",
-   "hn": "D+",
-   "df": "A",
-   "reb": "A-",
-   "pot": "C",
-   "last_team": "N/A",
-   "height_in": 81
   },
   {
    "name": "Darryl Watkins",
@@ -913,7 +881,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C",
-   "pot": "B",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -929,7 +897,7 @@
    "hn": "F",
    "df": "C",
    "reb": "B",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -977,7 +945,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 84
   },
@@ -993,7 +961,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -1019,7 +987,7 @@
    "pos": "PF",
    "height": "6'9''",
    "weight": 215,
-   "age": 38,
+   "age": 31,
    "in": "C",
    "out": "D+",
    "hn": "D-",
@@ -1041,7 +1009,7 @@
    "hn": "D-",
    "df": "C-",
    "reb": "C+",
-   "pot": "F",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1057,7 +1025,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -1089,7 +1057,7 @@
    "hn": "D-",
    "df": "D+",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1105,7 +1073,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 83
   },
@@ -1153,7 +1121,7 @@
    "hn": "F+",
    "df": "C-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1169,7 +1137,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "A-",
-   "pot": "B",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -1211,13 +1179,13 @@
    "pos": "PF",
    "height": "6'10''",
    "weight": 240,
-   "age": 26,
+   "age": 25,
    "in": "C",
    "out": "C",
    "hn": "D",
    "df": "D+",
    "reb": "C-",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1233,7 +1201,7 @@
    "hn": "F+",
    "df": "C",
    "reb": "C",
-   "pot": "A",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1249,7 +1217,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C",
-   "pot": "B",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1265,23 +1233,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C-",
-   "pot": "C",
-   "last_team": "N/A",
-   "height_in": 81
-  },
-  {
-   "name": "Drew Gooden",
-   "player_id": 252,
-   "pos": "PF",
-   "height": "6'9''",
-   "weight": 250,
-   "age": 25,
-   "in": "C+",
-   "out": "C",
-   "hn": "D+",
-   "df": "C+",
-   "reb": "B+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1313,7 +1265,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C",
-   "pot": "B",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1329,7 +1281,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1345,7 +1297,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -1409,7 +1361,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1441,7 +1393,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -1489,7 +1441,7 @@
    "hn": "D-",
    "df": "C+",
    "reb": "C+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1505,7 +1457,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "B",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1569,7 +1521,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1665,7 +1617,7 @@
    "hn": "D-",
    "df": "C-",
    "reb": "C",
-   "pot": "A",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1681,7 +1633,7 @@
    "hn": "D-",
    "df": "C-",
    "reb": "C",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1729,7 +1681,7 @@
    "hn": "D-",
    "df": "C-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1739,29 +1691,13 @@
    "pos": "PF",
    "height": "6'10''",
    "weight": 250,
-   "age": 26,
+   "age": 25,
    "in": "C",
    "out": "D+",
    "hn": "D-",
    "df": "C-",
    "reb": "C",
-   "pot": "C",
-   "last_team": "N/A",
-   "height_in": 82
-  },
-  {
-   "name": "Amar'e Stoudemire",
-   "player_id": 561,
-   "pos": "PF",
-   "height": "6'10''",
-   "weight": 245,
-   "age": 24,
-   "in": "A-",
-   "out": "C",
-   "hn": "D",
-   "df": "C+",
-   "reb": "C+",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -1771,7 +1707,7 @@
    "pos": "PF",
    "height": "6'8''",
    "weight": 235,
-   "age": 27,
+   "age": 26,
    "in": "C",
    "out": "D",
    "hn": "D-",
@@ -1889,7 +1825,7 @@
    "hn": "D-",
    "df": "C+",
    "reb": "C+",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1921,7 +1857,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -1937,7 +1873,7 @@
    "hn": "D-",
    "df": "C",
    "reb": "C+",
-   "pot": "C",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -2038,22 +1974,6 @@
    "height_in": 81
   },
   {
-   "name": "Caron Butler",
-   "player_id": 139,
-   "pos": "SF",
-   "height": "6'7''",
-   "weight": 228,
-   "age": 26,
-   "in": "B-",
-   "out": "B-",
-   "hn": "C",
-   "df": "C+",
-   "reb": "C",
-   "pot": "C",
-   "last_team": "N/A",
-   "height_in": 79
-  },
-  {
    "name": "Rasual Butler",
    "player_id": 141,
    "pos": "SF",
@@ -2091,7 +2011,7 @@
    "pos": "SF",
    "height": "6'8''",
    "weight": 214,
-   "age": 25,
+   "age": 24,
    "in": "C",
    "out": "C",
    "hn": "C-",
@@ -2129,7 +2049,7 @@
    "hn": "D-",
    "df": "D+",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -2145,7 +2065,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -2321,7 +2241,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -2369,7 +2289,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -2449,7 +2369,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -2481,7 +2401,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -2513,7 +2433,7 @@
    "hn": "C-",
    "df": "C-",
    "reb": "C-",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -2545,7 +2465,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -2561,7 +2481,7 @@
    "hn": "D",
    "df": "C-",
    "reb": "C",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -2587,7 +2507,7 @@
    "pos": "SF",
    "height": "6'8''",
    "weight": 240,
-   "age": 26,
+   "age": 25,
    "in": "C",
    "out": "C-",
    "hn": "D+",
@@ -2651,7 +2571,7 @@
    "pos": "SF",
    "height": "6'6''",
    "weight": 225,
-   "age": 32,
+   "age": 29,
    "in": "C",
    "out": "C",
    "hn": "D",
@@ -2689,7 +2609,7 @@
    "hn": "C-",
    "df": "B-",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -2705,7 +2625,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -2769,7 +2689,7 @@
    "hn": "D+",
    "df": "C-",
    "reb": "C-",
-   "pot": "D",
+   "pot": "A",
    "last_team": "N/A",
    "height_in": 81
   },
@@ -2801,7 +2721,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "C",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 80
   },
@@ -2817,7 +2737,7 @@
    "hn": "C-",
    "df": "C-",
    "reb": "D+",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -2833,7 +2753,7 @@
    "hn": "D",
    "df": "C",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -2913,7 +2833,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D+",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -2929,7 +2849,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "C-",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -2945,7 +2865,7 @@
    "hn": "C-",
    "df": "C-",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -2993,7 +2913,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "D+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -3035,7 +2955,7 @@
    "pos": "SG",
    "height": "6'5''",
    "weight": 230,
-   "age": 25,
+   "age": 24,
    "in": "C",
    "out": "C",
    "hn": "D+",
@@ -3057,7 +2977,7 @@
    "hn": "C-",
    "df": "C-",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3073,7 +2993,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "B",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -3089,7 +3009,7 @@
    "hn": "C-",
    "df": "C-",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3105,7 +3025,7 @@
    "hn": "C-",
    "df": "C-",
    "reb": "D",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -3121,7 +3041,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3185,7 +3105,7 @@
    "hn": "C-",
    "df": "B-",
    "reb": "C",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3217,7 +3137,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3281,7 +3201,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3297,7 +3217,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D+",
-   "pot": "C",
+   "pot": "A",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3329,7 +3249,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "D+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3393,7 +3313,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3425,7 +3345,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "D+",
-   "pot": "C",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3457,7 +3377,7 @@
    "hn": "C-",
    "df": "C-",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3499,13 +3419,13 @@
    "pos": "SG",
    "height": "6'6''",
    "weight": 210,
-   "age": 27,
+   "age": 26,
    "in": "C",
    "out": "C-",
    "hn": "C-",
    "df": "C+",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 78
   },
@@ -3569,7 +3489,7 @@
    "hn": "D+",
    "df": "C+",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3579,13 +3499,13 @@
    "pos": "SG",
    "height": "6'7''",
    "weight": 215,
-   "age": 24,
+   "age": 23,
    "in": "C",
    "out": "C",
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 79
   },
@@ -3617,7 +3537,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -3643,13 +3563,13 @@
    "pos": "SG",
    "height": "6'4''",
    "weight": 208,
-   "age": 38,
+   "age": 31,
    "in": "C",
    "out": "C",
    "hn": "D+",
    "df": "C-",
    "reb": "D",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3729,7 +3649,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 73
   },
@@ -3809,7 +3729,7 @@
    "hn": "C",
    "df": "C-",
    "reb": "D",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 70
   },
@@ -3825,7 +3745,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "C-",
-   "pot": "F",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3841,7 +3761,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D",
-   "pot": "C",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -3857,7 +3777,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "D-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 72
   },
@@ -3873,7 +3793,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D+",
-   "pot": "D",
+   "pot": "B",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -3905,7 +3825,7 @@
    "hn": "B-",
    "df": "B",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -3924,22 +3844,6 @@
    "pot": "F",
    "last_team": "N/A",
    "height_in": 72
-  },
-  {
-   "name": "Speedy Claxton",
-   "player_id": 159,
-   "pos": "PG",
-   "height": "5'11''",
-   "weight": 170,
-   "age": 28,
-   "in": "C+",
-   "out": "C",
-   "hn": "B",
-   "df": "B+",
-   "reb": "D+",
-   "pot": "C",
-   "last_team": "N/A",
-   "height_in": 71
   },
   {
    "name": "Mateen Cleaves",
@@ -4049,7 +3953,7 @@
    "hn": "D+",
    "df": "C",
    "reb": "D",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -4097,7 +4001,7 @@
    "hn": "C-",
    "df": "C+",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -4113,7 +4017,7 @@
    "hn": "C-",
    "df": "C",
    "reb": "D+",
-   "pot": "D",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -4193,7 +4097,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "D",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -4209,7 +4113,7 @@
    "hn": "C",
    "df": "C+",
    "reb": "C-",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 73
   },
@@ -4225,7 +4129,7 @@
    "hn": "C",
    "df": "C-",
    "reb": "D+",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 77
   },
@@ -4241,7 +4145,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 74
   },
@@ -4251,7 +4155,7 @@
    "pos": "PG",
    "height": "6'1''",
    "weight": 180,
-   "age": 36,
+   "age": 32,
    "in": "C-",
    "out": "C",
    "hn": "C-",
@@ -4289,7 +4193,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -4369,7 +4273,7 @@
    "hn": "C+",
    "df": "C",
    "reb": "D-",
-   "pot": "F",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 71
   },
@@ -4561,7 +4465,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D",
-   "pot": "D",
+   "pot": "C",
    "last_team": "N/A",
    "height_in": 73
   },
@@ -4577,7 +4481,7 @@
    "hn": "C",
    "df": "C-",
    "reb": "D",
-   "pot": "C",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 76
   },
@@ -4689,7 +4593,7 @@
    "hn": "C+",
    "df": "C-",
    "reb": "D+",
-   "pot": "B",
+   "pot": "F",
    "last_team": "N/A",
    "height_in": 75
   },
@@ -4721,7 +4625,7 @@
    "hn": "C",
    "df": "C",
    "reb": "D+",
-   "pot": "C",
+   "pot": "D",
    "last_team": "N/A",
    "height_in": 75
   }

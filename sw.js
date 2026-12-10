@@ -1,5 +1,5 @@
 // Offline cache. VERSION is bumped by build.py on every build (data + app-code hash).
-const VERSION='20261208T2200-57-f4704187';
+const VERSION='20261210T0049-58-17a64c15';
 const CACHE='pistons-'+VERSION;
 const SHELL=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./data/bundle.json','./data/snapshots/index.json','./data/version.json',
  './icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./icons/favicon-32.png'];

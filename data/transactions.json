@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-08T22:00:19Z",
-  "parsed_at": "2026-12-08T22:00:32Z"
+  "crawled_at": "2026-12-10T00:49:00Z",
+  "parsed_at": "2026-12-10T00:49:11Z"
  },
  "transactions": [
   {
@@ -18,6 +18,48 @@
    "team": "Wizards",
    "action": "Trade PF Malik Allen and SG Greg Buckner to the Timberwolves for SF Hedo Turkoglu",
    "type": "trade"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "Knicks",
+   "action": "Sign C Yao Ming for $93,848,640 over 5 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "Spurs",
+   "action": "Sign PF Amar'e Stoudemire for $78,207,200 over 5 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "Heat",
+   "action": "Sign PG Speedy Claxton for $43,000,000 over 4 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "Trail Blazers",
+   "action": "Sign C Ben Wallace for $54,395,000 over 4 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "Timberwolves",
+   "action": "Sign SF Caron Butler for $47,300,000 over 4 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "Warriors",
+   "action": "Sign PF Drew Gooden for $8,888,889 over one year.",
+   "type": "sign"
   }
  ]
 }

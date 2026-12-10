@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-08T22:00:19Z",
-  "parsed_at": "2026-12-08T22:00:32Z"
+  "crawled_at": "2026-12-10T00:49:00Z",
+  "parsed_at": "2026-12-10T00:49:11Z"
  },
  "teams": [
   {
@@ -41,7 +41,7 @@
       "hn": "D-",
       "df": "C+",
       "reb": "B-",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
       "games": 77,
@@ -164,7 +164,7 @@
       "hn": "D",
       "df": "C-",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 1,
@@ -246,7 +246,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 79,
@@ -287,7 +287,7 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -369,7 +369,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 13,
@@ -410,7 +410,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "D+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 0,
@@ -656,7 +656,7 @@
       "hn": "C",
       "df": "B-",
       "reb": "C+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 80,
@@ -697,7 +697,7 @@
       "hn": "D-",
       "df": "C+",
       "reb": "C+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -738,7 +738,7 @@
       "hn": "D+",
       "df": "B-",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -820,7 +820,7 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -846,6 +846,47 @@
      },
      "salary_total": 771753,
      "profile_url": "https://simba.mygamesonline.org/players/player518.htm"
+    },
+    {
+     "player_id": 159,
+     "name": "Speedy Claxton",
+     "pos": "PG",
+     "age": 28,
+     "height": "5'11''",
+     "height_in": 71,
+     "weight": 170,
+     "ratings": {
+      "in": "C+",
+      "out": "C",
+      "hn": "B",
+      "df": "B+",
+      "reb": "D+",
+      "pot": "F"
+     },
+     "season_stats": {
+      "games": 82,
+      "mpg": 35.9,
+      "ppg": 11.5,
+      "rpg": 4.5,
+      "apg": 6.1,
+      "spg": 1.7,
+      "bpg": 0.2,
+      "fg_pct": 0.444,
+      "ft_pct": 0.725,
+      "three_p_pct": 0.275,
+      "topg": 3.3
+     },
+     "salary": {
+      "year_1": 10000000,
+      "year_2": 10500000,
+      "year_3": 11000000,
+      "year_4": 11500000,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 43000000,
+     "profile_url": "https://simba.mygamesonline.org/players/player159.htm"
     },
     {
      "player_id": 489,
@@ -1060,7 +1101,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "B",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -1101,7 +1142,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "B+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 76,
@@ -1533,6 +1574,47 @@
    },
    "players": [
     {
+     "player_id": 423,
+     "name": "Yao Ming",
+     "pos": "C",
+     "age": 26,
+     "height": "7'6''",
+     "height_in": 90,
+     "weight": 310,
+     "ratings": {
+      "in": "B",
+      "out": "C-",
+      "hn": "D",
+      "df": "B+",
+      "reb": "B",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 82,
+      "mpg": 33.8,
+      "ppg": 24.2,
+      "rpg": 11.2,
+      "apg": 1.9,
+      "spg": 0.9,
+      "bpg": 1.2,
+      "fg_pct": 0.478,
+      "ft_pct": 0.723,
+      "three_p_pct": 1.0,
+      "topg": 2.8
+     },
+     "salary": {
+      "year_1": 16180800,
+      "year_2": 17475264,
+      "year_3": 18769728,
+      "year_4": 20064192,
+      "year_5": 21358656,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 93848640,
+     "profile_url": "https://simba.mygamesonline.org/players/player423.htm"
+    },
+    {
      "player_id": 384,
      "name": "Jamaal Magloire",
      "pos": "C",
@@ -1546,7 +1628,7 @@
       "hn": "D-",
       "df": "C+",
       "reb": "B",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -1587,7 +1669,7 @@
       "hn": "D-",
       "df": "B-",
       "reb": "C+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -1628,7 +1710,7 @@
       "hn": "D",
       "df": "C+",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -1669,7 +1751,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "B-",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 79,
@@ -1710,7 +1792,7 @@
       "hn": "D",
       "df": "C-",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 0,
@@ -1792,7 +1874,7 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 0,
@@ -1915,7 +1997,7 @@
       "hn": "D+",
       "df": "B-",
       "reb": "C",
-      "pot": "A"
+      "pot": "B"
      },
      "season_stats": {
       "games": 0,
@@ -1997,7 +2079,7 @@
       "hn": "C",
       "df": "B-",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -2278,7 +2360,7 @@
       "hn": "C+",
       "df": "A-",
       "reb": "B+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 70,
@@ -2401,7 +2483,7 @@
       "hn": "C",
       "df": "B-",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 75,
@@ -2928,7 +3010,7 @@
       "hn": "C",
       "df": "C",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 72,
@@ -3010,7 +3092,7 @@
       "hn": "B-",
       "df": "B-",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -3092,7 +3174,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 0,
@@ -3291,7 +3373,7 @@
       "hn": "C-",
       "df": "B+",
       "reb": "C",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 80,
@@ -3332,7 +3414,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "C+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -3373,7 +3455,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 66,
@@ -3414,7 +3496,7 @@
       "hn": "C+",
       "df": "B",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 74,
@@ -3982,7 +4064,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 54,
@@ -4023,7 +4105,7 @@
       "hn": "B+",
       "df": "C",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -4304,7 +4386,7 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C+",
-      "pot": "A"
+      "pot": "B"
      },
      "season_stats": {
       "games": 0,
@@ -4790,7 +4872,7 @@
       "hn": "D-",
       "df": "C+",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 74,
@@ -4913,7 +4995,7 @@
       "hn": "D-",
       "df": "C-",
       "reb": "C+",
-      "pot": "C"
+      "pot": "F"
      },
      "season_stats": {
       "games": 2,
@@ -4995,7 +5077,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "D",
-      "pot": "A"
+      "pot": "C"
      },
      "season_stats": {
       "games": 0,
@@ -5036,7 +5118,7 @@
       "hn": "A-",
       "df": "B-",
       "reb": "C-",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
       "games": 82,
@@ -5077,7 +5159,7 @@
       "hn": "B-",
       "df": "C",
       "reb": "D",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 81,
@@ -5118,7 +5200,7 @@
       "hn": "C+",
       "df": "B-",
       "reb": "D+",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -5358,7 +5440,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
       "games": 0,
@@ -5481,7 +5563,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 0,
@@ -5522,7 +5604,7 @@
       "hn": "C+",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 22,
@@ -5604,7 +5686,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "D",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 68,
@@ -5809,7 +5891,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "A-",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -5891,7 +5973,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "B-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -5973,7 +6055,7 @@
       "hn": "C",
       "df": "B-",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -6014,7 +6096,7 @@
       "hn": "C+",
       "df": "B",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -6055,7 +6137,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 45,
@@ -6418,7 +6500,7 @@
       "hn": "D+",
       "df": "B-",
       "reb": "B",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 50,
@@ -6541,7 +6623,7 @@
       "hn": "C",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -6582,7 +6664,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -6904,7 +6986,7 @@
       "hn": "D+",
       "df": "B-",
       "reb": "B",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -6986,7 +7068,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -7191,7 +7273,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -7232,7 +7314,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "D+",
-      "pot": "F"
+      "pot": "C"
      },
      "season_stats": {
       "games": 80,
@@ -7273,7 +7355,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
       "games": 82,
@@ -7355,7 +7437,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "A"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -7554,7 +7636,7 @@
       "hn": "D-",
       "df": "B",
       "reb": "C+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -7595,7 +7677,7 @@
       "hn": "D",
       "df": "B-",
       "reb": "C+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 31,
@@ -7636,7 +7718,7 @@
       "hn": "D-",
       "df": "C-",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 0,
@@ -7882,7 +7964,7 @@
       "hn": "A-",
       "df": "B",
       "reb": "D",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 79,
@@ -8122,7 +8204,7 @@
       "hn": "D",
       "df": "B",
       "reb": "B",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 63,
@@ -8163,7 +8245,7 @@
       "hn": "D+",
       "df": "B",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 83,
@@ -8245,7 +8327,7 @@
       "hn": "F+",
       "df": "C",
       "reb": "C+",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 23,
@@ -8286,7 +8368,7 @@
       "hn": "C-",
       "df": "B+",
       "reb": "B",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 76,
@@ -8327,7 +8409,7 @@
       "hn": "C",
       "df": "A-",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 83,
@@ -8450,7 +8532,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 0,
@@ -8491,7 +8573,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "D+",
-      "pot": "F"
+      "pot": "C"
      },
      "season_stats": {
       "games": 83,
@@ -8854,7 +8936,7 @@
       "hn": "D-",
       "df": "C",
       "reb": "B-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 45,
@@ -8936,7 +9018,7 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 74,
@@ -9141,7 +9223,7 @@
       "hn": "B-",
       "df": "B-",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 83,
@@ -9381,7 +9463,7 @@
       "hn": "D+",
       "df": "B",
       "reb": "B+",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 78,
@@ -9422,7 +9504,7 @@
       "hn": "D-",
       "df": "C+",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 77,
@@ -9545,7 +9627,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -9586,7 +9668,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -9627,7 +9709,7 @@
       "hn": "B",
       "df": "C+",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 76,
@@ -9949,7 +10031,7 @@
       "hn": "D-",
       "df": "B",
       "reb": "B",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 72,
@@ -9990,7 +10072,7 @@
       "hn": "D-",
       "df": "C",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 69,
@@ -10072,7 +10154,7 @@
       "hn": "D-",
       "df": "B-",
       "reb": "B-",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -10100,6 +10182,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player69.htm"
     },
     {
+     "player_id": 139,
+     "name": "Caron Butler",
+     "pos": "SF",
+     "age": 26,
+     "height": "6'7''",
+     "height_in": 79,
+     "weight": 228,
+     "ratings": {
+      "in": "B-",
+      "out": "B-",
+      "hn": "C",
+      "df": "C+",
+      "reb": "C",
+      "pot": "B"
+     },
+     "season_stats": {
+      "games": 81,
+      "mpg": 31.5,
+      "ppg": 16.6,
+      "rpg": 5.2,
+      "apg": 3.3,
+      "spg": 1.2,
+      "bpg": 0.1,
+      "fg_pct": 0.47,
+      "ft_pct": 0.738,
+      "three_p_pct": 0.364,
+      "topg": 2.2
+     },
+     "salary": {
+      "year_1": 11000000,
+      "year_2": 11550000,
+      "year_3": 12100000,
+      "year_4": 12650000,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 47300000,
+     "profile_url": "https://simba.mygamesonline.org/players/player139.htm"
+    },
+    {
      "player_id": 242,
      "name": "Rudy Gay",
      "pos": "SF",
@@ -10113,7 +10236,7 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
       "games": 0,
@@ -10154,7 +10277,7 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 79,
@@ -10277,7 +10400,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -10517,7 +10640,7 @@
       "hn": "D",
       "df": "C+",
       "reb": "C+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -10599,7 +10722,7 @@
       "hn": "F+",
       "df": "C",
       "reb": "C",
-      "pot": "F"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -10627,6 +10750,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player75.htm"
     },
     {
+     "player_id": 561,
+     "name": "Amar'e Stoudemire",
+     "pos": "PF",
+     "age": 24,
+     "height": "6'10''",
+     "height_in": 82,
+     "weight": 245,
+     "ratings": {
+      "in": "A-",
+      "out": "C",
+      "hn": "D",
+      "df": "C+",
+      "reb": "C+",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 82,
+      "mpg": 33.3,
+      "ppg": 24.2,
+      "rpg": 9.8,
+      "apg": 1.7,
+      "spg": 1.0,
+      "bpg": 1.4,
+      "fg_pct": 0.463,
+      "ft_pct": 0.721,
+      "three_p_pct": 0.0,
+      "topg": 3.1
+     },
+     "salary": {
+      "year_1": 13484000,
+      "year_2": 14562720,
+      "year_3": 15641440,
+      "year_4": 16720160,
+      "year_5": 17798880,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 78207200,
+     "profile_url": "https://simba.mygamesonline.org/players/player561.htm"
+    },
+    {
      "player_id": 338,
      "name": "Amir Johnson",
      "pos": "PF",
@@ -10640,7 +10804,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "C+",
-      "pot": "A"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -10763,7 +10927,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "D",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -10804,7 +10968,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D+",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -10927,7 +11091,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "C"
+      "pot": "F"
      },
      "season_stats": {
       "games": 0,
@@ -10968,7 +11132,7 @@
       "hn": "C",
       "df": "C-",
       "reb": "D",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -11167,7 +11331,7 @@
       "hn": "D",
       "df": "B-",
       "reb": "B",
-      "pot": "D"
+      "pot": "F"
      },
      "season_stats": {
       "games": 75,
@@ -11208,7 +11372,7 @@
       "hn": "D-",
       "df": "C",
       "reb": "C",
-      "pot": "D"
+      "pot": "F"
      },
      "season_stats": {
       "games": 0,
@@ -11290,7 +11454,7 @@
       "hn": "C",
       "df": "A-",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 80,
@@ -11372,7 +11536,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -11413,7 +11577,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 1,
@@ -11776,7 +11940,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 5,
@@ -11817,7 +11981,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "B-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -11858,7 +12022,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 79,
@@ -11940,7 +12104,7 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -11981,7 +12145,7 @@
       "hn": "D+",
       "df": "B",
       "reb": "C-",
-      "pot": "A"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -12063,7 +12227,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "F"
+      "pot": "C"
      },
      "season_stats": {
       "games": 0,
@@ -12104,7 +12268,7 @@
       "hn": "C+",
       "df": "C+",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -12145,7 +12309,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 38,
@@ -12186,7 +12350,7 @@
       "hn": "B",
       "df": "C",
       "reb": "D+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 0,
@@ -12227,7 +12391,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -12536,6 +12700,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player309.htm"
     },
     {
+     "player_id": 252,
+     "name": "Drew Gooden",
+     "pos": "PF",
+     "age": 25,
+     "height": "6'9''",
+     "height_in": 81,
+     "weight": 250,
+     "ratings": {
+      "in": "C+",
+      "out": "C",
+      "hn": "D+",
+      "df": "C+",
+      "reb": "B+",
+      "pot": "C"
+     },
+     "season_stats": {
+      "games": 82,
+      "mpg": 33.4,
+      "ppg": 12.7,
+      "rpg": 10.7,
+      "apg": 1.9,
+      "spg": 0.9,
+      "bpg": 0.6,
+      "fg_pct": 0.43,
+      "ft_pct": 0.762,
+      "three_p_pct": 0.28,
+      "topg": 2.1
+     },
+     "salary": {
+      "year_1": 8888889,
+      "year_2": 8444444,
+      "year_3": 8000000,
+      "year_4": 7555556,
+      "year_5": 7111111,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 40000000,
+     "profile_url": "https://simba.mygamesonline.org/players/player252.htm"
+    },
+    {
      "player_id": 552,
      "name": "Darius Songaila",
      "pos": "PF",
@@ -12549,7 +12754,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 69,
@@ -12590,7 +12795,7 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C-",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
       "games": 77,
@@ -12672,7 +12877,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -13041,7 +13246,7 @@
       "hn": "C-",
       "df": "C+",
       "reb": "B-",
-      "pot": "B"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -13123,7 +13328,7 @@
       "hn": "D",
       "df": "B-",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -13410,7 +13615,7 @@
       "hn": "C",
       "df": "C+",
       "reb": "D+",
-      "pot": "B"
+      "pot": "A"
      },
      "season_stats": {
       "games": 0,
@@ -13609,7 +13814,7 @@
       "hn": "C",
       "df": "B",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 78,
@@ -13650,7 +13855,7 @@
       "hn": "D+",
       "df": "B-",
       "reb": "B-",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 79,
@@ -13814,7 +14019,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C+",
-      "pot": "A"
+      "pot": "C"
      },
      "season_stats": {
       "games": 0,
@@ -13855,7 +14060,7 @@
       "hn": "C",
       "df": "C",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 81,
@@ -13937,7 +14142,7 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C-",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 7,
@@ -14300,7 +14505,7 @@
       "hn": "D",
       "df": "B-",
       "reb": "C+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 75,
@@ -14341,7 +14546,7 @@
       "hn": "D",
       "df": "C+",
       "reb": "B-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -14464,7 +14669,7 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 70,
@@ -14505,7 +14710,7 @@
       "hn": "C-",
       "df": "C+",
       "reb": "C",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 82,
@@ -14710,7 +14915,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "D+",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 79,
@@ -14978,6 +15183,47 @@
      "profile_url": "https://simba.mygamesonline.org/players/player300.htm"
     },
     {
+     "player_id": 603,
+     "name": "Ben Wallace",
+     "pos": "C",
+     "age": 32,
+     "height": "6'9''",
+     "height_in": 81,
+     "weight": 240,
+     "ratings": {
+      "in": "C",
+      "out": "D+",
+      "hn": "D+",
+      "df": "A",
+      "reb": "A-",
+      "pot": "D"
+     },
+     "season_stats": {
+      "games": 82,
+      "mpg": 29.7,
+      "ppg": 10.5,
+      "rpg": 9.6,
+      "apg": 1.5,
+      "spg": 1.2,
+      "bpg": 1.9,
+      "fg_pct": 0.43,
+      "ft_pct": 0.619,
+      "three_p_pct": 0.0,
+      "topg": 1.6
+     },
+     "salary": {
+      "year_1": 12650000,
+      "year_2": 13282500,
+      "year_3": 13915000,
+      "year_4": 14547500,
+      "year_5": null,
+      "year_6": null,
+      "year_7": null
+     },
+     "salary_total": 54395000,
+     "profile_url": "https://simba.mygamesonline.org/players/player603.htm"
+    },
+    {
      "player_id": 433,
      "name": "Timofey Mozgov",
      "pos": "C",
@@ -14991,7 +15237,7 @@
       "hn": "D-",
       "df": "C+",
       "reb": "C+",
-      "pot": "A"
+      "pot": "B"
      },
      "season_stats": {
       "games": 0,
@@ -15032,7 +15278,7 @@
       "hn": "D",
       "df": "C",
       "reb": "B+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 82,
@@ -15114,7 +15360,7 @@
       "hn": "C",
       "df": "C-",
       "reb": "D+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 0,
@@ -15155,7 +15401,7 @@
       "hn": "C-",
       "df": "B-",
       "reb": "C-",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 66,
@@ -15278,7 +15524,7 @@
       "hn": "C+",
       "df": "C",
       "reb": "D",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 81,
@@ -15559,7 +15805,7 @@
       "hn": "D+",
       "df": "C+",
       "reb": "B-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 26,
@@ -15600,7 +15846,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "C+",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 74,
@@ -15641,7 +15887,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 59,
@@ -15682,7 +15928,7 @@
       "hn": "D-",
       "df": "C",
       "reb": "B-",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -15723,7 +15969,7 @@
       "hn": "C-",
       "df": "A-",
       "reb": "B-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 40,
@@ -15887,7 +16133,7 @@
       "hn": "C-",
       "df": "C",
       "reb": "D+",
-      "pot": "D"
+      "pot": "C"
      },
      "season_stats": {
       "games": 68,
@@ -15969,7 +16215,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D",
-      "pot": "C"
+      "pot": "D"
      },
      "season_stats": {
       "games": 77,
@@ -16168,7 +16414,7 @@
       "hn": "D+",
       "df": "B",
       "reb": "C+",
-      "pot": "C"
+      "pot": "F"
      },
      "season_stats": {
       "games": 82,
@@ -16291,7 +16537,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 79,
@@ -16332,7 +16578,7 @@
       "hn": "D",
       "df": "C",
       "reb": "C",
-      "pot": "C"
+      "pot": "A"
      },
      "season_stats": {
       "games": 10,
@@ -16455,7 +16701,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C-",
-      "pot": "B"
+      "pot": "C"
      },
      "season_stats": {
       "games": 82,
@@ -16496,7 +16742,7 @@
       "hn": "D+",
       "df": "C",
       "reb": "C-",
-      "pot": "D"
+      "pot": "B"
      },
      "season_stats": {
       "games": 6,
@@ -16537,7 +16783,7 @@
       "hn": "C",
       "df": "C",
       "reb": "C-",
-      "pot": "A"
+      "pot": "B"
      },
      "season_stats": {
       "games": 0,
@@ -16578,7 +16824,7 @@
       "hn": "C",
       "df": "C",
       "reb": "D+",
-      "pot": "D"
+      "pot": "F"
      },
      "season_stats": {
       "games": 80,
@@ -16619,7 +16865,7 @@
       "hn": "B",
       "df": "C+",
       "reb": "D+",
-      "pot": "C"
+      "pot": "B"
      },
      "season_stats": {
       "games": 75,
