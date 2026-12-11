@@ -1,9 +1,9 @@
 # Sitemap: simba.mygamesonline.org
 
-- **Crawl date:** 2026-12-10
-- **Pages found:** 1336
-- **Broken/errored links:** 3
-- **URLs fetched:** 1339
+- **Crawl date:** 2026-12-11
+- **Pages found:** 1325
+- **Broken/errored links:** 2
+- **URLs fetched:** 1327
 
 ## Crawl notes
 
@@ -11,10 +11,10 @@
 - No `/robots.txt` (404) and no `/sitemap.xml` (404).
 - Home is a frameset (`index2.htm` menu + `index1.htm`); JS `<select>` menu option values extracted as links.
 - Full crawl: every discovered same-host page was fetched.
-- Crawl took 1340.3 s, 1341 HTTP requests.
+- Crawl took 1330.9 s, 1329 HTTP requests.
 - Player pages embed a stats iframe (`playerNstats.htm`), crawled as separate pages.
 
-## Pages (1336)
+## Pages (1325)
 
 - [Main Index](https://simba.mygamesonline.org/) `/`
 - [All-Star Weekend Winners](https://simba.mygamesonline.org/allstarweekend.htm) `/allstarweekend.htm`
@@ -22,20 +22,19 @@
 - [Historical Team Performance](https://simba.mygamesonline.org/historicalperformance.htm) `/historicalperformance.htm`
 - [Default Page](https://simba.mygamesonline.org/index1.htm) `/index1.htm`
 - [Main Index](https://simba.mygamesonline.org/index2.htm) `/index2.htm`
-- [Injured Players](https://simba.mygamesonline.org/injuries.htm) `/injuries.htm`
 - [Injured Reserve](https://simba.mygamesonline.org/ir.htm) `/ir.htm`
 - [League Leaders](https://simba.mygamesonline.org/leagueleaders.htm) `/leagueleaders.htm`
 - [League Schedule](https://simba.mygamesonline.org/leagueschedule.htm) `/leagueschedule.htm`
-- [Weekly/Monthly Awards](https://simba.mygamesonline.org/monthly-awards.htm) `/monthly-awards.htm`
 - [Past #1 Overall Picks](https://simba.mygamesonline.org/past1picks.htm) `/past1picks.htm`
 - [Past Champions](https://simba.mygamesonline.org/pastchamps.htm) `/pastchamps.htm`
 - [Player Career Records](https://simba.mygamesonline.org/playercareerrecords.htm) `/playercareerrecords.htm`
 - [Player Game Records](https://simba.mygamesonline.org/playergmrecords.htm) `/playergmrecords.htm`
 - [Player Season Records](https://simba.mygamesonline.org/playerssnrecords.htm) `/playerssnrecords.htm`
 - [Playoff Standings](https://simba.mygamesonline.org/playstand.htm) `/playstand.htm`
-- [Potential Free Agents](https://simba.mygamesonline.org/potentialfas.htm) `/potentialfas.htm`
+- [Available Cap Room](https://simba.mygamesonline.org/salaryneeds.htm) `/salaryneeds.htm`
 - [Team Season Records](https://simba.mygamesonline.org/teamssnrecords.htm) `/teamssnrecords.htm`
 - [Transactions](https://simba.mygamesonline.org/transactions.htm) `/transactions.htm`
+- [Weekly/Monthly Awards](https://simba.mygamesonline.org/wkly-mnthly.htm) `/wkly-mnthly.htm`
 - **draft/** (11)
   - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-age.htm) `/draft/draftplayers-age.htm`
   - [Draft Eligible Players](https://simba.mygamesonline.org/draft/draftplayers-df.htm) `/draft/draftplayers-df.htm`
@@ -63,7 +62,7 @@
   - [Free Agents](https://simba.mygamesonline.org/fa/fa-wt.htm) `/fa/fa-wt.htm`
 - **hof/** (1)
   - [Hall Of Fame](https://simba.mygamesonline.org/hof/all.htm) `/hof/all.htm`
-- **players/** (1186)
+- **players/** (1187)
   - [C Tony Battie - FA](https://simba.mygamesonline.org/players/player100.htm) `/players/player100.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player100stats.htm) `/players/player100stats.htm`
   - [SF Shane Battier - Trail Blazers](https://simba.mygamesonline.org/players/player101.htm) `/players/player101.htm`
@@ -410,7 +409,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player271stats.htm) `/players/player271stats.htm`
   - [SF Matt Harpring - FA](https://simba.mygamesonline.org/players/player272.htm) `/players/player272.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player272stats.htm) `/players/player272stats.htm`
-  - [PF Al Harrington - FA](https://simba.mygamesonline.org/players/player273.htm) `/players/player273.htm`
+  - [PF Al Harrington - Clippers](https://simba.mygamesonline.org/players/player273.htm) `/players/player273.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player273stats.htm) `/players/player273stats.htm`
   - [PG Junior Harrington - FA](https://simba.mygamesonline.org/players/player274.htm) `/players/player274.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player274stats.htm) `/players/player274stats.htm`
@@ -542,7 +541,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player337stats.htm) `/players/player337stats.htm`
   - [PF Amir Johnson - Spurs](https://simba.mygamesonline.org/players/player338.htm) `/players/player338.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player338stats.htm) `/players/player338stats.htm`
-  - [PG Anthony Johnson - Knicks](https://simba.mygamesonline.org/players/player339.htm) `/players/player339.htm`
+  - [PG Anthony Johnson - Nuggets](https://simba.mygamesonline.org/players/player339.htm) `/players/player339.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player339stats.htm) `/players/player339stats.htm`
   - [PG Carldell Johnson - FA](https://simba.mygamesonline.org/players/player340.htm) `/players/player340.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player340stats.htm) `/players/player340stats.htm`
@@ -850,11 +849,11 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player491stats.htm) `/players/player491stats.htm`
   - [SG Laron Profit - FA](https://simba.mygamesonline.org/players/player492.htm) `/players/player492.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player492stats.htm) `/players/player492stats.htm`
-  - [C Joel Przybilla - FA](https://simba.mygamesonline.org/players/player493.htm) `/players/player493.htm`
+  - [C Joel Przybilla - Wizards](https://simba.mygamesonline.org/players/player493.htm) `/players/player493.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player493stats.htm) `/players/player493stats.htm`
   - [PG Chris Quinn - Spurs](https://simba.mygamesonline.org/players/player494.htm) `/players/player494.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player494stats.htm) `/players/player494stats.htm`
-  - [PF Vladimir Radmanovic - FA](https://simba.mygamesonline.org/players/player495.htm) `/players/player495.htm`
+  - [PF Vladimir Radmanovic - Hawks](https://simba.mygamesonline.org/players/player495.htm) `/players/player495.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player495stats.htm) `/players/player495stats.htm`
   - [PF Shavlik Randolph - FA](https://simba.mygamesonline.org/players/player496.htm) `/players/player496.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player496stats.htm) `/players/player496stats.htm`
@@ -901,7 +900,6 @@
   - [PF Malik Rose - FA](https://simba.mygamesonline.org/players/player517.htm) `/players/player517.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player517stats.htm) `/players/player517stats.htm`
   - [SG Quinton Ross - Heat](https://simba.mygamesonline.org/players/player518.htm) `/players/player518.htm`
-  - [Player Statistics](https://simba.mygamesonline.org/players/player518stats.htm) `/players/player518stats.htm`
   - [SG Brandon Roy - SuperSonics](https://simba.mygamesonline.org/players/player519.htm) `/players/player519.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player519stats.htm) `/players/player519stats.htm`
   - [PF Michael Ruffin - Hornets](https://simba.mygamesonline.org/players/player520.htm) `/players/player520.htm`
@@ -1010,7 +1008,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player56stats.htm) `/players/player56stats.htm`
   - [PG Sebastian Telfair - Bucks](https://simba.mygamesonline.org/players/player570.htm) `/players/player570.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player570stats.htm) `/players/player570stats.htm`
-  - [SG Jason Terry - FA](https://simba.mygamesonline.org/players/player571.htm) `/players/player571.htm`
+  - [SG Jason Terry - 76ers](https://simba.mygamesonline.org/players/player571.htm) `/players/player571.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player571stats.htm) `/players/player571stats.htm`
   - [SG Billy Thomas - FA](https://simba.mygamesonline.org/players/player572.htm) `/players/player572.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player572stats.htm) `/players/player572stats.htm`
@@ -1085,7 +1083,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player605stats.htm) `/players/player605stats.htm`
   - [SG Matt Walsh - FA](https://simba.mygamesonline.org/players/player606.htm) `/players/player606.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player606stats.htm) `/players/player606stats.htm`
-  - [SF Luke Walton - Nuggets](https://simba.mygamesonline.org/players/player607.htm) `/players/player607.htm`
+  - [SF Luke Walton - FA](https://simba.mygamesonline.org/players/player607.htm) `/players/player607.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player607stats.htm) `/players/player607stats.htm`
   - [PF Hakim Warrick - Celtics](https://simba.mygamesonline.org/players/player608.htm) `/players/player608.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player608stats.htm) `/players/player608stats.htm`
@@ -1194,6 +1192,8 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player69stats.htm) `/players/player69stats.htm`
   - [C Chris Andersen - Nuggets](https://simba.mygamesonline.org/players/player70.htm) `/players/player70.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player70stats.htm) `/players/player70stats.htm`
+  - [PF David Andersen - FA](https://simba.mygamesonline.org/players/player71.htm) `/players/player71.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player71stats.htm) `/players/player71stats.htm`
   - [SF Alan Anderson - FA](https://simba.mygamesonline.org/players/player72.htm) `/players/player72.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player72stats.htm) `/players/player72stats.htm`
   - [SG Derek Anderson - Suns](https://simba.mygamesonline.org/players/player73.htm) `/players/player73.htm`
@@ -1339,19 +1339,7 @@
   - [New Orleans Hornets Roster](https://simba.mygamesonline.org/rosters/roster9.htm) `/rosters/roster9.htm`
   - [New Orleans Hornets Roster](https://simba.mygamesonline.org/rosters/roster9hist.htm) `/rosters/roster9hist.htm`
   - [Schedule](https://simba.mygamesonline.org/rosters/roster9sched.htm) `/rosters/roster9sched.htm`
-- **tmstats/** (18)
-  - **advanced/** (11)
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/change.htm) `/tmstats/advanced/change.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/drtg.htm) `/tmstats/advanced/drtg.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/l.htm) `/tmstats/advanced/l.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/mov.htm) `/tmstats/advanced/mov.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/net.htm) `/tmstats/advanced/net.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/ortg.htm) `/tmstats/advanced/ortg.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/pace.htm) `/tmstats/advanced/pace.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/sos.htm) `/tmstats/advanced/sos.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/srs.htm) `/tmstats/advanced/srs.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/team.htm) `/tmstats/advanced/team.htm`
-    - [Advanced Stats](https://simba.mygamesonline.org/tmstats/advanced/w.htm) `/tmstats/advanced/w.htm`
+- **tmstats/** (7)
   - **offense/** (7)
     - [Team Statistics](https://simba.mygamesonline.org/tmstats/offense/apg.htm) `/tmstats/offense/apg.htm`
     - [Team Statistics](https://simba.mygamesonline.org/tmstats/offense/bpg.htm) `/tmstats/offense/bpg.htm`
@@ -1361,10 +1349,9 @@
     - [Team Statistics](https://simba.mygamesonline.org/tmstats/offense/team.htm) `/tmstats/offense/team.htm`
     - [Team Statistics](https://simba.mygamesonline.org/tmstats/offense/topg.htm) `/tmstats/offense/topg.htm`
 
-## Broken links (3)
+## Broken links (2)
 
 | Status | URL | Linked from |
 |---|---|---|
 | 404 | https://simba.mygamesonline.org/hof/All.htm | /hof/all.htm |
-| 404 | https://simba.mygamesonline.org/players/player71.htm | /fa/fa-age.htm, /fa/fa-df.htm, /fa/fa-hn.htm, /fa/fa-ht.htm, /fa/fa-in.htm …(+7) |
-| 404 | https://simba.mygamesonline.org/salaryneeds-new.htm | /index2.htm |
+| 404 | https://simba.mygamesonline.org/players/player518stats.htm | /players/player518.htm |

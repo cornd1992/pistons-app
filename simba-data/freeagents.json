@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-10T00:49:00Z",
-  "parsed_at": "2026-12-10T00:49:11Z"
+  "crawled_at": "2026-12-11T03:19:35Z",
+  "parsed_at": "2026-12-11T03:19:43Z"
  },
  "free_agents": [
   {
@@ -395,7 +395,7 @@
    "pos": "C",
    "height": "7'3''",
    "weight": 275,
-   "age": 1,
+   "age": 21,
    "in": "C",
    "out": "D",
    "hn": "D-",
@@ -676,22 +676,6 @@
    "pot": "C",
    "last_team": "N/A",
    "height_in": 82
-  },
-  {
-   "name": "Joel Przybilla",
-   "player_id": 493,
-   "pos": "C",
-   "height": "7'1''",
-   "weight": 245,
-   "age": 27,
-   "in": "C",
-   "out": "D+",
-   "hn": "D-",
-   "df": "B",
-   "reb": "A-",
-   "pot": "C",
-   "last_team": "N/A",
-   "height_in": 85
   },
   {
    "name": "Zeljko Rebraca",
@@ -1254,22 +1238,6 @@
    "height_in": 82
   },
   {
-   "name": "Al Harrington",
-   "player_id": 273,
-   "pos": "PF",
-   "height": "6'9''",
-   "weight": 245,
-   "age": 26,
-   "in": "B-",
-   "out": "B",
-   "hn": "C-",
-   "df": "C",
-   "reb": "C",
-   "pot": "C",
-   "last_team": "N/A",
-   "height_in": 81
-  },
-  {
    "name": "Othella Harrington",
    "player_id": 275,
    "pos": "PF",
@@ -1570,22 +1538,6 @@
    "df": "D+",
    "reb": "C",
    "pot": "D",
-   "last_team": "N/A",
-   "height_in": 82
-  },
-  {
-   "name": "Vladimir Radmanovic",
-   "player_id": 495,
-   "pos": "PF",
-   "height": "6'10''",
-   "weight": 234,
-   "age": 26,
-   "in": "C+",
-   "out": "B",
-   "hn": "C-",
-   "df": "C",
-   "reb": "C",
-   "pot": "C",
    "last_team": "N/A",
    "height_in": 82
   },
@@ -2630,6 +2582,23 @@
    "height_in": 80
   },
   {
+   "name": "Luke Walton",
+   "player_id": 607,
+   "pos": "SF",
+   "height": "6'8''",
+   "weight": 232,
+   "age": 26,
+   "in": "C",
+   "out": "C+",
+   "hn": "C",
+   "df": "C+",
+   "reb": "C",
+   "pot": "C",
+   "last_team": "Knicks",
+   "team_id": 4,
+   "height_in": 80
+  },
+  {
    "name": "Jiri Welsch",
    "player_id": 615,
    "pos": "SF",
@@ -3540,22 +3509,6 @@
    "pot": "D",
    "last_team": "N/A",
    "height_in": 77
-  },
-  {
-   "name": "Jason Terry",
-   "player_id": 571,
-   "pos": "SG",
-   "height": "6'2''",
-   "weight": 180,
-   "age": 29,
-   "in": "C+",
-   "out": "A-",
-   "hn": "C+",
-   "df": "C+",
-   "reb": "D+",
-   "pot": "C",
-   "last_team": "N/A",
-   "height_in": 74
   },
   {
    "name": "Billy Thomas",

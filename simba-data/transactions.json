@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-10T00:49:00Z",
-  "parsed_at": "2026-12-10T00:49:11Z"
+  "crawled_at": "2026-12-11T03:19:35Z",
+  "parsed_at": "2026-12-11T03:19:43Z"
  },
  "transactions": [
   {
@@ -21,6 +21,34 @@
   },
   {
    "season": 2006,
+   "day": 180,
+   "team": "Nuggets",
+   "action": "Trade SF Luke Walton to the Knicks for PG Anthony Johnson",
+   "type": "trade"
+  },
+  {
+   "season": 2006,
+   "day": 180,
+   "team": "Knicks",
+   "action": "Trade PG Anthony Johnson to the Nuggets for SF Luke Walton",
+   "type": "trade"
+  },
+  {
+   "season": 2006,
+   "day": 180,
+   "team": "Knicks",
+   "action": "Cut SF Luke Walton",
+   "type": "cut"
+  },
+  {
+   "season": 2006,
+   "day": 181,
+   "team": "Hawks",
+   "action": "Sign PF Vladimir Radmanovic for $24,080,000 over 4 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
    "day": 184,
    "team": "Knicks",
    "action": "Sign C Yao Ming for $93,848,640 over 5 years.",
@@ -31,6 +59,13 @@
    "day": 184,
    "team": "Spurs",
    "action": "Sign PF Amar'e Stoudemire for $78,207,200 over 5 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "76ers",
+   "action": "Sign SG Jason Terry for $29,925,000 over 3 years.",
    "type": "sign"
   },
   {
@@ -59,6 +94,20 @@
    "day": 184,
    "team": "Warriors",
    "action": "Sign PF Drew Gooden for $8,888,889 over one year.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "Clippers",
+   "action": "Sign PF Al Harrington for $32,250,000 over 4 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "Wizards",
+   "action": "Sign C Joel Przybilla for $32,250,000 over 4 years.",
    "type": "sign"
   }
  ]

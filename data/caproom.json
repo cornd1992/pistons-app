@@ -1,8 +1,444 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-10T00:49:00Z",
-  "parsed_at": "2026-12-10T00:49:11Z"
+  "crawled_at": "2026-12-11T03:19:35Z",
+  "parsed_at": "2026-12-11T03:19:43Z"
  },
- "teams": []
+ "teams": [
+  {
+   "team": "Boston Celtics",
+   "team_id": 1,
+   "cap_room": 105704104,
+   "team_salary": null,
+   "committed_by_year": [
+    48231896,
+    35432651,
+    33972228,
+    22583335,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Miami Heat",
+   "team_id": 2,
+   "cap_room": 119788196,
+   "team_salary": null,
+   "committed_by_year": [
+    34147804,
+    12204727,
+    11000004,
+    11500002,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "New Jersey Nets",
+   "team_id": 3,
+   "cap_room": 113103823,
+   "team_salary": null,
+   "committed_by_year": [
+    40832177,
+    40104627,
+    18666670,
+    16000002,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "New York Knicks",
+   "team_id": 4,
+   "cap_room": 103962346,
+   "team_salary": null,
+   "committed_by_year": [
+    48598654,
+    22722278,
+    18769744,
+    20064198,
+    21358656,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Orlando Magic",
+   "team_id": 5,
+   "cap_room": 99686341,
+   "team_salary": null,
+   "committed_by_year": [
+    54249659,
+    45926136,
+    23677679,
+    20255270,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Philadelphia 76ers",
+   "team_id": 6,
+   "cap_room": 108944367,
+   "team_salary": null,
+   "committed_by_year": [
+    44991633,
+    35100594,
+    35503004,
+    16403004,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Washington Wizards",
+   "team_id": 7,
+   "cap_room": 104445614,
+   "team_salary": null,
+   "committed_by_year": [
+    49490386,
+    53058885,
+    38949451,
+    19355689,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Atlanta Hawks",
+   "team_id": 8,
+   "cap_room": 100080079,
+   "team_salary": null,
+   "committed_by_year": [
+    53855921,
+    51690206,
+    21266001,
+    22917000,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "New Orleans Hornets",
+   "team_id": 9,
+   "cap_room": 95584304,
+   "team_salary": null,
+   "committed_by_year": [
+    58351696,
+    39891879,
+    34282569,
+    36489258,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Chicago Bulls",
+   "team_id": 10,
+   "cap_room": 111331898,
+   "team_salary": null,
+   "committed_by_year": [
+    42604102,
+    3562509,
+    6,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "team_id": 11,
+   "cap_room": 100946126,
+   "team_salary": null,
+   "committed_by_year": [
+    52989874,
+    41132076,
+    40719035,
+    29839564,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Detroit Pistons",
+   "team_id": 12,
+   "cap_room": 92570298,
+   "team_salary": null,
+   "committed_by_year": [
+    61365702,
+    57278105,
+    61811497,
+    37810516,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Indiana Pacers",
+   "team_id": 13,
+   "cap_room": 121119140,
+   "team_salary": null,
+   "committed_by_year": [
+    32816860,
+    18029815,
+    15780002,
+    17040002,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Milwaukee Bucks",
+   "team_id": 14,
+   "cap_room": 93267835,
+   "team_salary": null,
+   "committed_by_year": [
+    60668165,
+    38196725,
+    30724699,
+    10013797,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Toronto Raptors",
+   "team_id": 15,
+   "cap_room": 111251123,
+   "team_salary": null,
+   "committed_by_year": [
+    42684877,
+    5280421,
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Dallas Mavericks",
+   "team_id": 16,
+   "cap_room": 92678067,
+   "team_salary": null,
+   "committed_by_year": [
+    61257933,
+    60695753,
+    32786131,
+    35346826,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Denver Nuggets",
+   "team_id": 17,
+   "cap_room": 96821326,
+   "team_salary": null,
+   "committed_by_year": [
+    57114674,
+    52785344,
+    52220248,
+    39390497,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Houston Rockets",
+   "team_id": 18,
+   "cap_room": 101292659,
+   "team_salary": null,
+   "committed_by_year": [
+    52643341,
+    30956243,
+    20000003,
+    20000002,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Minnesota Timberwolves",
+   "team_id": 19,
+   "cap_room": 104196400,
+   "team_salary": null,
+   "committed_by_year": [
+    49739600,
+    42974786,
+    39684208,
+    34910005,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "San Antonio Spurs",
+   "team_id": 20,
+   "cap_room": 94490042,
+   "team_salary": null,
+   "committed_by_year": [
+    59445958,
+    59102584,
+    37532389,
+    28745857,
+    17798880,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Utah Jazz",
+   "team_id": 21,
+   "cap_room": 106481733,
+   "team_salary": null,
+   "committed_by_year": [
+    47454267,
+    40483300,
+    32184503,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "team_id": 22,
+   "cap_room": 101744953,
+   "team_salary": null,
+   "committed_by_year": [
+    52191047,
+    14688931,
+    6575006,
+    7100002,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Golden State Warriors",
+   "team_id": 23,
+   "cap_room": 101520194,
+   "team_salary": null,
+   "committed_by_year": [
+    52415806,
+    33479128,
+    29012006,
+    26365559,
+    7111111,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Los Angeles Clippers",
+   "team_id": 24,
+   "cap_room": 108419986,
+   "team_salary": null,
+   "committed_by_year": [
+    45516014,
+    17780857,
+    8250007,
+    8625002,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Los Angeles Lakers",
+   "team_id": 25,
+   "cap_room": 82795536,
+   "team_salary": null,
+   "committed_by_year": [
+    71140464,
+    72973145,
+    36412504,
+    12250003,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Phoenix Suns",
+   "team_id": 26,
+   "cap_room": 103063399,
+   "team_salary": null,
+   "committed_by_year": [
+    50872601,
+    20229926,
+    12075003,
+    13100002,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "team_id": 27,
+   "cap_room": 100449542,
+   "team_salary": null,
+   "committed_by_year": [
+    53486458,
+    29493640,
+    25363902,
+    26661702,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Sacramento Kings",
+   "team_id": 28,
+   "cap_room": 85080460,
+   "team_salary": null,
+   "committed_by_year": [
+    68855540,
+    57727396,
+    24460191,
+    9650002,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "team": "Seattle SuperSonics",
+   "team_id": 29,
+   "cap_room": 98091959,
+   "team_salary": null,
+   "committed_by_year": [
+    55844041,
+    42680420,
+    36900899,
+    26800002,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
 }

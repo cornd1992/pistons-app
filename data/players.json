@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-10T00:49:00Z",
-  "parsed_at": "2026-12-10T00:49:11Z"
+  "crawled_at": "2026-12-11T03:19:35Z",
+  "parsed_at": "2026-12-11T03:19:43Z"
  },
  "players": [
   {
@@ -1800,6 +1800,119 @@
     "three_p_pct": 0.0,
     "topg": 1.8
    }
+  },
+  {
+   "player_id": 71,
+   "name": "David Andersen",
+   "pos": "PF",
+   "team": "FA",
+   "team_id": null,
+   "age": 26,
+   "height": "6'11''",
+   "height_in": 83,
+   "weight": 245,
+   "college": "Australia",
+   "hometown": null,
+   "experience": 0,
+   "draft_round": 0,
+   "draft_pick": 0,
+   "attributes": {
+    "inside_scoring": "C",
+    "outside_scoring": "C",
+    "handling": "D",
+    "defense": "C-",
+    "rebounding": "C",
+    "potential": "C"
+   },
+   "achievements": {
+    "championships": 0,
+    "player_of_the_game": 0,
+    "player_of_the_week": 0,
+    "player_of_the_month": 0,
+    "double_doubles": 0,
+    "triple_doubles": 0
+   },
+   "awards": [],
+   "season_averages": {
+    "games": 0,
+    "mpg": 0.0,
+    "ppg": 0.0,
+    "rpg": 0.0,
+    "apg": 0.0,
+    "spg": 0.0,
+    "bpg": 0.0,
+    "topg": 0.0,
+    "fg_pct": 0.0,
+    "ft_pct": 0.0,
+    "three_p_pct": 0.0
+   },
+   "career_highs": {
+    "points": 0,
+    "rebounds": 0,
+    "assists": 0,
+    "steals": 0,
+    "blocks": 0
+   },
+   "contract": {
+    "loyalty": 2,
+    "greed": 88,
+    "play_for_winner": 49,
+    "bird_years": 0,
+    "salary_by_year": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "total": 0
+   },
+   "stats": {
+    "columns": [
+     "Season",
+     "Team",
+     "Games",
+     "MPG",
+     "FG",
+     "FGA",
+     "FG %",
+     "FT",
+     "FTA",
+     "FT %",
+     "3P",
+     "3PA",
+     "3P %",
+     "RPG",
+     "APG",
+     "SPG",
+     "BPG",
+     "TOPG",
+     "PPG"
+    ],
+    "seasons": [],
+    "career": {
+     "games": 0,
+     "mpg": 0.0,
+     "fg": 0,
+     "fga": 0,
+     "fg_pct": 0.0,
+     "ft": 0,
+     "fta": 0,
+     "ft_pct": 0.0,
+     "three_p": 0,
+     "three_pa": 0,
+     "three_p_pct": 0.0,
+     "rpg": 0.0,
+     "apg": 0.0,
+     "spg": 0.0,
+     "bpg": 0.0,
+     "topg": 0.0,
+     "ppg": 0.0
+    }
+   },
+   "profile_url": "https://simba.mygamesonline.org/players/player71.htm"
   },
   {
    "player_id": 72,
@@ -28807,8 +28920,8 @@
    "player_id": 273,
    "name": "Al Harrington",
    "pos": "PF",
-   "team": "FA",
-   "team_id": null,
+   "team": "Los Angeles Clippers",
+   "team_id": 24,
    "age": 26,
    "height": "6'9''",
    "height_in": 81,
@@ -28861,15 +28974,15 @@
     "play_for_winner": 24,
     "bird_years": 0,
     "salary_by_year": [
-     0,
-     0,
-     0,
-     0,
+     7500000,
+     7875000,
+     8250000,
+     8625000,
      0,
      0,
      0
     ],
-    "total": 0
+    "total": 32250000
    },
    "stats": {
     "columns": [
@@ -28936,7 +29049,20 @@
      "ppg": 13.7
     }
    },
-   "profile_url": "https://simba.mygamesonline.org/players/player273.htm"
+   "profile_url": "https://simba.mygamesonline.org/players/player273.htm",
+   "roster_stats": {
+    "games": 82,
+    "mpg": 31.4,
+    "ppg": 13.7,
+    "rpg": 5.9,
+    "apg": 2.5,
+    "spg": 1.0,
+    "bpg": 0.0,
+    "fg_pct": 0.464,
+    "ft_pct": 0.692,
+    "three_p_pct": 0.364,
+    "topg": 2.0
+   }
   },
   {
    "player_id": 274,
@@ -37448,7 +37574,7 @@
    "pos": "C",
    "team": "FA",
    "team_id": null,
-   "age": 1,
+   "age": 21,
    "height": "7'3''",
    "height_in": 87,
    "weight": 275,
@@ -37707,8 +37833,8 @@
    "player_id": 339,
    "name": "Anthony Johnson",
    "pos": "PG",
-   "team": "New York Knicks",
-   "team_id": 4,
+   "team": "Denver Nuggets",
+   "team_id": 17,
    "age": 32,
    "height": "6'3''",
    "height_in": 75,
@@ -58383,8 +58509,8 @@
    "player_id": 493,
    "name": "Joel Przybilla",
    "pos": "C",
-   "team": "FA",
-   "team_id": null,
+   "team": "Washington Wizards",
+   "team_id": 7,
    "age": 27,
    "height": "7'1''",
    "height_in": 85,
@@ -58437,15 +58563,15 @@
     "play_for_winner": 39,
     "bird_years": 0,
     "salary_by_year": [
-     0,
-     0,
-     0,
-     0,
+     7500000,
+     7875000,
+     8250000,
+     8625000,
      0,
      0,
      0
     ],
-    "total": 0
+    "total": 32250000
    },
    "stats": {
     "columns": [
@@ -58512,7 +58638,20 @@
      "ppg": 6.3
     }
    },
-   "profile_url": "https://simba.mygamesonline.org/players/player493.htm"
+   "profile_url": "https://simba.mygamesonline.org/players/player493.htm",
+   "roster_stats": {
+    "games": 75,
+    "mpg": 27.5,
+    "ppg": 6.3,
+    "rpg": 9.9,
+    "apg": 1.1,
+    "spg": 0.8,
+    "bpg": 1.4,
+    "fg_pct": 0.438,
+    "ft_pct": 0.634,
+    "three_p_pct": 0.0,
+    "topg": 1.6
+   }
   },
   {
    "player_id": 494,
@@ -58631,8 +58770,8 @@
    "player_id": 495,
    "name": "Vladimir Radmanovic",
    "pos": "PF",
-   "team": "FA",
-   "team_id": null,
+   "team": "Atlanta Hawks",
+   "team_id": 8,
    "age": 26,
    "height": "6'10''",
    "height_in": 82,
@@ -58685,15 +58824,15 @@
     "play_for_winner": 31,
     "bird_years": 0,
     "salary_by_year": [
-     0,
-     0,
-     0,
-     0,
+     5600000,
+     5880000,
+     6160000,
+     6440000,
      0,
      0,
      0
     ],
-    "total": 0
+    "total": 24080000
    },
    "stats": {
     "columns": [
@@ -58760,7 +58899,20 @@
      "ppg": 4.7
     }
    },
-   "profile_url": "https://simba.mygamesonline.org/players/player495.htm"
+   "profile_url": "https://simba.mygamesonline.org/players/player495.htm",
+   "roster_stats": {
+    "games": 82,
+    "mpg": 19.1,
+    "ppg": 4.7,
+    "rpg": 3.2,
+    "apg": 1.0,
+    "spg": 0.7,
+    "bpg": 0.3,
+    "fg_pct": 0.456,
+    "ft_pct": 0.705,
+    "three_p_pct": 0.358,
+    "topg": 0.9
+   }
   },
   {
    "player_id": 496,
@@ -61589,49 +61741,7 @@
     ],
     "total": 771753
    },
-   "stats": {
-    "columns": [
-     "Season",
-     "Team",
-     "Games",
-     "MPG",
-     "FG",
-     "FGA",
-     "FG %",
-     "FT",
-     "FTA",
-     "FT %",
-     "3P",
-     "3PA",
-     "3P %",
-     "RPG",
-     "APG",
-     "SPG",
-     "BPG",
-     "TOPG",
-     "PPG"
-    ],
-    "seasons": [],
-    "career": {
-     "games": 0,
-     "mpg": 0.0,
-     "fg": 0,
-     "fga": 0,
-     "fg_pct": 0.0,
-     "ft": 0,
-     "fta": 0,
-     "ft_pct": 0.0,
-     "three_p": 0,
-     "three_pa": 0,
-     "three_p_pct": 0.0,
-     "rpg": 0.0,
-     "apg": 0.0,
-     "spg": 0.0,
-     "bpg": 0.0,
-     "topg": 0.0,
-     "ppg": 0.0
-    }
-   },
+   "stats": null,
    "profile_url": "https://simba.mygamesonline.org/players/player518.htm"
   },
   {
@@ -68569,8 +68679,8 @@
    "player_id": 571,
    "name": "Jason Terry",
    "pos": "SG",
-   "team": "FA",
-   "team_id": null,
+   "team": "Philadelphia 76ers",
+   "team_id": 6,
    "age": 29,
    "height": "6'2''",
    "height_in": 74,
@@ -68623,15 +68733,15 @@
     "play_for_winner": 84,
     "bird_years": 0,
     "salary_by_year": [
-     0,
-     0,
-     0,
+     9500000,
+     9975000,
+     10450000,
      0,
      0,
      0,
      0
     ],
-    "total": 0
+    "total": 29925000
    },
    "stats": {
     "columns": [
@@ -68698,7 +68808,20 @@
      "ppg": 13.5
     }
    },
-   "profile_url": "https://simba.mygamesonline.org/players/player571.htm"
+   "profile_url": "https://simba.mygamesonline.org/players/player571.htm",
+   "roster_stats": {
+    "games": 78,
+    "mpg": 34.6,
+    "ppg": 13.5,
+    "rpg": 4.6,
+    "apg": 4.4,
+    "spg": 1.3,
+    "bpg": 0.3,
+    "fg_pct": 0.444,
+    "ft_pct": 0.762,
+    "three_p_pct": 0.424,
+    "topg": 2.0
+   }
   },
   {
    "player_id": 572,
@@ -73515,8 +73638,8 @@
    "player_id": 607,
    "name": "Luke Walton",
    "pos": "SF",
-   "team": "Denver Nuggets",
-   "team_id": 17,
+   "team": "FA",
+   "team_id": null,
    "age": 26,
    "height": "6'8''",
    "height_in": 80,
@@ -73569,7 +73692,7 @@
     "play_for_winner": 23,
     "bird_years": 0,
     "salary_by_year": [
-     1375000,
+     0,
      0,
      0,
      0,
@@ -73577,7 +73700,7 @@
      0,
      0
     ],
-    "total": 1375000
+    "total": 0
    },
    "stats": {
     "columns": [
@@ -73644,20 +73767,7 @@
      "ppg": 4.6
     }
    },
-   "profile_url": "https://simba.mygamesonline.org/players/player607.htm",
-   "roster_stats": {
-    "games": 72,
-    "mpg": 19.2,
-    "ppg": 4.6,
-    "rpg": 3.7,
-    "apg": 1.4,
-    "spg": 0.7,
-    "bpg": 0.1,
-    "fg_pct": 0.443,
-    "ft_pct": 0.769,
-    "three_p_pct": 0.387,
-    "topg": 0.5
-   }
+   "profile_url": "https://simba.mygamesonline.org/players/player607.htm"
   },
   {
    "player_id": 608,
