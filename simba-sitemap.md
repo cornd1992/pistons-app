@@ -1,8 +1,8 @@
 # Sitemap: simba.mygamesonline.org
 
-- **Crawl date:** 2026-12-11
-- **Pages found:** 1325
-- **Broken/errored links:** 2
+- **Crawl date:** 2026-12-12
+- **Pages found:** 1326
+- **Broken/errored links:** 1
 - **URLs fetched:** 1327
 
 ## Crawl notes
@@ -11,10 +11,10 @@
 - No `/robots.txt` (404) and no `/sitemap.xml` (404).
 - Home is a frameset (`index2.htm` menu + `index1.htm`); JS `<select>` menu option values extracted as links.
 - Full crawl: every discovered same-host page was fetched.
-- Crawl took 1330.9 s, 1329 HTTP requests.
+- Crawl took 1327.4 s, 1327 HTTP requests.
 - Player pages embed a stats iframe (`playerNstats.htm`), crawled as separate pages.
 
-## Pages (1325)
+## Pages (1326)
 
 - [Main Index](https://simba.mygamesonline.org/) `/`
 - [All-Star Weekend Winners](https://simba.mygamesonline.org/allstarweekend.htm) `/allstarweekend.htm`
@@ -62,7 +62,7 @@
   - [Free Agents](https://simba.mygamesonline.org/fa/fa-wt.htm) `/fa/fa-wt.htm`
 - **hof/** (1)
   - [Hall Of Fame](https://simba.mygamesonline.org/hof/all.htm) `/hof/all.htm`
-- **players/** (1187)
+- **players/** (1188)
   - [C Tony Battie - FA](https://simba.mygamesonline.org/players/player100.htm) `/players/player100.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player100stats.htm) `/players/player100stats.htm`
   - [SF Shane Battier - Trail Blazers](https://simba.mygamesonline.org/players/player101.htm) `/players/player101.htm`
@@ -279,7 +279,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player206stats.htm) `/players/player206stats.htm`
   - [C Francisco Elson - FA](https://simba.mygamesonline.org/players/player207.htm) `/players/player207.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player207stats.htm) `/players/player207stats.htm`
-  - [C Melvin Ely - FA](https://simba.mygamesonline.org/players/player208.htm) `/players/player208.htm`
+  - [C Melvin Ely - Celtics](https://simba.mygamesonline.org/players/player208.htm) `/players/player208.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player208stats.htm) `/players/player208stats.htm`
   - [SG Andre Emmett - FA](https://simba.mygamesonline.org/players/player209.htm) `/players/player209.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player209stats.htm) `/players/player209stats.htm`
@@ -713,7 +713,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player423stats.htm) `/players/player423stats.htm`
   - [SG Cuttino Mobley - Warriors](https://simba.mygamesonline.org/players/player424.htm) `/players/player424.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player424stats.htm) `/players/player424stats.htm`
-  - [C Nazr Mohammed - FA](https://simba.mygamesonline.org/players/player425.htm) `/players/player425.htm`
+  - [C Nazr Mohammed - 76ers](https://simba.mygamesonline.org/players/player425.htm) `/players/player425.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player425stats.htm) `/players/player425stats.htm`
   - [SF Sergei Monia - FA](https://simba.mygamesonline.org/players/player426.htm) `/players/player426.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player426stats.htm) `/players/player426stats.htm`
@@ -727,7 +727,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player430stats.htm) `/players/player430stats.htm`
   - [SF Adam Morrison - Kings](https://simba.mygamesonline.org/players/player431.htm) `/players/player431.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player431stats.htm) `/players/player431stats.htm`
-  - [C Alonzo Mourning - FA](https://simba.mygamesonline.org/players/player432.htm) `/players/player432.htm`
+  - [C Alonzo Mourning - Nets](https://simba.mygamesonline.org/players/player432.htm) `/players/player432.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player432stats.htm) `/players/player432stats.htm`
   - [C Timofey Mozgov - Trail Blazers](https://simba.mygamesonline.org/players/player433.htm) `/players/player433.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player433stats.htm) `/players/player433stats.htm`
@@ -845,7 +845,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player489stats.htm) `/players/player489stats.htm`
   - [PG Pablo Prigioni - FA](https://simba.mygamesonline.org/players/player490.htm) `/players/player490.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player490stats.htm) `/players/player490stats.htm`
-  - [SF Tayshaun Prince - FA](https://simba.mygamesonline.org/players/player491.htm) `/players/player491.htm`
+  - [SF Tayshaun Prince - Heat](https://simba.mygamesonline.org/players/player491.htm) `/players/player491.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player491stats.htm) `/players/player491stats.htm`
   - [SG Laron Profit - FA](https://simba.mygamesonline.org/players/player492.htm) `/players/player492.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player492stats.htm) `/players/player492stats.htm`
@@ -900,6 +900,7 @@
   - [PF Malik Rose - FA](https://simba.mygamesonline.org/players/player517.htm) `/players/player517.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player517stats.htm) `/players/player517stats.htm`
   - [SG Quinton Ross - Heat](https://simba.mygamesonline.org/players/player518.htm) `/players/player518.htm`
+  - [Player Statistics](https://simba.mygamesonline.org/players/player518stats.htm) `/players/player518stats.htm`
   - [SG Brandon Roy - SuperSonics](https://simba.mygamesonline.org/players/player519.htm) `/players/player519.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player519stats.htm) `/players/player519stats.htm`
   - [PF Michael Ruffin - Hornets](https://simba.mygamesonline.org/players/player520.htm) `/players/player520.htm`
@@ -1210,7 +1211,7 @@
   - [Player Statistics](https://simba.mygamesonline.org/players/player78stats.htm) `/players/player78stats.htm`
   - [PG Gilbert Arenas - Nets](https://simba.mygamesonline.org/players/player79.htm) `/players/player79.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player79stats.htm) `/players/player79stats.htm`
-  - [SF Trevor Ariza - FA](https://simba.mygamesonline.org/players/player80.htm) `/players/player80.htm`
+  - [SF Trevor Ariza - Bulls](https://simba.mygamesonline.org/players/player80.htm) `/players/player80.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player80stats.htm) `/players/player80stats.htm`
   - [C Hilton Armstrong - 76ers](https://simba.mygamesonline.org/players/player81.htm) `/players/player81.htm`
   - [Player Statistics](https://simba.mygamesonline.org/players/player81stats.htm) `/players/player81stats.htm`
@@ -1349,9 +1350,8 @@
     - [Team Statistics](https://simba.mygamesonline.org/tmstats/offense/team.htm) `/tmstats/offense/team.htm`
     - [Team Statistics](https://simba.mygamesonline.org/tmstats/offense/topg.htm) `/tmstats/offense/topg.htm`
 
-## Broken links (2)
+## Broken links (1)
 
 | Status | URL | Linked from |
 |---|---|---|
 | 404 | https://simba.mygamesonline.org/hof/All.htm | /hof/all.htm |
-| 404 | https://simba.mygamesonline.org/players/player518stats.htm | /players/player518.htm |

@@ -1,19 +1,19 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-11T03:19:35Z",
-  "parsed_at": "2026-12-11T03:19:43Z"
+  "crawled_at": "2026-12-12T03:19:32Z",
+  "parsed_at": "2026-12-12T03:19:42Z"
  },
  "teams": [
   {
    "team": "Boston Celtics",
    "team_id": 1,
-   "cap_room": 105704104,
+   "cap_room": 101504104,
    "team_salary": null,
    "committed_by_year": [
-    48231896,
-    35432651,
-    33972228,
+    52431896,
+    39968651,
+    38844228,
     22583335,
     0,
     0,
@@ -23,13 +23,13 @@
   {
    "team": "Miami Heat",
    "team_id": 2,
-   "cap_room": 119788196,
+   "cap_room": 113788196,
    "team_salary": null,
    "committed_by_year": [
-    34147804,
-    12204727,
-    11000004,
-    11500002,
+    40147804,
+    18204727,
+    17000004,
+    17500002,
     0,
     0,
     0
@@ -38,11 +38,11 @@
   {
    "team": "New Jersey Nets",
    "team_id": 3,
-   "cap_room": 113103823,
+   "cap_room": 101333823,
    "team_salary": null,
    "committed_by_year": [
-    40832177,
-    40104627,
+    52602177,
+    52463127,
     18666670,
     16000002,
     0,
@@ -83,13 +83,13 @@
   {
    "team": "Philadelphia 76ers",
    "team_id": 6,
-   "cap_room": 108944367,
+   "cap_room": 102944367,
    "team_salary": null,
    "committed_by_year": [
-    44991633,
-    35100594,
-    35503004,
-    16403004,
+    50991633,
+    41400594,
+    42103004,
+    23303004,
     0,
     0,
     0
@@ -143,12 +143,12 @@
   {
    "team": "Chicago Bulls",
    "team_id": 10,
-   "cap_room": 111331898,
+   "cap_room": 106331898,
    "team_salary": null,
    "committed_by_year": [
-    42604102,
-    3562509,
-    6,
+    47604102,
+    8812509,
+    5500006,
     2,
     0,
     0,

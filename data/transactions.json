@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "https://simba.mygamesonline.org/",
-  "crawled_at": "2026-12-11T03:19:35Z",
-  "parsed_at": "2026-12-11T03:19:43Z"
+  "crawled_at": "2026-12-12T03:19:32Z",
+  "parsed_at": "2026-12-12T03:19:42Z"
  },
  "transactions": [
   {
@@ -43,8 +43,22 @@
   {
    "season": 2006,
    "day": 181,
+   "team": "Celtics",
+   "action": "Sign C Melvin Ely for $13,608,000 over 3 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 181,
    "team": "Hawks",
    "action": "Sign PF Vladimir Radmanovic for $24,080,000 over 4 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 183,
+   "team": "Nets",
+   "action": "Sign C Alonzo Mourning for $24,128,500 over 2 years.",
    "type": "sign"
   },
   {
@@ -106,8 +120,29 @@
   {
    "season": 2006,
    "day": 184,
+   "team": "Heat",
+   "action": "Sign SF Tayshaun Prince for $24,000,000 over 4 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "76ers",
+   "action": "Sign C Nazr Mohammed for $25,800,000 over 4 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
    "team": "Wizards",
    "action": "Sign C Joel Przybilla for $32,250,000 over 4 years.",
+   "type": "sign"
+  },
+  {
+   "season": 2006,
+   "day": 184,
+   "team": "Bulls",
+   "action": "Sign SF Trevor Ariza for $15,750,000 over 3 years.",
    "type": "sign"
   }
  ]

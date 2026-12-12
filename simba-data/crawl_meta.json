@@ -875,11 +875,6 @@
    "ct": "text/html; charset=UTF-8",
    "title": "C Francisco Elson - FA"
   },
-  "https://simba.mygamesonline.org/players/player208.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "C Melvin Ely - FA"
-  },
   "https://simba.mygamesonline.org/players/player250.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
@@ -945,11 +940,6 @@
    "ct": "text/html; charset=UTF-8",
    "title": "C Darko Milicic - FA"
   },
-  "https://simba.mygamesonline.org/players/player425.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "C Nazr Mohammed - FA"
-  },
   "https://simba.mygamesonline.org/players/player428.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
@@ -959,11 +949,6 @@
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "C Randolph Morris - FA"
-  },
-  "https://simba.mygamesonline.org/players/player432.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "C Alonzo Mourning - FA"
   },
   "https://simba.mygamesonline.org/players/player442.htm": {
    "status": 200,
@@ -1325,11 +1310,6 @@
    "ct": "text/html; charset=UTF-8",
    "title": "SF Shandon Anderson - FA"
   },
-  "https://simba.mygamesonline.org/players/player80.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "SF Trevor Ariza - FA"
-  },
   "https://simba.mygamesonline.org/players/player88.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
@@ -1484,11 +1464,6 @@
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "SF Roger Powell - FA"
-  },
-  "https://simba.mygamesonline.org/players/player491.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "SF Tayshaun Prince - FA"
   },
   "https://simba.mygamesonline.org/players/player503.htm": {
    "status": 200,
@@ -2089,6 +2064,11 @@
    "ct": "text/html; charset=UTF-8",
    "title": "C Andrew Bynum - Celtics"
   },
+  "https://simba.mygamesonline.org/players/player208.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "C Melvin Ely - Celtics"
+  },
   "https://simba.mygamesonline.org/players/player547.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
@@ -2149,6 +2129,11 @@
    "ct": "text/html; charset=UTF-8",
    "title": "PF Jason Maxiell - Heat"
   },
+  "https://simba.mygamesonline.org/players/player491.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "SF Tayshaun Prince - Heat"
+  },
   "https://simba.mygamesonline.org/players/player427.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
@@ -2178,6 +2163,11 @@
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "Schedule"
+  },
+  "https://simba.mygamesonline.org/players/player432.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "C Alonzo Mourning - Nets"
   },
   "https://simba.mygamesonline.org/players/player464.htm": {
    "status": 200,
@@ -2318,6 +2308,11 @@
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "Schedule"
+  },
+  "https://simba.mygamesonline.org/players/player425.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "C Nazr Mohammed - 76ers"
   },
   "https://simba.mygamesonline.org/players/player228.htm": {
    "status": 200,
@@ -2548,6 +2543,11 @@
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "PF Nick Collison - Bulls"
+  },
+  "https://simba.mygamesonline.org/players/player80.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "SF Trevor Ariza - Bulls"
   },
   "https://simba.mygamesonline.org/players/player251.htm": {
    "status": 200,
@@ -4139,11 +4139,6 @@
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
   },
-  "https://simba.mygamesonline.org/players/player208stats.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "Player Statistics"
-  },
   "https://simba.mygamesonline.org/players/player250stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
@@ -4209,22 +4204,12 @@
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
   },
-  "https://simba.mygamesonline.org/players/player425stats.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "Player Statistics"
-  },
   "https://simba.mygamesonline.org/players/player428stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
   },
   "https://simba.mygamesonline.org/players/player429stats.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "Player Statistics"
-  },
-  "https://simba.mygamesonline.org/players/player432stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
@@ -4589,11 +4574,6 @@
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
   },
-  "https://simba.mygamesonline.org/players/player80stats.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "Player Statistics"
-  },
   "https://simba.mygamesonline.org/players/player88stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
@@ -4745,11 +4725,6 @@
    "title": "Player Statistics"
   },
   "https://simba.mygamesonline.org/players/player488stats.htm": {
-   "status": 200,
-   "ct": "text/html; charset=UTF-8",
-   "title": "Player Statistics"
-  },
-  "https://simba.mygamesonline.org/players/player491stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
@@ -5339,6 +5314,11 @@
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
   },
+  "https://simba.mygamesonline.org/players/player208stats.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "Player Statistics"
+  },
   "https://simba.mygamesonline.org/players/player547stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
@@ -5389,14 +5369,20 @@
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
   },
+  "https://simba.mygamesonline.org/players/player491stats.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "Player Statistics"
+  },
   "https://simba.mygamesonline.org/players/player427stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
   },
   "https://simba.mygamesonline.org/players/player518stats.htm": {
-   "status": 404,
-   "ct": "text/html; charset=iso-8859-1"
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "Player Statistics"
   },
   "https://simba.mygamesonline.org/players/player159stats.htm": {
    "status": 200,
@@ -5404,6 +5390,11 @@
    "title": "Player Statistics"
   },
   "https://simba.mygamesonline.org/players/player489stats.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "Player Statistics"
+  },
+  "https://simba.mygamesonline.org/players/player432stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
@@ -5514,6 +5505,11 @@
    "title": "Player Statistics"
   },
   "https://simba.mygamesonline.org/players/player559stats.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "Player Statistics"
+  },
+  "https://simba.mygamesonline.org/players/player425stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
@@ -5704,6 +5700,11 @@
    "title": "Player Statistics"
   },
   "https://simba.mygamesonline.org/players/player164stats.htm": {
+   "status": 200,
+   "ct": "text/html; charset=UTF-8",
+   "title": "Player Statistics"
+  },
+  "https://simba.mygamesonline.org/players/player80stats.htm": {
    "status": 200,
    "ct": "text/html; charset=UTF-8",
    "title": "Player Statistics"
@@ -9329,20 +9330,6 @@
    "https://simba.mygamesonline.org/fa/fa-reb.htm",
    "https://simba.mygamesonline.org/fa/fa-wt.htm"
   ],
-  "https://simba.mygamesonline.org/players/player208.htm": [
-   "https://simba.mygamesonline.org/fa/fa-age.htm",
-   "https://simba.mygamesonline.org/fa/fa-df.htm",
-   "https://simba.mygamesonline.org/fa/fa-hn.htm",
-   "https://simba.mygamesonline.org/fa/fa-ht.htm",
-   "https://simba.mygamesonline.org/fa/fa-in.htm",
-   "https://simba.mygamesonline.org/fa/fa-last.htm",
-   "https://simba.mygamesonline.org/fa/fa-name.htm",
-   "https://simba.mygamesonline.org/fa/fa-out.htm",
-   "https://simba.mygamesonline.org/fa/fa-pos.htm",
-   "https://simba.mygamesonline.org/fa/fa-pot.htm",
-   "https://simba.mygamesonline.org/fa/fa-reb.htm",
-   "https://simba.mygamesonline.org/fa/fa-wt.htm"
-  ],
   "https://simba.mygamesonline.org/players/player250.htm": [
    "https://simba.mygamesonline.org/fa/fa-age.htm",
    "https://simba.mygamesonline.org/fa/fa-df.htm",
@@ -9525,20 +9512,6 @@
    "https://simba.mygamesonline.org/fa/fa-reb.htm",
    "https://simba.mygamesonline.org/fa/fa-wt.htm"
   ],
-  "https://simba.mygamesonline.org/players/player425.htm": [
-   "https://simba.mygamesonline.org/fa/fa-age.htm",
-   "https://simba.mygamesonline.org/fa/fa-df.htm",
-   "https://simba.mygamesonline.org/fa/fa-hn.htm",
-   "https://simba.mygamesonline.org/fa/fa-ht.htm",
-   "https://simba.mygamesonline.org/fa/fa-in.htm",
-   "https://simba.mygamesonline.org/fa/fa-last.htm",
-   "https://simba.mygamesonline.org/fa/fa-name.htm",
-   "https://simba.mygamesonline.org/fa/fa-out.htm",
-   "https://simba.mygamesonline.org/fa/fa-pos.htm",
-   "https://simba.mygamesonline.org/fa/fa-pot.htm",
-   "https://simba.mygamesonline.org/fa/fa-reb.htm",
-   "https://simba.mygamesonline.org/fa/fa-wt.htm"
-  ],
   "https://simba.mygamesonline.org/players/player428.htm": [
    "https://simba.mygamesonline.org/fa/fa-age.htm",
    "https://simba.mygamesonline.org/fa/fa-df.htm",
@@ -9554,20 +9527,6 @@
    "https://simba.mygamesonline.org/fa/fa-wt.htm"
   ],
   "https://simba.mygamesonline.org/players/player429.htm": [
-   "https://simba.mygamesonline.org/fa/fa-age.htm",
-   "https://simba.mygamesonline.org/fa/fa-df.htm",
-   "https://simba.mygamesonline.org/fa/fa-hn.htm",
-   "https://simba.mygamesonline.org/fa/fa-ht.htm",
-   "https://simba.mygamesonline.org/fa/fa-in.htm",
-   "https://simba.mygamesonline.org/fa/fa-last.htm",
-   "https://simba.mygamesonline.org/fa/fa-name.htm",
-   "https://simba.mygamesonline.org/fa/fa-out.htm",
-   "https://simba.mygamesonline.org/fa/fa-pos.htm",
-   "https://simba.mygamesonline.org/fa/fa-pot.htm",
-   "https://simba.mygamesonline.org/fa/fa-reb.htm",
-   "https://simba.mygamesonline.org/fa/fa-wt.htm"
-  ],
-  "https://simba.mygamesonline.org/players/player432.htm": [
    "https://simba.mygamesonline.org/fa/fa-age.htm",
    "https://simba.mygamesonline.org/fa/fa-df.htm",
    "https://simba.mygamesonline.org/fa/fa-hn.htm",
@@ -10589,20 +10548,6 @@
    "https://simba.mygamesonline.org/fa/fa-reb.htm",
    "https://simba.mygamesonline.org/fa/fa-wt.htm"
   ],
-  "https://simba.mygamesonline.org/players/player80.htm": [
-   "https://simba.mygamesonline.org/fa/fa-age.htm",
-   "https://simba.mygamesonline.org/fa/fa-df.htm",
-   "https://simba.mygamesonline.org/fa/fa-hn.htm",
-   "https://simba.mygamesonline.org/fa/fa-ht.htm",
-   "https://simba.mygamesonline.org/fa/fa-in.htm",
-   "https://simba.mygamesonline.org/fa/fa-last.htm",
-   "https://simba.mygamesonline.org/fa/fa-name.htm",
-   "https://simba.mygamesonline.org/fa/fa-out.htm",
-   "https://simba.mygamesonline.org/fa/fa-pos.htm",
-   "https://simba.mygamesonline.org/fa/fa-pot.htm",
-   "https://simba.mygamesonline.org/fa/fa-reb.htm",
-   "https://simba.mygamesonline.org/fa/fa-wt.htm"
-  ],
   "https://simba.mygamesonline.org/players/player88.htm": [
    "https://simba.mygamesonline.org/fa/fa-age.htm",
    "https://simba.mygamesonline.org/fa/fa-df.htm",
@@ -11024,20 +10969,6 @@
    "https://simba.mygamesonline.org/fa/fa-wt.htm"
   ],
   "https://simba.mygamesonline.org/players/player488.htm": [
-   "https://simba.mygamesonline.org/fa/fa-age.htm",
-   "https://simba.mygamesonline.org/fa/fa-df.htm",
-   "https://simba.mygamesonline.org/fa/fa-hn.htm",
-   "https://simba.mygamesonline.org/fa/fa-ht.htm",
-   "https://simba.mygamesonline.org/fa/fa-in.htm",
-   "https://simba.mygamesonline.org/fa/fa-last.htm",
-   "https://simba.mygamesonline.org/fa/fa-name.htm",
-   "https://simba.mygamesonline.org/fa/fa-out.htm",
-   "https://simba.mygamesonline.org/fa/fa-pos.htm",
-   "https://simba.mygamesonline.org/fa/fa-pot.htm",
-   "https://simba.mygamesonline.org/fa/fa-reb.htm",
-   "https://simba.mygamesonline.org/fa/fa-wt.htm"
-  ],
-  "https://simba.mygamesonline.org/players/player491.htm": [
    "https://simba.mygamesonline.org/fa/fa-age.htm",
    "https://simba.mygamesonline.org/fa/fa-df.htm",
    "https://simba.mygamesonline.org/fa/fa-hn.htm",
@@ -12691,6 +12622,9 @@
   "https://simba.mygamesonline.org/players/player143.htm": [
    "https://simba.mygamesonline.org/rosters/roster1.htm"
   ],
+  "https://simba.mygamesonline.org/players/player208.htm": [
+   "https://simba.mygamesonline.org/rosters/roster1.htm"
+  ],
   "https://simba.mygamesonline.org/players/player547.htm": [
    "https://simba.mygamesonline.org/rosters/roster1.htm"
   ],
@@ -12731,6 +12665,9 @@
   "https://simba.mygamesonline.org/players/player399.htm": [
    "https://simba.mygamesonline.org/rosters/roster2.htm"
   ],
+  "https://simba.mygamesonline.org/players/player491.htm": [
+   "https://simba.mygamesonline.org/rosters/roster2.htm"
+  ],
   "https://simba.mygamesonline.org/players/player427.htm": [
    "https://simba.mygamesonline.org/rosters/roster2.htm"
   ],
@@ -12752,6 +12689,9 @@
    "https://simba.mygamesonline.org/rosters/roster3.htm",
    "https://simba.mygamesonline.org/rosters/roster3hist.htm",
    "https://simba.mygamesonline.org/rosters/roster3sched.htm"
+  ],
+  "https://simba.mygamesonline.org/players/player432.htm": [
+   "https://simba.mygamesonline.org/rosters/roster3.htm"
   ],
   "https://simba.mygamesonline.org/players/player464.htm": [
    "https://simba.mygamesonline.org/rosters/roster3.htm"
@@ -12848,6 +12788,9 @@
    "https://simba.mygamesonline.org/rosters/roster6.htm",
    "https://simba.mygamesonline.org/rosters/roster6hist.htm",
    "https://simba.mygamesonline.org/rosters/roster6sched.htm"
+  ],
+  "https://simba.mygamesonline.org/players/player425.htm": [
+   "https://simba.mygamesonline.org/rosters/roster6.htm"
   ],
   "https://simba.mygamesonline.org/players/player228.htm": [
    "https://simba.mygamesonline.org/rosters/roster6.htm"
@@ -13001,6 +12944,9 @@
    "https://simba.mygamesonline.org/rosters/roster10.htm"
   ],
   "https://simba.mygamesonline.org/players/player164.htm": [
+   "https://simba.mygamesonline.org/rosters/roster10.htm"
+  ],
+  "https://simba.mygamesonline.org/players/player80.htm": [
    "https://simba.mygamesonline.org/rosters/roster10.htm"
   ],
   "https://simba.mygamesonline.org/players/player251.htm": [
@@ -14033,9 +13979,6 @@
   "https://simba.mygamesonline.org/players/player207stats.htm": [
    "https://simba.mygamesonline.org/players/player207.htm"
   ],
-  "https://simba.mygamesonline.org/players/player208stats.htm": [
-   "https://simba.mygamesonline.org/players/player208.htm"
-  ],
   "https://simba.mygamesonline.org/players/player250stats.htm": [
    "https://simba.mygamesonline.org/players/player250.htm"
   ],
@@ -14075,17 +14018,11 @@
   "https://simba.mygamesonline.org/players/player418stats.htm": [
    "https://simba.mygamesonline.org/players/player418.htm"
   ],
-  "https://simba.mygamesonline.org/players/player425stats.htm": [
-   "https://simba.mygamesonline.org/players/player425.htm"
-  ],
   "https://simba.mygamesonline.org/players/player428stats.htm": [
    "https://simba.mygamesonline.org/players/player428.htm"
   ],
   "https://simba.mygamesonline.org/players/player429stats.htm": [
    "https://simba.mygamesonline.org/players/player429.htm"
-  ],
-  "https://simba.mygamesonline.org/players/player432stats.htm": [
-   "https://simba.mygamesonline.org/players/player432.htm"
   ],
   "https://simba.mygamesonline.org/players/player442stats.htm": [
    "https://simba.mygamesonline.org/players/player442.htm"
@@ -14303,9 +14240,6 @@
   "https://simba.mygamesonline.org/players/player74stats.htm": [
    "https://simba.mygamesonline.org/players/player74.htm"
   ],
-  "https://simba.mygamesonline.org/players/player80stats.htm": [
-   "https://simba.mygamesonline.org/players/player80.htm"
-  ],
   "https://simba.mygamesonline.org/players/player88stats.htm": [
    "https://simba.mygamesonline.org/players/player88.htm"
   ],
@@ -14398,9 +14332,6 @@
   ],
   "https://simba.mygamesonline.org/players/player488stats.htm": [
    "https://simba.mygamesonline.org/players/player488.htm"
-  ],
-  "https://simba.mygamesonline.org/players/player491stats.htm": [
-   "https://simba.mygamesonline.org/players/player491.htm"
   ],
   "https://simba.mygamesonline.org/players/player503stats.htm": [
    "https://simba.mygamesonline.org/players/player503.htm"
@@ -14753,6 +14684,9 @@
   "https://simba.mygamesonline.org/players/player143stats.htm": [
    "https://simba.mygamesonline.org/players/player143.htm"
   ],
+  "https://simba.mygamesonline.org/players/player208stats.htm": [
+   "https://simba.mygamesonline.org/players/player208.htm"
+  ],
   "https://simba.mygamesonline.org/players/player547stats.htm": [
    "https://simba.mygamesonline.org/players/player547.htm"
   ],
@@ -14783,6 +14717,9 @@
   "https://simba.mygamesonline.org/players/player399stats.htm": [
    "https://simba.mygamesonline.org/players/player399.htm"
   ],
+  "https://simba.mygamesonline.org/players/player491stats.htm": [
+   "https://simba.mygamesonline.org/players/player491.htm"
+  ],
   "https://simba.mygamesonline.org/players/player427stats.htm": [
    "https://simba.mygamesonline.org/players/player427.htm"
   ],
@@ -14794,6 +14731,9 @@
   ],
   "https://simba.mygamesonline.org/players/player489stats.htm": [
    "https://simba.mygamesonline.org/players/player489.htm"
+  ],
+  "https://simba.mygamesonline.org/players/player432stats.htm": [
+   "https://simba.mygamesonline.org/players/player432.htm"
   ],
   "https://simba.mygamesonline.org/players/player464stats.htm": [
    "https://simba.mygamesonline.org/players/player464.htm"
@@ -14860,6 +14800,9 @@
   ],
   "https://simba.mygamesonline.org/players/player559stats.htm": [
    "https://simba.mygamesonline.org/players/player559.htm"
+  ],
+  "https://simba.mygamesonline.org/players/player425stats.htm": [
+   "https://simba.mygamesonline.org/players/player425.htm"
   ],
   "https://simba.mygamesonline.org/players/player228stats.htm": [
    "https://simba.mygamesonline.org/players/player228.htm"
@@ -14974,6 +14917,9 @@
   ],
   "https://simba.mygamesonline.org/players/player164stats.htm": [
    "https://simba.mygamesonline.org/players/player164.htm"
+  ],
+  "https://simba.mygamesonline.org/players/player80stats.htm": [
+   "https://simba.mygamesonline.org/players/player80.htm"
   ],
   "https://simba.mygamesonline.org/players/player251stats.htm": [
    "https://simba.mygamesonline.org/players/player251.htm"
@@ -15532,7 +15478,7 @@
   ]
  },
  "unvisited": [],
- "elapsed_s": 1330.9,
- "requests": 1329,
- "crawled_at": "2026-12-11T03:19:35Z"
+ "elapsed_s": 1327.4,
+ "requests": 1327,
+ "crawled_at": "2026-12-12T03:19:32Z"
 }
